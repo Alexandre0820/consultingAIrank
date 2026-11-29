@@ -77,6 +77,10 @@ const D = {
   top10,
   dimsCn: d.dimensions.map((x) => x.name),
   dimsEn: ["Strategic signal", "Tech partnerships", "Proprietary platforms", "Delivery & production", "M&A / capital", "Industry coverage", "Client value", "Governance & risk", "Thought leadership"],
+  radarLabels: {
+    cn: ["战略信号", "科技合作", "平台资产", "交付生产", "并购资本", "行业覆盖", "客户价值", "治理风控", "思考力"],
+    en: ["Strategy", "Partnerships", "Platforms", "Delivery", "M&A", "Coverage", "Client value", "Governance", "Research"],
+  },
 };
 const churnNow = { first: churn.avg[0], last: churn.avg[churn.avg.length - 1], mf: churn.movers[0], ml: churn.movers[churn.movers.length - 1] };
 fs.writeFileSync(path.join(OUT_DIR, "deck-data.json"), JSON.stringify(D, null, 2));
@@ -154,7 +158,7 @@ const L = {
     boardNote: "本窗(11-22 至 11-28)为研究密集周:9 家零新增。指数为研究预览口径,不代表权威排名。",
     th: ["排名", "公司", "指数", "较上期", "最新最强信号"],
     recent: "近期动态(按证据贡献排序)", read: "我们的判断",
-    radarTitle: "九维画像 · 均值", radarNote: "人工九维分(2026-08 研究口径)· 0–5 分",
+    radarTitle: "九维画像 · 均值", radarNote: "人工九维分(2026-08 口径)· 面积=能力均衡度,≠排名(排名看近期动作)",
     gapTitle: "证据缺口 · 我们还没看到什么", gapNote: "公开渠道不是全知的:九个维度中公开事件未直接覆盖的部分。知情者可在页底匿名补充线索,人工核实后计入榜单。",
     covered: "已覆盖", gaps: "缺口",
     endEyebrow: "CAVEATS · 口径与使用", endTitle: "怎么读,以及怎么不该读",
@@ -186,7 +190,7 @@ Not who sounds biggest — who is turning AI into partnerships, platforms, M&A, 
     boardNote: "This window (Nov 22–28) was a research-heavy week: 9 firms added nothing public. The index is a research preview, not an authoritative ranking.",
     th: ["Rank", "Firm", "Index", "vs last", "Latest strongest signal"],
     recent: "Recent moves (ranked by evidence contribution)", read: "Our read",
-    radarTitle: "Nine-dimension profile · mean", radarNote: "Human 9-dim scores (2026-08 research vintage) · 0–5",
+    radarTitle: "Nine-dimension profile · mean", radarNote: "Human 9-dim scores (2026-08 vintage) · area = balance, not rank (rank tracks recent action)",
     gapTitle: "Evidence gaps · what we haven't seen", gapNote: "Public channels are not omniscient: below are the dimensions with no directly covered public events. Insiders can add clues anonymously at the bottom of this page — verified before anything enters the board.",
     covered: "covered", gaps: "gaps",
     endEyebrow: "CAVEATS · How to read — and how not to", endTitle: "How to read it, and how not to",

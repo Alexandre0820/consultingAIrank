@@ -30,13 +30,16 @@ periods = [str(p) for p in h["periods"]]
 # deck-data.json 的 dimsCn 是名称列表;分数按九维固定顺序取
 DIM_ORDER = ["strategy_signal", "tech_partnership", "proprietary_assets", "delivery_production",
              "capital_ma", "industry_coverage", "client_value_proof", "governance_risk", "thought_leadership"]
-for lang, dims in [("cn", DIMS_CN), ("en", DIMS_EN)]:
+RADAR_LABELS = data.get("radarLabels", {"cn": DIMS_CN, "en": DIMS_EN})
+for lang, dims in [("cn", RADAR_LABELS["cn"]), ("en", RADAR_LABELS["en"])]:
     n = len(dims)
     angles = [i * 2 * math.pi / n for i in range(n)]
     for firm in data["top10"]:
         vals = [firm["dimScores"].get(k, 0) for k in DIM_ORDER]
+        # 固定画布与边距:所有雷达同一几何比例,视觉面积严格等于数据面积(跨页可比)
         fig, ax = plt.subplots(figsize=(4.6, 4.2), dpi=200, subplot_kw={"projection": "polar"})
         fig.patch.set_facecolor(PAPER); ax.set_facecolor(PAPER)
+        fig.subplots_adjust(left=0.16, right=0.84, top=0.80, bottom=0.09)
         ax.set_theta_offset(math.pi / 2); ax.set_theta_direction(-1)
         v = vals + vals[:1]; a = angles + angles[:1]
         ax.plot(a, v, color=NAVY, linewidth=2.2, zorder=3)
@@ -50,8 +53,7 @@ for lang, dims in [("cn", DIMS_CN), ("en", DIMS_EN)]:
         mean = sum(vals) / n
         title = f"九维画像 · 均值 {mean:.1f}/5" if lang == "cn" else f"Nine-dimension profile · mean {mean:.1f}/5"
         ax.set_title(title, fontsize=11, color=MUTED, pad=18)
-        plt.tight_layout()
-        plt.savefig(f"{OUT}/radar-{lang}-{firm['id']}.png", facecolor=PAPER, bbox_inches="tight")
+        plt.savefig(f"{OUT}/radar-{lang}-{firm['id']}.png", facecolor=PAPER)
         plt.close()
 
 # ———— 收敛曲线(中/英) ————

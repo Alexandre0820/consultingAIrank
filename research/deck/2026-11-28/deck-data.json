@@ -645,5 +645,29 @@
     "Client value",
     "Governance & risk",
     "Thought leadership"
-  ]
+  ],
+  "radarLabels": {
+    "cn": [
+      "战略信号",
+      "科技合作",
+      "平台资产",
+      "交付生产",
+      "并购资本",
+      "行业覆盖",
+      "客户价值",
+      "治理风控",
+      "思考力"
+    ],
+    "en": [
+      "Strategy",
+      "Partnerships",
+      "Platforms",
+      "Delivery",
+      "M&A",
+      "Coverage",
+      "Client value",
+      "Governance",
+      "Research"
+    ]
+  }
 }
