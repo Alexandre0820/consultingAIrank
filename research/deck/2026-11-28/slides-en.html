@@ -1,0 +1,350 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AI Consulting Action Ranking · AI CONSULTING SIGNAL INDEX · ISSUE 21</title><style>
+@page { size: 1280px 720px; margin: 0; }
+* { margin:0; padding:0; box-sizing:border-box; }
+:root { --ink:#171411; --muted:#746b5f; --red:#B42318; --paper:#FFF8EC; --line:rgba(23,20,17,.16); --navy:#1B2F52; --gold:#C9A227; }
+body { font-family:Georgia,"Times New Roman",serif; color:var(--ink); }
+.slide { width:1280px; height:720px; position:relative; overflow:hidden; page-break-after:always;
+  background: radial-gradient(900px 500px at -5% -8%, rgba(180,35,24,.10), transparent 60%),
+              radial-gradient(760px 480px at 105% 6%, rgba(27,47,82,.08), transparent 55%),
+              linear-gradient(150deg,#FFF8EC 0%,#F6ECD9 62%,#F0E0C4 100%); }
+.slide::before { content:""; position:absolute; inset:0; opacity:.35; pointer-events:none;
+  background-image: radial-gradient(rgba(23,20,17,.09) 1.4px, transparent 1.4px); background-size:30px 30px; }
+.foot { position:absolute; left:64px; right:64px; bottom:26px; display:flex; justify-content:space-between;
+  font-size:13px; color:var(--muted); font-weight:600; border-top:1px solid var(--line); padding-top:12px; }
+.cover { display:flex; flex-direction:column; justify-content:center; padding:0 96px; }
+.cover .eyebrow { color:var(--red); letter-spacing:.34em; font-size:15px; font-weight:800; margin-bottom:22px; }
+.cover h1 { font-family:Georgia,serif; font-size:92px; line-height:1.04; margin-bottom:18px; }
+.cover .sub { font-size:21px; color:#3e352d; line-height:1.7; max-width:960px; margin-bottom:34px; white-space:pre-line; }
+.cover .strip { display:flex; gap:16px; }
+.cover .strip div { border:1px solid var(--line); background:rgba(255,255,255,.55); border-radius:16px; padding:14px 26px; text-align:center; }
+.cover .strip strong { display:block; font-size:30px; }
+.cover .strip small { color:var(--muted); font-size:12.5px; font-weight:700; }
+.head { padding:52px 64px 0; }
+.head .eyebrow { color:var(--red); letter-spacing:.3em; font-size:13px; font-weight:800; margin-bottom:10px; }
+.head h2 { font-family:Georgia,serif; font-size:42px; margin-bottom:6px; }
+.body { padding:22px 64px 0; }
+.qgrid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; margin:10px 0 20px; }
+.qcard { border:1px solid var(--line); background:rgba(255,255,255,.55); border-radius:18px; padding:18px 22px; }
+.qcard b { font-size:20px; display:block; margin-bottom:8px; font-family:Georgia,serif; }
+.qcard p { font-size:13.5px; color:var(--muted); line-height:1.6; }
+.stance { border-left:6px solid var(--red); background:rgba(255,255,255,.5); border-radius:0 16px 16px 0; padding:16px 22px; font-size:16px; line-height:1.7; }
+.stance b { color:var(--red); }
+.mgrid { display:grid; grid-template-columns: 1.05fr 1fr; gap:26px; }
+.dimbar { display:grid; gap:9px; }
+.dimbar .row { display:grid; grid-template-columns: 190px 1fr 52px; align-items:center; gap:10px; font-size:13px; }
+.dimbar .bar { height:13px; border-radius:99px; background:rgba(23,20,17,.08); overflow:hidden; }
+.dimbar .bar i { display:block; height:100%; background:linear-gradient(90deg,#B42318,#ff7a00); border-radius:99px; }
+.dimnote { font-size:12.5px; color:var(--muted); margin-top:8px; line-height:1.55; }
+.flow { display:grid; gap:10px; }
+.flow .step { border:1px solid var(--line); background:rgba(255,255,255,.55); border-radius:14px; padding:11px 16px; font-size:13.5px; line-height:1.55; }
+.flow .step b { color:var(--navy); }
+.conv { display:grid; grid-template-columns: 1.5fr 1fr; gap:26px; align-items:center; }
+.conv img { width:100%; border-radius:14px; border:1px solid var(--line); }
+.bignums { display:grid; gap:14px; }
+.bignums div { border:1px solid var(--line); background:rgba(255,255,255,.55); border-radius:16px; padding:16px 20px; }
+.bignums strong { font-size:32px; display:block; }
+.bignums small { color:var(--muted); font-size:12.5px; font-weight:700; }
+.punch { margin-top:8px; border-left:6px solid var(--red); padding:8px 0 8px 18px; font-size:16.5px; line-height:1.65; font-weight:700; }
+table { width:100%; border-collapse:collapse; }
+th { text-align:left; font-size:12.5px; color:var(--muted); letter-spacing:.08em; padding:8px 10px; border-bottom:2px solid var(--line); }
+td { padding:9px 10px; border-bottom:1px solid var(--line); font-size:15.5px; }
+td.rk { font-weight:900; color:var(--red); width:52px; }
+td.nm strong { font-size:17px; } td.nm .en2 { color:var(--muted); font-size:12.5px; margin-left:10px; }
+td.sc { font-family:ui-monospace,Menlo,monospace; font-weight:800; width:76px; }
+td.dl { width:66px; font-weight:900; } td.dl.up { color:var(--red); } td.dl.down { color:#0d7a55; }
+td.kw { color:var(--muted); font-size:13.5px; }
+.firm .top { display:flex; align-items:center; gap:26px; padding:44px 64px 0; }
+.rankbadge { width:96px; height:96px; border-radius:24px; background:var(--ink); color:var(--paper); display:grid; place-items:center; font-size:40px; font-weight:900; font-family:ui-monospace,Menlo,monospace; }
+.firm h2 { font-family:Georgia,serif; font-size:44px; } .firm h2 .en { color:var(--muted); font-size:22px; margin-left:14px; font-family:ui-sans-serif,system-ui,sans-serif; }
+.firm .tier { color:var(--muted); font-size:15px; margin-top:6px; font-weight:700; }
+.indexbox { margin-left:auto; text-align:right; border:1px solid var(--line); background:rgba(255,255,255,.55); border-radius:18px; padding:14px 26px; }
+.indexbox small { display:block; color:var(--muted); font-size:12px; font-weight:800; letter-spacing:.1em; }
+.indexbox strong { font-size:52px; font-family:ui-monospace,Menlo,monospace; }
+.indexbox em { display:block; font-style:normal; font-size:14px; font-weight:800; margin-top:2px; }
+em.up { color:var(--red); } em.down { color:#0d7a55; } em.flat { color:var(--muted); }
+.firm .cols { display:grid; grid-template-columns: 460px 1fr; gap:30px; padding:14px 64px 0; }
+.firm .left img { width:100%; max-width:440px; display:block; margin:0 auto; }
+.radar-note { text-align:center; color:var(--muted); font-size:12.5px; font-weight:700; margin-top:2px; }
+.firm h3 { font-size:15.5px; color:var(--navy); letter-spacing:.12em; margin:11px 0 9px; font-weight:900; text-transform:uppercase; }
+.evt { display:grid; grid-template-columns: 52px 84px 1fr 52px; gap:10px; align-items:baseline; padding:7px 0; border-bottom:1px solid var(--line); font-size:13.5px; }
+.evt-date { color:var(--muted); font-family:ui-monospace,Menlo,monospace; font-size:11.5px; }
+.evt-tag { background:var(--navy); color:#fff; border-radius:99px; padding:2px 10px; font-size:10.5px; font-weight:800; justify-self:start; white-space:nowrap; }
+.evt-title { line-height:1.4; }
+.evt-score { text-align:right; font-weight:900; color:var(--red); font-family:ui-monospace,Menlo,monospace; }
+.judge { border-left:6px solid var(--gold); background:rgba(255,255,255,.5); border-radius:0 14px 14px 0; padding:12px 18px; font-size:14px; line-height:1.72; }
+.endgrid { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:8px; }
+.endcard { border:1px solid var(--line); background:rgba(255,255,255,.55); border-radius:18px; padding:20px 24px; }
+.endcard h3 { font-family:Georgia,serif; font-size:20px; margin-bottom:10px; }
+.endcard p { font-size:14px; line-height:1.75; color:#3e352d; }
+</style></head><body>
+
+<section class="slide cover">
+  <p class="eyebrow">AI CONSULTING SIGNAL INDEX · ISSUE 21</p>
+  <h1>AI Consulting Action Ranking</h1>
+  <p class="sub">17 traditional consulting and professional services firms, 21 weekly snapshots, 293 public AI signals with linked sources.
+Not who sounds biggest — who is turning AI into partnerships, platforms, M&amp;A, delivery and client value.</p>
+  <div class="strip"><div><strong>17</strong><small>firms tracked</small></div><div><strong>21</strong><small>weekly snapshots</small></div><div><strong>293</strong><small>public AI signals</small></div><div><strong>9</strong><small>weighted dimensions</small></div><div><strong>2026-11-28</strong><small>data snapshot</small></div></div>
+  <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 1 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="head"><p class="eyebrow">WHY · Why we built this</p><h2>Three client questions the market can&#39;t answer</h2></div>
+  <div class="body">
+    <div class="qgrid"><div class="qcard"><b>Which firm?</b><p>MBB, the Big Four, Accenture and the boutiques all shout AI — but who is really investing and really delivering is scattered across dozens of channels.</p></div><div class="qcard"><b>How to choose?</b><p>Brand reputation is not AI capability. Without shared dimensions, comparison stays at case stories and sales talk.</p></div><div class="qcard"><b>Does it work?</b><p>Client value proof is the scarcest thing of all: quantified, verifiable cases are harder to find than any narrative.</p></div></div>
+    <div class="stance">So we turned <b>published research, actual investments and built alliances</b> into evidence, mapped onto nine weighted dimensions, refreshed weekly — <b>the board measures forward action</b>: disputes, lawsuits and quality incidents stay out of scope and out of score.</div>
+    <div class="qgrid" style="margin-top:16px;"><div class="qcard"><b style="font-size:16px;">Which firm →</b><p>the board and per-firm tracker pages: a full event timeline per firm, every claim source-linked.</p></div><div class="qcard"><b style="font-size:16px;">How to choose →</b><p>compare on nine shared dimensions instead of brand stories; every dimension has 0–5 anchor definitions.</p></div><div class="qcard"><b style="font-size:16px;">Does it work →</b><p>client value proof is its own scored dimension: quantified, verifiable cases count; narratives don&#39;t.</p></div></div>
+  </div>
+  <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 2 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="head"><p class="eyebrow">HOW · How it works</p><h2>An evidence layer plus a nine-dimension model, scored weekly</h2></div>
+  <div class="body">
+    <div class="mgrid">
+      <div class="dimbar"><div class="row"><span>Strategic signal</span><span class="bar"><i style="width:93.10850439882698%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">12.7%</span></div><div class="row"><span>Tech partnerships</span><span class="bar"><i style="width:86.51026392961877%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">11.8%</span></div><div class="row"><span>Proprietary platforms</span><span class="bar"><i style="width:93.10850439882698%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">12.7%</span></div><div class="row"><span>Delivery &amp; production</span><span class="bar"><i style="width:99.70674486803517%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">13.6%</span></div><div class="row"><span>M&amp;A / capital</span><span class="bar"><i style="width:53.51906158357771%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">7.3%</span></div><div class="row"><span>Industry coverage</span><span class="bar"><i style="width:66.71554252199414%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">9.1%</span></div><div class="row"><span>Client value</span><span class="bar"><i style="width:79.91202346041055%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">10.9%</span></div><div class="row"><span>Governance &amp; risk</span><span class="bar"><i style="width:93.10850439882698%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">12.7%</span></div><div class="row"><span>Thought leadership</span><span class="bar"><i style="width:66.71554252199414%"></i></span><span style="text-align:right;color:var(--muted);font-weight:800;">9.1%</span></div><p class="dimnote">The nine weights sum to 100%. Each dimension is scored 0–5 by human assessment and weighted into a 0–100 score; the board displays a relative action index (period leader = 100).</p></div>
+      <div class="flow"><div class="step"><b>① Five-layer source matrix</b>:17 newsrooms / partner ecosystems / Google News RSS + trade media / analyst &amp; government records / Chinese local sources — swept weekly in parallel.</div><div class="step"><b>② Dedup &amp; verify</b>:bilingual keyword dedup; second-hand re-reporting stays out; every event verified for date and source tier (official / vendor / media).</div><div class="step"><b>③ Anchor scoring</b>:acquisition+capability 84, platform launches 76–78, alliances 72–78, flagship research 72, routine research 66–68 — calibrated within category to prevent more press = more score.</div><div class="step"><b>④ Freshness decay</b>:evidence ages (discounted after 30 days), so the board reflects who is moving now, not historical volume.</div><div class="step"><b>⑤ Fully auditable</b>:293 events carry original source links and confidence levels; the company tracker pages open for cross-checking.</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 3 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="head"><p class="eyebrow">FINDING · The key finding</p><h2>The board has converged: for the first time it can support decisions</h2></div>
+  <div class="body">
+    <div class="conv">
+      <img src="images/convergence-en.png" alt="convergence"/>
+      <div class="bignums">
+        <div><strong>2.47 → 0.12</strong><small>Average rank swing: week 2 → week 21</small></div>
+        <div><strong>12/17 → 2/17</strong><small>Firms changing position: early → recent</small></div>
+        <div><strong>BCG</strong><small>Holding #1 continuously since September</small></div>
+      </div>
+    </div>
+    <p class="punch">Early snapshots were thin — one big story could reshuffle the board. 21 weeks and 293 evidence items later, ranks move only on meaningful evidence — <span style="color:var(--red);">a board that reshuffles every week cannot support decisions; a converged one can.</span></p>
+  </div>
+  <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 4 / 16</span></div>
+</section>
+
+<section class="slide">
+  <div class="head"><p class="eyebrow">BOARD · This issue</p><h2>Top 10 overview (relative action index, period leader = 100)</h2></div>
+  <div class="body">
+    <table><thead><tr><th>Rank</th><th>Firm</th><th>Index</th><th>vs last</th><th>Latest strongest signal</th></tr></thead><tbody><tr><td class="rk">1</td><td class="nm">BCG<span class="en2">波士顿咨询</span></td><td class="sc">100.0</td><td class="dl flat">—</td><td class="kw">11-18 · BCG and Microsoft expand collabora</td></tr><tr><td class="rk">2</td><td class="nm">Deloitte<span class="en2">德勤</span></td><td class="sc">96.1</td><td class="dl flat">—</td><td class="kw">11-12 · Deloitte acquires Flipside Crypto&#39;</td></tr><tr><td class="rk">3</td><td class="nm">McKinsey<span class="en2">麦肯锡</span></td><td class="sc">96.1</td><td class="dl flat">—</td><td class="kw">11-10 · McKinsey releases Global Banking A</td></tr><tr><td class="rk">4</td><td class="nm">Accenture<span class="en2">埃森哲</span></td><td class="sc">90.3</td><td class="dl flat">—</td><td class="kw">09-18 · Anthropic names Accenture its firs</td></tr><tr><td class="rk">5</td><td class="nm">PwC<span class="en2">普华永道</span></td><td class="sc">86.0</td><td class="dl flat">—</td><td class="kw">10-05 · PwC and Cohere announce a global a</td></tr><tr><td class="rk">6</td><td class="nm">Bain<span class="en2">贝恩</span></td><td class="sc">85.9</td><td class="dl flat">—</td><td class="kw">09-29 · Bain releases its 7th Global Techn</td></tr><tr><td class="rk">7</td><td class="nm">KPMG<span class="en2">毕马威</span></td><td class="sc">78.6</td><td class="dl up">▲1</td><td class="kw">11-17 · KPMG unveils US launch of KPMG Cla</td></tr><tr><td class="rk">8</td><td class="nm">EY<span class="en2">安永</span></td><td class="sc">77.7</td><td class="dl down">▼1</td><td class="kw">11-18 · EY announces EY Agentic Cyber Defe</td></tr><tr><td class="rk">9</td><td class="nm">L.E.K. Consulting<span class="en2">艾意凯</span></td><td class="sc">73.5</td><td class="dl flat">—</td><td class="kw">10-09 · L.E.K. publishes The AI Value Gap:</td></tr><tr><td class="rk">10</td><td class="nm">Capgemini<span class="en2">凯捷</span></td><td class="sc">71.6</td><td class="dl flat">—</td><td class="kw">10-30 · Capgemini Q3 revenue €6,073M (+12.</td></tr></tbody></table>
+    <p style="font-size:13px;color:var(--muted);margin-top:12px;">This window (Nov 22–28) was a research-heavy week: 9 firms added nothing public. The index is a research preview, not an authoritative ranking.</p>
+  </div>
+  <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 5 / 16</span></div>
+</section>
+
+
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#1</div>
+      <div class="who">
+        <h2>BCG <span class="en">波士顿咨询</span></h2>
+        <p class="tier">MBB</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>100.0</strong><em class="flat">— Unchanged</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-bcg.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">11.18</span><span class="evt-tag">Partnership</span><span class="evt-title">BCG and Microsoft expand collaboration with a new model for AI-powered business reimagination</span><span class="evt-score">76</span></div><div class="evt"><span class="evt-date">11.11</span><span class="evt-tag">Research</span><span class="evt-title">BCG publishes &#39;Client Zero: Inside BCG&#39;s AI Transformation&#39;</span><span class="evt-score">76</span></div><div class="evt"><span class="evt-date">09.30</span><span class="evt-tag">Research</span><span class="evt-title">BCG publishes &#39;The Formula for Agentic AI Value&#39;: 2026 Applied AI Index shows nearly half of firms capture measurable AI value</span><span class="evt-score">82</span></div><div class="evt"><span class="evt-date">11.03</span><span class="evt-tag">Research</span><span class="evt-title">BCG estimates the AI ecosystem needs $2.6 trillion a year by 2030</span><span class="evt-score">74</span></div>
+        <h3>Our read</h3>
+        <div class="judge">Research density plus self-experimentation: &#39;Client Zero&#39; makes BCG its own first customer, and the Microsoft Frontier model turns the alliance into joint delivery — 19 signals in the last 60 days, the highest on the board. Weakness: relatively few proprietary platform assets; the top rank leans on alliance depth.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 6 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#2</div>
+      <div class="who">
+        <h2>Deloitte <span class="en">德勤</span></h2>
+        <p class="tier">Big Four</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>96.1</strong><em class="flat">— Unchanged</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-deloitte.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">11.12</span><span class="evt-tag">M&amp;A</span><span class="evt-title">Deloitte acquires Flipside Crypto&#39;s AI business and launches Edisyl Inc. — &#39;the knowledge layer for enterprise AI&#39;</span><span class="evt-score">84</span></div><div class="evt"><span class="evt-date">09.02</span><span class="evt-tag">Service line</span><span class="evt-title">Deloitte launches global Open Model Engineering practice to scale agentic AI with open and proprietary models</span><span class="evt-score">86</span></div><div class="evt"><span class="evt-date">08.31</span><span class="evt-tag">M&amp;A</span><span class="evt-title">Deloitte acquires the business of Wavicle to accelerate data and AI engineering capabilities</span><span class="evt-score">84</span></div><div class="evt"><span class="evt-date">10.14</span><span class="evt-tag">Platform</span><span class="evt-title">Deloitte launches Risk Clarity to modernize risk management with AI-powered intelligence</span><span class="evt-score">82</span></div>
+        <h3>Our read</h3>
+        <div class="judge">Platform plus M&amp;A double engine: the Converge Front Office suite, the Flipside/Edisyl acquisition, and an outlook series spanning manufacturing, A&amp;D and construction. Tied with McKinsey at 96.1 this week and holds #2 on the latest-evidence tiebreak (Nov 25 CFO survey). The most concrete move toward productizing AI; watch focus as the lines multiply.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 7 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#3</div>
+      <div class="who">
+        <h2>McKinsey <span class="en">麦肯锡</span></h2>
+        <p class="tier">MBB</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>96.1</strong><em class="flat">— Unchanged</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-mckinsey.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">11.10</span><span class="evt-tag">Research</span><span class="evt-title">McKinsey releases Global Banking Annual Review 2026: the AI disruption dividend</span><span class="evt-score">80</span></div><div class="evt"><span class="evt-date">09.15</span><span class="evt-tag">Research</span><span class="evt-title">McKinsey publishes Technology Trends Outlook 2026</span><span class="evt-score">86</span></div><div class="evt"><span class="evt-date">11.16</span><span class="evt-tag">Partnership</span><span class="evt-title">McKinsey and Cognition form alliance around Devin, the autonomous AI software engineer</span><span class="evt-score">78</span></div><div class="evt"><span class="evt-date">10.13</span><span class="evt-tag">Research</span><span class="evt-title">McKinsey publishes The AI operating system: a new way for CEOs to run the enterprise</span><span class="evt-score">82</span></div>
+        <h3>Our read</h3>
+        <div class="judge">First in agenda-setting research — the Global Banking Annual Review, the agentic factory and AI-economics case series keep framing client decisions; the Cognition alliance patches the agentic engineering gap. Tied with Deloitte at 96.1 and ranked #3 on the latest-evidence tiebreak; delivery evidence density sits below BCG/Deloitte.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 8 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#4</div>
+      <div class="who">
+        <h2>Accenture <span class="en">埃森哲</span></h2>
+        <p class="tier">Technology Consulting / SI</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>90.3</strong><em class="flat">— Unchanged</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-accenture.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">09.18</span><span class="evt-tag">Partnership</span><span class="evt-title">Anthropic names Accenture its first embedded evaluator of frontier models, with $2B combined commitment</span><span class="evt-score">90</span></div><div class="evt"><span class="evt-date">10.08</span><span class="evt-tag">Partnership</span><span class="evt-title">Accenture and Dell form the Accenture Dell Business Group to scale private AI and modernize infrastructure</span><span class="evt-score">86</span></div><div class="evt"><span class="evt-date">09.08</span><span class="evt-tag">Partnership</span><span class="evt-title">Accenture and Google Cloud form the Accenture Gemini Enterprise Business Group with a 1,000-strong forward deployed engineer workforce</span><span class="evt-score">86</span></div><div class="evt"><span class="evt-date">10.19</span><span class="evt-tag">Partnership</span><span class="evt-title">Accenture Federal Services and Google Public Sector establish Gemini Launchpads for purpose-built federal AI agents</span><span class="evt-score">82</span></div>
+        <h3>Our read</h3>
+        <div class="judge">The broadest alliance web and the most client proof: the Qantas deal, AWS token economics (up to −85%), Microsoft&#39;s transparency initiative — 7 alliances + 3 client proofs in 60 days, unique in the top five. Strongest scale-delivery and measurable-value evidence; proprietary IP is dispersed across alliances. Zero new signals this week yet still #4 on evidence depth.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 9 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#5</div>
+      <div class="who">
+        <h2>PwC <span class="en">普华永道</span></h2>
+        <p class="tier">Big Four</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>86.0</strong><em class="flat">— Unchanged</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-pwc.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">10.05</span><span class="evt-tag">Partnership</span><span class="evt-title">PwC and Cohere announce a global alliance to accelerate secure and trusted enterprise AI adoption</span><span class="evt-score">84</span></div><div class="evt"><span class="evt-date">07.15</span><span class="evt-tag">Partnership</span><span class="evt-title">PwC 与 OpenAI 推出 agentic customer engagement and service 方案</span><span class="evt-score">92</span></div><div class="evt"><span class="evt-date">11.03</span><span class="evt-tag">Service line</span><span class="evt-title">PwC launches AI managed services: agentic back- and middle-office operations</span><span class="evt-score">74</span></div><div class="evt"><span class="evt-date">11.19</span><span class="evt-tag">Research</span><span class="evt-title">PwC publishes on AI investment accounting: compute costs and capitalization</span><span class="evt-score">72</span></div>
+        <h3>Our read</h3>
+        <div class="judge">Vertical productization: the Harvey Pillar Two assistant covers 21-country compliance, and the 85,000-person training program is the board&#39;s largest organizational move; forward-looking research continues (quantum-era security). A clear path of embedding AI into concrete compliance scenarios; platform noise below Deloitte/Accenture.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 10 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#6</div>
+      <div class="who">
+        <h2>Bain <span class="en">贝恩</span></h2>
+        <p class="tier">MBB</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>85.9</strong><em class="flat">— Unchanged</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-bain.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">09.29</span><span class="evt-tag">Research</span><span class="evt-title">Bain releases its 7th Global Technology Report: AI needs ~$6 trillion annual revenue by 2031 to fund the buildout</span><span class="evt-score">86</span></div><div class="evt"><span class="evt-date">09.10</span><span class="evt-tag">Research</span><span class="evt-title">Bain publishes flagship report: AI puts $4.7 trillion of profits at stake across industries</span><span class="evt-score">86</span></div><div class="evt"><span class="evt-date">11</span><span class="evt-tag">Research</span><span class="evt-title">Bain publishes &#39;What&#39;s Still Missing from Your AI Strategy? Proprietary Intelligence&#39;</span><span class="evt-score">74</span></div><div class="evt"><span class="evt-date">10.14</span><span class="evt-tag">Research</span><span class="evt-title">Bain: AI is turning procurement into an earnings engine</span><span class="evt-score">80</span></div>
+        <h3>Our read</h3>
+        <div class="judge">Steady research cadence: the workflow-redesign survey, the data-center boom estimate, the Southeast Asia AI Innovation Hub, plus a new CFO-lens study on governing agent spending. Views lead evidence — platform and client-proof signals remain thin; the rank rests on research density.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 11 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#7</div>
+      <div class="who">
+        <h2>KPMG <span class="en">毕马威</span></h2>
+        <p class="tier">Big Four</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>78.6</strong><em class="up">▲ Up 1 vs last issue</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-kpmg.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">11.17</span><span class="evt-tag">Platform</span><span class="evt-title">KPMG unveils US launch of KPMG Clara intelligence (KCi), the next era of AI-enabled, human-assured audit</span><span class="evt-score">78</span></div><div class="evt"><span class="evt-date">11.13</span><span class="evt-tag">Partnership</span><span class="evt-title">KPMG launches AI Threat Management with Google Cloud and Wiz</span><span class="evt-score">78</span></div><div class="evt"><span class="evt-date">10.21</span><span class="evt-tag">Partnership</span><span class="evt-title">KPMG and Microsoft launch Frontier Innovation Hub to accelerate trusted agentic AI at enterprise scale</span><span class="evt-score">82</span></div><div class="evt"><span class="evt-date">07.21</span><span class="evt-tag">Partnership</span><span class="evt-title">KPMG forms a strategic alliance with OpenAI to advance AI-native enterprise workflows</span><span class="evt-score">91</span></div>
+        <h3>Our read</h3>
+        <div class="judge">The industry&#39;s first-mover experimenter: 100+ AI agents in a parallel audit of a FTSE 250 company (FT-reported), KCi&#39;s US launch, Vultron cybersecurity, plus a continuing Global Tech Report financial-services chapter. Furthest ahead in audit-workflow AI among the Big Four; in a regulated scenario, the credibility of the &#39;human-assured&#39; mechanism sets the ceiling.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 12 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#8</div>
+      <div class="who">
+        <h2>EY <span class="en">安永</span></h2>
+        <p class="tier">Big Four</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>77.7</strong><em class="down">▼ Down 1 vs last issue</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-ey.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">11.18</span><span class="evt-tag">Platform</span><span class="evt-title">EY announces EY Agentic Cyber Defense Center, integrated with Microsoft technologies</span><span class="evt-score">76</span></div><div class="evt"><span class="evt-date">11.02</span><span class="evt-tag">Partnership</span><span class="evt-title">EY and CrowdStrike form global alliance to build AI security capabilities on the Falcon platform across 20+ member firms</span><span class="evt-score">78</span></div><div class="evt"><span class="evt-date">11.19</span><span class="evt-tag">Org</span><span class="evt-title">EY US introduces Assurance Forward Deployed Engineers</span><span class="evt-score">74</span></div><div class="evt"><span class="evt-date">11.03</span><span class="evt-tag">Research</span><span class="evt-title">EY releases customer service AI report: top performers see over 50% improvement in core service KPIs</span><span class="evt-score">74</span></div>
+        <h3>Our read</h3>
+        <div class="judge">The most aggressive in the audit scenario: the Agentic Cyber Defense Center (with Microsoft), Assurance FDEs embedding engineers on the audit front line, CAD$80M in Canada. The governance + audit narrative is becoming product; zero new signals this week cost one spot to KPMG — the balance between expansion speed and quality control is the variable to watch.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 13 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#9</div>
+      <div class="who">
+        <h2>L.E.K. Consulting <span class="en">艾意凯</span></h2>
+        <p class="tier">Strategy Consulting</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>73.5</strong><em class="flat">— Unchanged</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-lek.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">10.09</span><span class="evt-tag">Research</span><span class="evt-title">L.E.K. publishes The AI Value Gap: what its analysis of the S&amp;P 500 reveals about AI leaders in every sector</span><span class="evt-score">80</span></div><div class="evt"><span class="evt-date">10.23</span><span class="evt-tag">Research</span><span class="evt-title">L.E.K. publishes Warehouse Automation: AI, Robotics and the Future of Fulfilment</span><span class="evt-score">74</span></div><div class="evt"><span class="evt-date">10.08</span><span class="evt-tag">Research</span><span class="evt-title">L.E.K. publishes AI in Healthcare: opportunities, threats, and the new build-versus-buy equation</span><span class="evt-score">74</span></div><div class="evt"><span class="evt-date">09.01</span><span class="evt-tag">Research</span><span class="evt-title">L.E.K. publishes How AI Is Redrawing the Content Production Value Chain</span><span class="evt-score">74</span></div>
+        <h3>Our read</h3>
+        <div class="judge">A boutique research player: steady vertical AI studies (consumer GEO, clinical trials, the economics of music) with no platform or M&amp;A moves. The evidence structure is narrow — if research pauses, the rank support thins immediately.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 14 / 16</span></div>
+  </section>
+  <section class="slide firm">
+    <div class="top">
+      <div class="rankbadge">#10</div>
+      <div class="who">
+        <h2>Capgemini <span class="en">凯捷</span></h2>
+        <p class="tier">Technology Consulting / SI</p>
+      </div>
+      <div class="indexbox"><small>Relative action index</small><strong>71.6</strong><em class="flat">— Unchanged</em></div>
+    </div>
+    <div class="cols">
+      <div class="left"><img src="images/radar-en-capgemini.png" alt="radar"/><p class="radar-note">Human 9-dim scores (2026-08 research vintage) · 0–5</p></div>
+      <div class="right">
+        <h3>Recent moves (ranked by evidence contribution)</h3>
+        <div class="evt"><span class="evt-date">10.30</span><span class="evt-tag">Client proof</span><span class="evt-title">Capgemini Q3 revenue €6,073M (+12.6%), raises 2026 guidance for the second time as AI demand drives growth</span><span class="evt-score">82</span></div><div class="evt"><span class="evt-date">11.17</span><span class="evt-tag">Research</span><span class="evt-title">Capgemini TechnoVision 2027: AI shifts from assistant to autonomous actor</span><span class="evt-score">72</span></div><div class="evt"><span class="evt-date">11.04</span><span class="evt-tag">Research</span><span class="evt-title">Capgemini releases multi-agent AI research for financial services: institutions accelerating shift for bottom-line value</span><span class="evt-score">72</span></div><div class="evt"><span class="evt-date">10.12</span><span class="evt-tag">Research</span><span class="evt-title">Capgemini report: 68% of automotive organizations use or pilot agentic AI for product development, but only 5% report mature AI governance</span><span class="evt-score">76</span></div>
+        <h3>Our read</h3>
+        <div class="judge">Trend research ahead of platform evidence: TechnoVision 2027 frames the agentic enterprise and the multi-agent orchestration survey carries real data density; a new cross-industry physical-AI and robotics study adds breadth. The engineering base is solid but the proprietary-platform narrative is scattered.</div>
+      </div>
+    </div>
+    <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 15 / 16</span></div>
+  </section>
+
+<section class="slide">
+  <div class="head"><p class="eyebrow">CAVEATS · How to read — and how not to</p><h2>How to read it, and how not to</h2></div>
+  <div class="body">
+    <div class="endgrid">
+      <div class="endcard"><h3>Three honest caveats</h3><p>① This is a <b>research preview, not an authoritative ranking</b>: the index measures the strength of recent public actions, not overall capability or client口碑 outcomes.<br/><br/>② The board <b>only sees public, verifiable actions</b>: quiet ≠ doing nothing — just no new verifiable signals this week.<br/><br/>③ <b>Negative signals are excluded by design</b>: disputes and incidents are left to market pricing; the board measures forward action.</p></div>
+      <div class="endcard"><h3>Three entries</h3><p><b>The board</b>: updated weekly — who rose, who slipped, the strongest signal, who went quiet — readable in 30 seconds.<br/><br/><b>Per-firm tracker pages</b>: one page per firm with the full event timeline and every source link — built for pre-diligence checks.<br/><br/><b>The AI action self-assessment</b>: score your own organization on the same nine-dimension model, compared dimension by dimension against the 17-firm medians, with a build-evidence checklist for your weakest two.</p></div>
+    </div>
+    <p class="punch" style="margin-top:22px;">The board moves, every week: <span style="color:#16418C;">consultingrank.netlify.app</span> · Praxis Advisory</p>
+  </div>
+  <div class="foot"><span>AI Consulting Action Ranking · Issue 21 · Data as of 2026-11-28</span><span>Praxis Advisory · 16 / 16</span></div>
+</section>
+
+</body></html>
