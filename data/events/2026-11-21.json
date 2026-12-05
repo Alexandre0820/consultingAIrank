@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "published",
-    "note": "39 net-new events for the 2026-11-21 round (window Nov 16-21; +3 backfilled after insight-page checks for low-coverage firms)"
+    "note": "39 net-new events for the 2026-11-21 round (window Nov 16-21; +3 backfilled after insight-page checks for low-coverage firms) | 2026-12-05 修订：回填 9 条（Oliver Wyman×4、Capgemini×2、McKinsey×1、L.E.K.×1、KPMG UK×1）"
   },
   "events": [
     {
@@ -874,6 +874,177 @@
       "dimension_tags": [
         "governance_risk",
         "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-11-16",
+      "type": "research",
+      "title": "McKinsey 发布《AI in Asia: Reimagining insurance operations through agentic AI》",
+      "title_en": "McKinsey publishes 'AI in Asia: Reimagining insurance operations through agentic AI'",
+      "summary": "McKinsey 于 2026-11-16 发布研究：亚太保险公司可以围绕 AI 与 agent 带来的新可能重新设计保险运营，从而从 agentic AI 中获取价值。",
+      "summary_en": "McKinsey published 'AI in Asia: Reimagining insurance operations through agentic AI' on November 16, 2026, on how insurers in Asia-Pacific can realize value from agentic AI by redesigning insurance operations around what AI and agents now make possible.",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/ai-in-asia-reimagining-insurance-operations-through-agentic-ai",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "oliver_wyman",
+      "date": "2026-11-20",
+      "type": "research",
+      "title": "Oliver Wyman 发布《Turning AI governance into an AI accelerator》",
+      "title_en": "Oliver Wyman publishes 'Turning AI governance into an AI accelerator' (How AI governance enables faster, safer AI scaling)",
+      "summary": "Oliver Wyman 于 2026-11-20 发布观点：从零散的 AI 试点到广泛的生产力工具铺开，许多部署缺乏从创意到生产再到可衡量价值的可复制路径；良好的 AI 治理可以成为规模化 AI 的加速器（引用 Oliver Wyman Forum《2026 CEO Agenda》报告）。",
+      "summary_en": "Oliver Wyman published 'Turning AI governance into an AI accelerator' on November 20, 2026, arguing that varied AI deployment patterns often lack a repeatable path from idea to production to measurable value and that governance can speed up safer AI scaling (citing the Oliver Wyman Forum's 2026 CEO Agenda report).",
+      "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/how-ai-governance-helps-enterprises-scale-ai.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 68,
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ]
+    },
+    {
+      "company_id": "oliver_wyman",
+      "date": "2026-11-17",
+      "type": "research",
+      "title": "Oliver Wyman 发布《Which agentic AI decisions belong to the CEO and the ExCo?》",
+      "title_en": "Oliver Wyman publishes 'Which agentic AI decisions belong to the CEO and the ExCo?'",
+      "summary": "Oliver Wyman 于 2026-11-17 发布观点：虽然 agentic AI 的设计与实施主要由 CIO 和 IT 部门负责，但要释放其全部潜力，取决于 CEO 与执行委员会必须亲自做出的五项决策。",
+      "summary_en": "Oliver Wyman published 'Which agentic AI decisions belong to the CEO and the ExCo?' on November 17, 2026, setting out five decisions the CEO and executive committee must make before agentic AI can reach its full potential, even though the CIO and IT function lead design and implementation.",
+      "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/agentic-ai-five-ceo-decisions.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 68,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "oliver_wyman",
+      "date": "2026-11-16",
+      "type": "research",
+      "title": "Oliver Wyman 发布《Agentic AI — a new opportunity for railroads to win freight》",
+      "title_en": "Oliver Wyman publishes 'Agentic AI — a new opportunity for railroads to win freight'",
+      "summary": "Oliver Wyman 于 2026-11-16 发布文章：基于「Bridging the rail-shipper gap」研究，货运客户希望铁路在响应速度等方面改进，agentic AI 为铁路赢得货源提供了新机会。",
+      "summary_en": "Oliver Wyman published 'Agentic AI — a new opportunity for railroads to win freight' on November 16, 2026, drawing on its 'Bridging the rail-shipper gap' research on where freight customers want rail to improve.",
+      "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/agentic-ai-railroads-win-freight.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "oliver_wyman",
+      "date": "2026-11-16",
+      "type": "research",
+      "title": "Oliver Wyman 发布《Rethinking trust in digital assets and agentic payments》",
+      "title_en": "Oliver Wyman publishes 'Rethinking trust in digital assets and agentic payments' (Building a modular trust framework for digital finance)",
+      "summary": "Oliver Wyman 于 2026-11-16 发布文章：随着支付变得更快、更可编程，用于确立身份、权限与合规的流程仍与单一机构和账户绑定，金融机构因此难以信任来自其他机构的外部证据，文章提出面向数字金融的模块化信任框架。",
+      "summary_en": "Oliver Wyman published 'Rethinking trust in digital assets and agentic payments' on November 16, 2026: as payments become faster and more programmable, the processes used to establish identity, authority and compliance remain tied to individual institutions, and the article proposes a modular trust framework for digital finance.",
+      "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/rethinking-trust-digital-assets-agentic-payments.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "governance_risk"
+      ]
+    },
+    {
+      "company_id": "capgemini",
+      "date": "2026-11-20",
+      "type": "research",
+      "title": "凯捷发布《The shelf doesn't wait》：用 agentic AI 提升消费品供应链响应速度",
+      "title_en": "Capgemini publishes 'The shelf doesn't wait': how agentic AI can improve supply chain responsiveness in consumer products",
+      "summary": "凯捷于 2026-11-20 发布文章：agentic AI 可以提升消费品供应链的响应速度，实现更快的决策、更强的韧性与人工监督。",
+      "summary_en": "Capgemini published 'The shelf doesn't wait' on November 20, 2026, on how agentic AI can improve supply chain responsiveness in consumer products, enabling faster decisions, greater resilience and human oversight.",
+      "url": "https://www.capgemini.com/insights/expert-perspectives/the-shelf-doesnt-wait/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "capgemini",
+      "date": "2026-11-18",
+      "type": "research",
+      "title": "凯捷发布《Beyond the Queue: Rethinking operational excellence in the age of AI》",
+      "title_en": "Capgemini publishes 'Beyond the Queue: Rethinking operational excellence in the age of AI'",
+      "summary": "凯捷于 2026-11-18 发布文章：客户运营的未来不在于做得更多，而在于持续、规模化地做得更好。",
+      "summary_en": "Capgemini published 'Beyond the Queue: Rethinking operational excellence in the age of AI' on November 18, 2026, arguing that the future of customer operations is not about doing more but doing better consistently, at scale.",
+      "url": "https://www.capgemini.com/insights/expert-perspectives/beyond-the-queue-rethinking-operational-excellence-in-the-age-of-ai/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "lek",
+      "date": "2026-11-20",
+      "type": "research",
+      "title": "L.E.K. 发布《The AI Answer is the New Digital Shelf》",
+      "title_en": "L.E.K. publishes 'The AI Answer is the New Digital Shelf: Does Your Brand Appear When the Consumer Asks?'",
+      "summary": "L.E.K. 于 2026-11-20 发布零售研究：当消费者向 AI 提问时，AI 给出的答案正在成为品牌的新「数字货架」，品牌需要确保自己出现在消费者的提问结果中。",
+      "summary_en": "L.E.K. published 'The AI Answer is the New Digital Shelf: Does Your Brand Appear When the Consumer Asks?' on November 20, 2026, on AI answers becoming the new digital shelf for brands.",
+      "url": "https://www.lek.com/insights/retail/ai-answer-new-digital-shelf-does-your-brand-appear-when-consumer-asks",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "kpmg",
+      "date": "2026-11-19",
+      "type": "research",
+      "title": "KPMG 英国发布观点《Unlocking measurable value from AI》",
+      "title_en": "KPMG UK publishes viewpoint 'Unlocking measurable value from AI'",
+      "summary": "KPMG 英国于 2026-11-19 发布署名观点：对许多企业而言 AI 的投资回报尚未得到证明，但以战略性、系统性的方式推进，AI 的价值毋庸置疑。",
+      "summary_en": "KPMG UK published the viewpoint 'Unlocking measurable value from AI' on November 19, 2026, arguing that while the ROI of AI is not yet proven for many businesses, approached strategically and systematically the value is not in doubt.",
+      "url": "https://kpmg.com/uk/en/insights/ai/unlocking-measurable-value-from-ai.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
       ]
     }
   ]
