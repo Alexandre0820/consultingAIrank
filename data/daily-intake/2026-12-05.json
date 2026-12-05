@@ -7,20 +7,26 @@
     "collection_method": "六通道扫描：①RSS 查询矩阵 22 条（17 家逐家 + 并购/人才/主题专项，when:9d）；②28 个官方 newsroom/insights 页浏览器直取；③官方 RSS 直连（McKinsey、Capgemini）；④官网域内检索（site: 限定 RSS，含 Anthropic/NVIDIA/OpenAI/Google/Microsoft/Databricks/ServiceNow/Snowflake 等合作方官网）；⑤约 150 条候选文章页逐条核实日期；⑥贸易媒体与新闻稿线（Consultancy.*、PR Newswire/GlobeNewswire）。本期净新增 49 条入榜；回填 22 条（11-28 期 +6、11-21 期 +9、11-15 期 +2、10-03 期 +5）。",
     "notes": "剔除说明——①旧文重索引：McKinsey《Gen AI: A cognitive industrial revolution》为 2024-06 文章、12-04 被重新索引，不入榜；②二次报道：KPMG Clara intelligence 2027 铺开（库内 11-17 已有）、BCG×Schneider Electric（11-19 已有）、Capgemini 59% 成本超支调查（11-18 已有）不重复入榜；③非名单公司误命中：Roland Berger『Gulf banking imperative』实为 Camunda 作者文章、Monitor『Boards approving AI budgets』实为 Verdant Data、FTI『GCC AI build-out』实为 Submer 新闻稿、OW『法律行业 AI 研究』为第三方文章引用；④负面信号按 2026-11-08 决策不入池。覆盖结论——Roland Berger（AI 专题页 59 篇全量核对日期，近 30 天无 AI 新出版物）、L.E.K.（官网最新 16 篇 insights 无本期 AI 文章）、Strategy&、A&M（官网被拦截，仅能依赖 RSS）本期无可验证新事件。",
     "recheck_2026_12_05": {
-      "scope": "本人复核（子代理三轮 11 次均因请求过多/模型繁忙失败，改为主会话脚本化复核）",
-      "net_changes": "+3 AWS FDE Competency launch-Partner signals (Accenture, Deloitte, PwC; Nov 29, AWS APN Blog); bolttech×AWS×Bain re-sourced to the AWS press release (Dec 2, vendor_official, high); −1 PwC directors survey (official release Sep 23 → backfilled to the 2026-09-25 period)",
+      "scope": "本人复核（子代理三轮 11 次均因请求过多/模型繁忙失败，改为主会话脚本化复核）；子代理第 4 次尝试（Explore，四家零收录公司独立复查）启动后即报“模型繁忙”失败，四家由主会话脚本补查",
+      "net_changes": "+3 AWS FDE Competency launch-Partner signals (Accenture, Deloitte, PwC; Nov 29, AWS APN Blog); bolttech×AWS×Bain re-sourced to the AWS press release (Dec 2, vendor_official, high); −1 PwC directors survey (official release Sep 23 → backfilled to the 2026-09-25 period)；零收录公司补查 +3：L.E.K. 定制 AI 工作流情感分析（11-30，64）、A&M《The A&M Edge》首集（官方 YouTube uploadDate 12-01，60）、罗兰贝格智慧城市运营模式报告（12-03，64）→ 本周 54 条、15/17 家有事件",
       "backfills": "阿联酋政府×埃森哲（WAM 11-27 → 2026-11-28 期）；安永马来西亚×SAINS（官方稿 10-06 → 2026-10-11 期）；PwC 董事调查（官方稿 09-23 → 2026-09-25 期）",
       "evaluated_not_entered": [
         "Oliver Wyman 收购 Synpulse（11-19）— 已在库（84 分），无需改动",
         "Oliver Wyman 任命 George Netherton 为全球保险业务主管（12-01）— 人才任命，不入池",
         "FII Institute × FTI 预防卫生准备度指数（11-16）— 非 AI 主题，不入池",
         "麦肯锡新闻室、EY 新闻室、Roland Berger Think:Act、凯捷新闻稿、FTI、微软/谷歌云/SAP/甲骨文/CrowdStrike/Palo Alto/UiPath 合作方官网 — 窗口内无新增",
-        "A&M 官网仍为 Access Denied（Akamai），本期未能直取"
+        "A&M 官网仍为 Access Denied（Akamai），本期未能直取",
+        "Roland Berger《Global automotive supplier study 2027》（12-04）— AI 仅为五个主题之一，未入池（见 w17）",
+        "Strategy&《Beyond monetization》（December 2026）— 非 AI 主题，未入池（见 w18）",
+        "Healthcare Brew 12-03 引用 Strategy& 的旧预估数字 — 二次引用，未入池",
+        "A&M《Workplace Misconduct in the Age of AI》— 索引 12-01，官网 403 无法核实日期，留观察池（见 w16）",
+        "Roland Berger《EV Charging Index 2026》（Consultancy.asia 12-04）— 非 AI 主题"
       ],
       "channels_added": [
         "trade_press_topic_sweep（Consultancy.org AI 专题页）"
       ],
-      "history": "09-25 → 11-28 共 10 期快照按回填逐期重建，rank-history 22 期重算"
+      "history": "09-25 → 11-28 共 10 期快照按回填逐期重建，rank-history 22 期重算",
+      "zero_capture_remaining": "Strategy&（本窗口无 AI 主题官方发布）、Oliver Wyman（本窗口无新发布，最近一条 11-27）"
     }
   },
   "items": [
@@ -133,14 +139,15 @@
       "source_level": "official",
       "confidence": "low",
       "discovery_channel": "google_news_rss",
-      "verification_status": "pending",
+      "verification_status": "merged",
       "dimension_tags": [
         "thought_leadership"
       ],
       "merge_recommendation": "hold",
       "merge_rationale": "索引日期 12-02；alvarezandmarsal.com 对本机所有抓取方式（Playwright、应用内浏览器、WebFetch、阅读代理）均返回 Access Denied（Akamai），页面日期无法核实。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：A&M 官方 YouTube 频道同名视频 uploadDate 为 2026-12-01（首集，约 5 分钟，Dorian Gaertner 主讲），已按 thought_leadership 入榜（research，12-01，60）；官网文章页仍为 Access Denied。"
     },
     {
       "id": "cand-20261205-w5",
@@ -168,7 +175,8 @@
       "merge_recommendation": "hold",
       "merge_rationale": "官网被拦截（同 w4），日期仍未确认；A&M 官网 RSS/新闻稿线亦不可达，建议换网络环境人工核对。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：官网 403、Wayback 无存档，未找到任何日期证据，留观察池。"
     },
     {
       "id": "cand-20261205-w6",
@@ -462,6 +470,85 @@
       "merge_rationale": "付费墙，正文与具体信息（人数、岗位类型）无法核实。",
       "leaderboard_action": "watch_only",
       "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w16",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "alvarez_marsal"
+      ],
+      "company_names": [
+        "Alvarez & Marsal"
+      ],
+      "candidate_event_type": "research",
+      "title": "Workplace Misconduct in the Age of AI: Getting Investigations Right in a Digital World",
+      "summary": "A&M 关于 AI 如何改变职场不当行为与调查方式的文章（Withers 的 LinkedIn 帖与 A&M Facebook 帖曾引用）。",
+      "why_it_matters": "治理与风险维度的思想领导力信号。",
+      "url": "https://www.alvarezandmarsal.com/thought-leadership/workplace-misconduct-in-the-age-of-ai-getting-investigations-right-in-a-digital-world",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "复核：仅 Google News 索引日期 12-01；官网全站 403（含 robots.txt/sitemap），Wayback 无存档，页面日期无法核实，不入榜。"
+    },
+    {
+      "id": "cand-20261205-w17",
+      "published_at": "2026-12-04",
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "roland_berger"
+      ],
+      "company_names": [
+        "Roland Berger"
+      ],
+      "candidate_event_type": "research",
+      "title": "Global automotive supplier study 2027 (Pivot or perish)",
+      "summary": "罗兰贝格 12-04 发布的全球汽车供应商研究：EBIT 率从 2015 年 6.7% 降至 2026 年 4.5%，给出三条转型路径；AI 仅为主要洞察之一（采购与客服效率可提升约 45%，但多数企业尚未进入规模化阶段）。",
+      "why_it_matters": "年度旗舰研究，但 AI 只是五个主题之一。",
+      "url": "https://www.rolandberger.com/en/insights/publications/study/global-automotive-supplier-study-2026",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [
+        "thought_leadership"
+      ],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "复核：AI 相关度不足（供应商转型才是主题），未入池；如需放宽口径可按 62 分补入。"
+    },
+    {
+      "id": "cand-20261205-w18",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "strategy_and"
+      ],
+      "company_names": [
+        "Strategy&"
+      ],
+      "candidate_event_type": "research",
+      "title": "Beyond monetization: How can public entities put data to work where it creates the greatest value?",
+      "summary": "Strategy& 中东 Viewpoint（标注 December 2026）：GCC 公共部门数据货币化的四个误区与公共价值创造路径。",
+      "why_it_matters": "数据主题，非 AI 主题。",
+      "url": "https://www.strategyand.pwc.com/m1/en/industries/telecommunications/beyond-data-monetization.html",
+      "source_level": "official",
+      "confidence": "medium",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [
+        "thought_leadership"
+      ],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "复核：全文未见 AI 主题，且页面仅标注到月份，不入池。"
     }
   ]
 }
