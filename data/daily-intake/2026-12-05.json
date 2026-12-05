@@ -5,7 +5,23 @@
     "leaderboard_snapshot_date": "2026-11-28",
     "status": "staging",
     "collection_method": "六通道扫描：①RSS 查询矩阵 22 条（17 家逐家 + 并购/人才/主题专项，when:9d）；②28 个官方 newsroom/insights 页浏览器直取；③官方 RSS 直连（McKinsey、Capgemini）；④官网域内检索（site: 限定 RSS，含 Anthropic/NVIDIA/OpenAI/Google/Microsoft/Databricks/ServiceNow/Snowflake 等合作方官网）；⑤约 150 条候选文章页逐条核实日期；⑥贸易媒体与新闻稿线（Consultancy.*、PR Newswire/GlobeNewswire）。本期净新增 49 条入榜；回填 22 条（11-28 期 +6、11-21 期 +9、11-15 期 +2、10-03 期 +5）。",
-    "notes": "剔除说明——①旧文重索引：McKinsey《Gen AI: A cognitive industrial revolution》为 2024-06 文章、12-04 被重新索引，不入榜；②二次报道：KPMG Clara intelligence 2027 铺开（库内 11-17 已有）、BCG×Schneider Electric（11-19 已有）、Capgemini 59% 成本超支调查（11-18 已有）不重复入榜；③非名单公司误命中：Roland Berger『Gulf banking imperative』实为 Camunda 作者文章、Monitor『Boards approving AI budgets』实为 Verdant Data、FTI『GCC AI build-out』实为 Submer 新闻稿、OW『法律行业 AI 研究』为第三方文章引用；④负面信号按 2026-11-08 决策不入池。覆盖结论——Roland Berger（AI 专题页 59 篇全量核对日期，近 30 天无 AI 新出版物）、L.E.K.（官网最新 16 篇 insights 无本期 AI 文章）、Strategy&、A&M（官网被拦截，仅能依赖 RSS）本期无可验证新事件。"
+    "notes": "剔除说明——①旧文重索引：McKinsey《Gen AI: A cognitive industrial revolution》为 2024-06 文章、12-04 被重新索引，不入榜；②二次报道：KPMG Clara intelligence 2027 铺开（库内 11-17 已有）、BCG×Schneider Electric（11-19 已有）、Capgemini 59% 成本超支调查（11-18 已有）不重复入榜；③非名单公司误命中：Roland Berger『Gulf banking imperative』实为 Camunda 作者文章、Monitor『Boards approving AI budgets』实为 Verdant Data、FTI『GCC AI build-out』实为 Submer 新闻稿、OW『法律行业 AI 研究』为第三方文章引用；④负面信号按 2026-11-08 决策不入池。覆盖结论——Roland Berger（AI 专题页 59 篇全量核对日期，近 30 天无 AI 新出版物）、L.E.K.（官网最新 16 篇 insights 无本期 AI 文章）、Strategy&、A&M（官网被拦截，仅能依赖 RSS）本期无可验证新事件。",
+    "recheck_2026_12_05": {
+      "scope": "本人复核（子代理三轮 11 次均因请求过多/模型繁忙失败，改为主会话脚本化复核）",
+      "net_changes": "+3 AWS FDE Competency launch-Partner signals (Accenture, Deloitte, PwC; Nov 29, AWS APN Blog); bolttech×AWS×Bain re-sourced to the AWS press release (Dec 2, vendor_official, high); −1 PwC directors survey (official release Sep 23 → backfilled to the 2026-09-25 period)",
+      "backfills": "阿联酋政府×埃森哲（WAM 11-27 → 2026-11-28 期）；安永马来西亚×SAINS（官方稿 10-06 → 2026-10-11 期）；PwC 董事调查（官方稿 09-23 → 2026-09-25 期）",
+      "evaluated_not_entered": [
+        "Oliver Wyman 收购 Synpulse（11-19）— 已在库（84 分），无需改动",
+        "Oliver Wyman 任命 George Netherton 为全球保险业务主管（12-01）— 人才任命，不入池",
+        "FII Institute × FTI 预防卫生准备度指数（11-16）— 非 AI 主题，不入池",
+        "麦肯锡新闻室、EY 新闻室、Roland Berger Think:Act、凯捷新闻稿、FTI、微软/谷歌云/SAP/甲骨文/CrowdStrike/Palo Alto/UiPath 合作方官网 — 窗口内无新增",
+        "A&M 官网仍为 Access Denied（Akamai），本期未能直取"
+      ],
+      "channels_added": [
+        "trade_press_topic_sweep（Consultancy.org AI 专题页）"
+      ],
+      "history": "09-25 → 11-28 共 10 期快照按回填逐期重建，rank-history 22 期重算"
+    }
   },
   "items": [
     {
@@ -27,7 +43,7 @@
       "source_level": "official",
       "confidence": "low",
       "discovery_channel": "site_rss_domain_search",
-      "verification_status": "pending",
+      "verification_status": "excluded",
       "dimension_tags": [
         "thought_leadership",
         "delivery_production"
@@ -35,7 +51,8 @@
       "merge_recommendation": "hold",
       "merge_rationale": "Google News 索引日期 12-03，但未出现在 McKinsey 官方 RSS（该 RSS 当期收录到 12-04），无法确认发布日期；教训：索引日期≠发布日期（同期《Gen AI: A cognitive industrial revolution》为 2024 年旧文被重新索引）。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：为麦肯锡主题聚合页（theme hub），非单篇文章，不入池。"
     },
     {
       "id": "cand-20261205-w2",
@@ -56,7 +73,7 @@
       "source_level": "official",
       "confidence": "low",
       "discovery_channel": "site_rss_domain_search",
-      "verification_status": "pending",
+      "verification_status": "excluded",
       "dimension_tags": [
         "thought_leadership",
         "strategy_signal"
@@ -64,7 +81,8 @@
       "merge_recommendation": "hold",
       "merge_rationale": "索引日期 12-04，官方 RSS 未收录，发布日期待核。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：文章原发于 2026-08（LinkedIn 帖子 ID 时间戳 2026-08-05），12-04 被重新索引，非当期事件。"
     },
     {
       "id": "cand-20261205-w3",
@@ -93,7 +111,8 @@
       "merge_recommendation": "hold",
       "merge_rationale": "索引日期 12-02，官方 RSS 未收录，发布日期待核。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：文章日期仍未确认，留在观察池。"
     },
     {
       "id": "cand-20261205-w4",
@@ -257,7 +276,7 @@
       "source_level": "official",
       "confidence": "low",
       "discovery_channel": "site_rss_domain_search",
-      "verification_status": "pending",
+      "verification_status": "merged",
       "dimension_tags": [
         "tech_partnership",
         "delivery_production"
@@ -265,7 +284,8 @@
       "merge_recommendation": "hold",
       "merge_rationale": "页面无发布日期（索引日期 12-03），无法确认是否为本周新增。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：AWS 官方博客 2026-11-29《Move agentic AI into production with AWS FDE Competency Partners》将普华永道列为首批 launch Partner，已按合作方官方渠道入榜（partnership，11-29，68）；普华永道专页作为佐证。"
     },
     {
       "id": "cand-20261205-w10",
@@ -286,7 +306,7 @@
       "source_level": "media",
       "confidence": "medium",
       "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
+      "verification_status": "excluded",
       "dimension_tags": [
         "thought_leadership",
         "industry_coverage"
@@ -294,7 +314,8 @@
       "merge_recommendation": "hold",
       "merge_rationale": "区域版调查且未定位到 PwC Ireland 官方页；强度一般，暂不入榜。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：普华永道爱尔兰 CIO 调查官方落地页为旧页（2024-06-24），非当期事件。"
     },
     {
       "id": "cand-20261205-w11",
@@ -381,7 +402,8 @@
       "merge_recommendation": "hold",
       "merge_rationale": "页面元数据日期为 2026-11-13，页面可见日期出现 September 28, 2026，URL 目录为 /2026/oct/——三者不一致，暂不入榜。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：页面日期仍互相矛盾（元数据 11-13 / 可见 9-28 / URL oct），不入池。"
     },
     {
       "id": "cand-20261205-w14",
@@ -402,7 +424,7 @@
       "source_level": "media",
       "confidence": "low",
       "discovery_channel": "google_news_rss",
-      "verification_status": "pending",
+      "verification_status": "excluded",
       "dimension_tags": [
         "thought_leadership",
         "strategy_signal"
@@ -410,7 +432,8 @@
       "merge_recommendation": "hold",
       "merge_rationale": "两篇均为媒体报道，未在 bcg.com 定位到对应的官方文章；待找到官方页后回填。",
       "leaderboard_action": "watch_only",
-      "matched_leaderboard_event_id": null
+      "matched_leaderboard_event_id": null,
+      "recheck_resolution": "复核：BCG 认知超载研究原文发布于 2026-03-05，12 月两篇媒体报道为二次传播，不入池；加拿大报告（HR Director 12-02）未找到官方稿，不追。"
     },
     {
       "id": "cand-20261205-w15",

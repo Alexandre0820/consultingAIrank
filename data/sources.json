@@ -153,6 +153,15 @@
           "notes": "欧洲区补充"
         },
         {
+          "id": "consultancy_org_ai_topic",
+          "name": "Consultancy.org 全球站 AI 专题页（聚合 uk/us/eu/me/asia 各区 AI 标签稿）",
+          "url": "https://www.consultancy.org/news/expertise/ai-genai",
+          "dims": [
+            "全部"
+          ],
+          "notes": "贸易媒体按专题页扫、不按分站首页扫（首页只列最新 20–40 条）。2026-12-05 复核首次运行即发现 2 条历史漏项（阿联酋政府×埃森哲 11-27、安永马来西亚×SAINS 10-06）；命中后必须回溯官方原始发布日期再入榜"
+        },
+        {
           "id": "pr_wires",
           "name": "新闻稿分发线（PR Newswire / Business Wire）",
           "url": "prnewswire.com / businesswire.com 站内搜索",
@@ -252,8 +261,12 @@
       "site: 域内检索只用于发现：Google News 的 pubDate 是索引日期，旧文被重新索引时也会出现（McKinsey 2024 年文章在 12-04 被重新索引）——日期必须回到官方 RSS 或文章页元数据核对",
       "一家官网的 insights 页若列表不显示日期，逐篇取文章页 JSON-LD datePublished（Oliver Wyman、Roland Berger 内嵌数据均可靠）；同一页面出现多个日期且相互矛盾时不入榜",
       "合作方公告一次点名多家名单公司时，作为横向可比证据分别计入各公司（同一 URL、公司名写进标题），并按事件日期回填到对应期",
-      "A&M 官网（Akamai）与 Bain 新闻室（Cloudflare）对无头浏览器返回 Access Denied/挑战页：Bain 用 WebFetch 可读，A&M 需换网络环境人工核对，否则进观察池"
-    ]
+        "A&M 官网（Akamai）与 Bain 新闻室（Cloudflare）对无头浏览器返回 Access Denied/挑战页：Bain 用 WebFetch 可读，A&M 需换网络环境人工核对，否则进观察池",
+        "媒体转载的调研/报告入池前必须回溯官方原始发布日期：PwC 董事调查的 11-30 媒体稿实为 09-23 官方稿、BCG 认知超载研究的 12 月报道实为 3 月旧文（2026-12-05 复核，均按原日期处理）",
+        "贸易媒体按 Consultancy.org 的 AI 专题页扫（聚合各区），分站首页只列最新 20–40 条会漏区域稿；人才任命、非 AI 并购、仅带数字化字样的行业指数不入池（2026-12-05 复核）",
+        "合作类事件的线索出现后补查客户/政府方官方渠道：埃森哲新闻室无稿的阿联酋政府合作首发于阿联酋通讯社 WAM（2026-12-05 复核）",
+        "向历史期回填事件后，必须把该期之后的全部快照逐期重建（amend 循环到最新一期），否则 rank-history 会出现某期有、其后几期无的断层（2026-12-05 复核修复 10-11 至 11-07 五期）"
+      ]
   },
   "miss_log": {
     "purpose": "已发生漏检的记录（防再犯）：每条注明根因与对应修复渠道。负向信号按 2026-11-08 决策不梳理。",
@@ -323,6 +336,24 @@
         "missed": "Capgemini《The shelf doesn't wait》《Beyond the Queue》、L.E.K.《AI Answer is the New Digital Shelf》、PwC India Future AI Experience Lab、KPMG UK《Unlocking measurable value from AI》",
         "root_cause": "官方 RSS/insights 页未逐周直取",
         "fixed_by": "official_rss_feeds + 浏览器直取 insights 页"
+      },
+      {
+        "date": "2026-11-27",
+        "missed": "阿联酋政府与埃森哲等 9 家公司建立 Agentic AI 战略伙伴关系",
+        "root_cause": "埃森哲新闻室无对应稿，首发于阿联酋通讯社（WAM）；RSS 矩阵不覆盖政府/客户侧渠道",
+        "fixed_by": "E_trade_press（Consultancy.org AI 专题页）+ 客户方官方通讯社回溯"
+      },
+      {
+        "date": "2026-10-06",
+        "missed": "安永马来西亚与砂拉越 SAINS 签署数字与 AI 转型备忘录",
+        "root_cause": "发布当周搜索服务故障；此后贸易媒体只扫分站首页（只列最新 20–40 条），区域稿被挤出",
+        "fixed_by": "E_trade_press（Consultancy.org AI 专题页回溯）"
+      },
+      {
+        "date": "2026-09-23",
+        "missed": "PwC 2026 年度公司董事调查（71% 董事认为董事会需加强 AI 技能）",
+        "root_cause": "发布当周漏检；12-05 轮按 11-30 媒体转载误作当周事件收录，未回溯官方稿日期",
+        "fixed_by": "媒体稿入池前回溯官方原始发布日期（12-05 复核撤回并按 09-23 回填）"
       }
     ]
   },

@@ -2,7 +2,7 @@
 
 > 本文档固化 AI咨询行动榜 周更信息采集的完整逻辑：渠道矩阵、查询设计、去重规则、核实标准、打分校准、写入纪律与防错清单。
 > 所有规则都来自实战教训（每条标注出处案例）。配套文件：`data/sources.json`（渠道与查询矩阵的机器可读版）、`SCORING_MODEL.md`（打分方法）、`DATA_SCHEMA.md`（数据结构）。
-> 版本：v1.1 · 2026-12-05 · 维护人：榜单运营（AI 辅助）。v1.1 变更：新增 Step 1b/1c/1d（官方 RSS 直连、官网域内检索、文章页日期批跑）、合作方横向公告处理规则、5 条新漏检记录与 4 条新防错项。
+> 版本：v1.2 · 2026-12-05 · 维护人：榜单运营（AI 辅助）。v1.1 变更：新增 Step 1b/1c/1d（官方 RSS 直连、官网域内检索、文章页日期批跑）、合作方横向公告处理规则、5 条新漏检记录与 4 条新防错项。v1.2 变更（当日复核）：新增 Step 1e（贸易媒体 AI 专题页回溯）、3 条新漏检记录、2 条新防错项（媒体转载日期回溯、回填后重建立整段历史）。
 
 ---
 
@@ -77,6 +77,13 @@ https://news.google.com/rss/search?q={QUERY}&hl=en-US&gl=US&ceid=US:en
 - 页面出现多个互相矛盾的日期（Oliver Wyman CPG 文章：元数据 11-13、可见 9-28、URL 目录 oct）→ 不入榜，进观察池；
 - 站点可达性：Bain（Cloudflare）对无头浏览器返回挑战页、WebFetch 可读；A&M（Akamai）对包括应用内浏览器在内的所有方式返回 Access Denied——进观察池并在周报中标注"未能直取"，不要写成"无事件"。
 
+### Step 1e 贸易媒体 AI 专题页回溯（2026-12-05 复核新增）
+- 入口用 Consultancy.org 的 **AI 专题页** `https://www.consultancy.org/news/expertise/ai-genai`——它聚合 uk / us / eu / me / asia 各区的 AI 标签稿（一页约 60 条，覆盖近 6–8 周）；不要只扫各区分站首页（只列最新 20–40 条，区域性稿件很快被挤出）；
+- 无头浏览器打开后按 17 家名单公司名过滤，再逐条取文章页 `article:published_time`（Consultancy 系站点均稳定给出）；专题页里约七成是已入榜事件的二次报道，先查重；
+- **命中后回溯官方原始发布**，日期以官方稿为准（安永×SAINS：Consultancy.asia 稿 12-04，EY 官方新闻稿实为 10-06 → 回填到 10-11 期）；按事件日期回填到对应期；
+- **客户/政府侧首发要补查**：埃森哲新闻室无稿的"阿联酋政府 Agentic AI 合作"，首发于阿联酋通讯社 WAM（JS 渲染页，需浏览器打开取日期）——RSS 矩阵对政府/客户侧渠道覆盖弱，合作类事件发现线索后要查客户方官方渠道；
+- 不入池：人才任命、非 AI 并购、只带"数字化"字样的行业指数（FII×FTI 预防卫生指数等）。
+
 ### Step 2 WebSearch 定向核实与补充
 RSS 负责"发现"，WebSearch 负责：
 - **查证传闻**（日期、数字、是否真实发生）——如 Accenture "10-28 财报"传闻靠财年日历排除；
@@ -149,7 +156,7 @@ RSS 负责"发现"，WebSearch 负责：
 | T1 官方一手 | newsroom（17 家）、insights 直取、IR 日历、案例页/careers 基线 | 每周 | 主干；insights 直取修复了全部白皮书漏检 |
 | T1 补充 | **官方 RSS 直连**（McKinsey、Capgemini） | 每周 | pubDate 即官方发布日期；McKinsey 的唯一稳定通道（2026-12-05 一次找回 4 篇漏检） |
 | T2 合作方生态 | OpenAI/Anthropic/Microsoft/Google/ServiceNow/CrowdStrike 等公告页 | 每周 | TalentNeuron 漏检的修复渠道 |
-| T3 贸易媒体与聚合 | **Google News RSS**、Consultancy.uk/.us/.me、PR Newswire/Business Wire、Reuters/FT | 每周 | 人才任命与 M&A 首发地（OW Badman、PwC Priest 线索来源）；RSS 首轮即捕获 6 条 |
+| T3 贸易媒体与聚合 | **Google News RSS**、**Consultancy.org AI 专题页**（聚合各区，勿只扫分站首页）、PR Newswire/Business Wire、Reuters/FT | 每周 | 人才任命与 M&A 首发地（OW Badman、PwC Priest 线索来源）；RSS 首轮即捕获 6 条；专题页回溯一次找回 2 条历史漏项（12-05 复核） |
 | T3 补充 | **官网域内检索**（`site:` 限定 RSS，含 Anthropic/NVIDIA 等合作方官网） | 每周 | 绕开反爬与 JS 渲染的列表页；索引日期需二次核对（2026-12-05） |
 | T4 结构化第三方 | 分析师机构、事件日历、政府合同记录 | 月度/事件驱动 | 校准用，不计分 |
 | T5 中文本土 | 36氪/晚点/财新、本土公众号 | 样本扩展时激活 | 本土机构样本加入后为主渠道 |
@@ -189,6 +196,9 @@ RSS 负责"发现"，WebSearch 负责：
 | 11-12 | KPMG 将 Anthropic Claude Mythos 用于四大客户安全场景 | 合作方渠道未扫，只有 Consulting.us 二次报道 | 合作方渠道 + 官网域内检索（12-05 回填） |
 | 10-02 | Anthropic 启动 Claude Frontier Academy（首批 cohort 含 Accenture、Bain、Capgemini、Deloitte、McKinsey） | 合作方 newsroom 未纳入周扫 | C_partner_channels（anthropic.com/news，12-05 回填） |
 | 11-18 → 11-23 | Capgemini×2、L.E.K.《AI Answer is the New Digital Shelf》、PwC India Future AI Experience Lab、KPMG UK 观点 | 官方 RSS / insights 页未逐周直取 | official_rss_feeds + insights 页直取（12-05 回填） |
+| 11-27 | 阿联酋政府与埃森哲等 9 家公司建立 Agentic AI 战略伙伴关系 | 埃森哲新闻室无对应稿，首发于阿联酋通讯社（WAM）；RSS 矩阵不覆盖政府/客户侧渠道 | 贸易媒体 AI 专题页 + 客户方官方通讯社回溯（12-05 复核回填） |
+| 10-06 | 安永马来西亚与砂拉越 SAINS 签署数字与 AI 转型备忘录 | 发布当周搜索服务故障；贸易媒体只扫分站首页，区域稿被挤出 | 贸易媒体 AI 专题页回溯（12-05 复核回填） |
+| 09-23 | PwC 2026 年度公司董事调查 | 发布当周漏检；12-05 轮按 11-30 媒体转载误作当周事件 | 媒体稿入池前回溯官方稿日期（12-05 复核撤回并回填） |
 
 每条新漏检：先补数（按窗口归属回填），再追根因（渠道缺口 or 流程缺口），最后更新本文件与 sources.json。
 
@@ -207,7 +217,9 @@ RSS 负责"发现"，WebSearch 负责：
 9. **索引日期 ≠ 发布日期**：site: 检索和 RSS 的 pubDate 只是线索，入榜日期必须来自官方 RSS 或文章页元数据（McKinsey 2024 年旧文被重新索引，差点当成新事件）；
 10. **一份公告的多个发布节点合并为一条**（McKinsey《The AI value gap》12-02 与配套文章 12-04；KPMG CEO 展望的 TMT 版 11-30 与银行版 12-02；Deloitte TMT Predictions 2027 的新闻稿与各章节）；
 11. **非名单主体误命中**：公司名出现在文章里不等于事件主体——Roland Berger"Gulf banking"文章实为 Camunda 作者、Monitor"Boards"文章实为 Verdant Data、FTI"GCC"稿件实为 Submer 新闻稿；写入前核对作者/发布方；
-12. **"无事件"必须有实证**：下"本期安静"结论前，至少完成官网域内检索 + insights 页直取（Roland Berger 59 篇、L.E.K. 16 篇逐篇取日期）；官网被拦截（A&M）时写"未能直取"，不写"无事件"。
+12. **"无事件"必须有实证**：下"本期安静"结论前，至少完成官网域内检索 + insights 页直取（Roland Berger 59 篇、L.E.K. 16 篇逐篇取日期）；官网被拦截（A&M）时写"未能直取"，不写"无事件"；
+13. **媒体转载 ≠ 新事件**：媒体报道的"调查/报告"先回溯官方原始发布日期——PwC 董事调查的 11-30 媒体稿，官方新闻稿实为 09-23；BCG"AI 认知超载"研究的 12 月报道实为 3 月旧文。官方稿日期在窗口外的一律不进当期（按原日期回填或排除）；
+14. **回填后重建立整段历史**：向历史期回填事件后，把该期之后的**所有**快照逐期重建（amend 循环到最新一期），否则 rank-history 会出现"某期有、其后几期无"的断层（12-05 复核修复了 10-11 → 11-07 五期）。
 
 ---
 
