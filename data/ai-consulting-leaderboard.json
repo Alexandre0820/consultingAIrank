@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI咨询行动榜 / AI Consulting Signal Index",
     "version": "standalone-mvp-0.2",
-    "previous_updated_at": "2026-11-28",
-    "updated_at": "2026-12-05",
+    "previous_updated_at": "2026-09-19",
+    "updated_at": "2026-09-25",
     "timezone": "Asia/Shanghai",
     "status": "MVP 数据集，不代表最终排名",
     "method_note": "2026-12-05 期：周更（11-29 至 12-05）。本期执行六通道扫描：RSS 查询矩阵 22 条（17 家逐家 + 并购/人才/主题专项）、28 个官方 newsroom/insights 页浏览器直取、官方 RSS 直连（McKinsey、Capgemini）、官网域内检索（site: 限定 RSS，含 Anthropic、NVIDIA 等合作方官网）、约 150 条候选文章页逐条核实日期、贸易媒体与新闻稿线。查重后净新增 49 条（17 家中 13 家有可验证信号）——Accenture×6（大众 IAV 合资 86、与 Jio 成立新公司 84、村田 72、AFS×Databricks 70、Auchan 70、AFS×Reflection 68）、McKinsey×6（AI value gap 76、算力瓶颈 72 等）、Deloitte×6（扩展 AWS 合作 76、加拿大 AI 交付研究 70 等）、EY×6（EY-Parthenon OneEdge 平台 80、NVIDIA agent 控制 74、Trust in Agentic AI 调查 72 等）、BCG×5（全球零售银行报告 76 等）、KPMG×4（CEO 展望行业版 72、美国劳动者调查 70 等）、PwC×4（AWS Intelligent Cloud Group 78、Armadin 70 等）、Capgemini×4（Top Tech Trends 2027 72 等）、Bain×3、Kearney×2、FTI×2、Monitor Deloitte×1（TMT Predictions 2027 82）。Oliver Wyman、L.E.K.、Roland Berger、A&M、Strategy& 本期无可验证新事件。同期回填 22 条往期漏网（Oliver Wyman 11 月 insights×7、McKinsey×4、Capgemini×2、Anthropic Claude Frontier Academy 合作方公告涉及 5 家等），按事件日期分别计入 11-28、11-21、11-15、10-03 期。评分口径不变：相对行动力指数（当期榜首=100）；锚点：收购/新公司 84–86、平台发布 76–80、旗舰年度研究 76–82、数据型联盟 68–78、常规研究 62–72；来源、置信度、时效权重不变。负面信号按 2026-11-08 决策不梳理；媒体二次报道不重复入榜。",
@@ -1787,17 +1787,17 @@
           ]
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-02",
           "type": "partnership",
-          "title": "bolttech 宣布与 AWS、Bain 合作，在其分销解决方案中加速 agentic AI",
-          "title_en": "Bolttech teams with AWS and Bain & Company to accelerate agentic AI across its distribution solutions",
-          "summary": "保险科技公司 bolttech 于 2026-12-03 宣布，在 AWS re:Invent 期间与 AWS 和 Bain & Company 达成合作，在其分销解决方案中加速 agentic AI 的落地。",
-          "summary_en": "Insurtech bolttech announced on December 3, 2026 a collaboration with AWS and Bain & Company, announced at AWS re:Invent, to accelerate agentic AI across its distribution solutions.",
-          "url": "https://wisevoter.com/world/2026/12/03/bolttech-agentic-ai-aws-bain-collaboration",
-          "source_level": "media",
-          "confidence": "medium",
-          "discovery_channel": "google_news_rss",
-          "verification_status": "single_source",
+          "title": "bolttech 与 AWS、Bain 签署新的合作协议，构建 AI-native 运营模式以加速 agentic AI 落地",
+          "title_en": "bolttech signs new collaboration with AWS and Bain & Company to build an AI-native operating model and scale agentic AI",
+          "summary": "保险科技公司 bolttech 于 2026-12-02 在 AWS re:Invent 宣布与 AWS 和 Bain 达成新的合作协议：Bain 协助 bolttech 重新设计端到端业务流程、决策权与工作方式，建立可扩展的 AI-native 运营模式，AWS 提供 AI 技术与基础设施。bolttech 称与 AWS 的既有合作已把保险产品上线时间缩短一半以上，AI 与自动化最多减少 90% 的人工投入。",
+          "summary_en": "Insurtech bolttech announced a new collaboration agreement with AWS and Bain & Company at AWS re:Invent on December 2, 2026: Bain is helping bolttech reimagine end-to-end business processes, decision rights and ways of working to establish a scalable, AI-native operating model, with AWS providing the AI technologies and infrastructure. bolttech says its ongoing AWS partnership has more than halved insurance program launch times, while AI and automation deliver up to a 90% reduction in manual effort.",
+          "url": "https://press.aboutamazon.com/aws/2026/12/bolttech-accelerates-ai-powered-product-development-and-insurance-program-launches-with-aws-and-bain-company-in-new-collaboration-agreement",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
           "event_score": 70,
           "dimension_tags": [
             "tech_partnership",
@@ -3198,6 +3198,24 @@
           ]
         },
         {
+          "date": "2026-11-29",
+          "type": "partnership",
+          "title": "德勤入选 AWS 首批 Forward Deployed Engineering（FDE）能力认证合作方",
+          "title_en": "Deloitte named a launch Partner for the new AWS Forward Deployed Engineering (FDE) Competency",
+          "summary": "AWS 于 2026-11-29 在 re:Invent 期间宣布推出 Forward Deployed Engineering（FDE）能力认证，授予能够通过持有 AWS 认证的 Forward Deployed Engineers 交付生产级 agentic AI 系统的服务类合作方；德勤位列首批 launch Partners 名单。该认证建立在 AWS 今年早些时候推出的合作方主导 FDE 模式及 10 亿美元投入之上。",
+          "summary_en": "On November 29, 2026 at AWS re:Invent, AWS launched the Forward Deployed Engineering (FDE) Competency, which recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers; Deloitte is among the launch Partners. It builds on the Partner-led FDE motion AWS introduced earlier this year alongside a $1B investment in Forward Deployed Engineering.",
+          "url": "https://aws.amazon.com/blogs/apn/aws-forward-deployed-engineering-competency/",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "tech_partnership",
+            "delivery_production"
+          ]
+        },
+        {
           "date": "2026-11-25",
           "type": "research",
           "title": "Deloitte 发布《2026 秋季欧洲 CFO 调查》",
@@ -3941,21 +3959,21 @@
           ]
         },
         {
-          "date": "2026-11-30",
-          "type": "research",
-          "title": "普华永道年度公司董事调查：美国上市公司董事会缺乏监督 AI 所需的信息与专业能力",
-          "title_en": "PwC Annual Corporate Directors Survey: US public company boards lack the information and expertise to oversee AI",
-          "summary": "普华永道对 599 名美国上市公司董事的调查显示，多数董事会缺乏监督 AI 所需的信息与专业能力：82% 的董事自评 AI 知识为一般或偏低，或认为所获得的 AI 成果与风险信息不足。",
-          "summary_en": "PwC's survey of 599 US public company directors finds most boards lack adequate information and expertise to oversee AI: 82% rate their own AI knowledge as average or poor, or say the information they receive on AI results and risks is insufficient.",
-          "url": "https://wisevoter.com/world/us/2026/11/30/public-company-boards-lack-ai-oversight-expertise",
-          "source_level": "media",
-          "confidence": "medium",
-          "discovery_channel": "google_news_rss",
-          "verification_status": "partially_verified",
-          "event_score": 70,
+          "date": "2026-11-29",
+          "type": "partnership",
+          "title": "普华永道入选 AWS 首批 Forward Deployed Engineering（FDE）能力认证合作方",
+          "title_en": "PwC named a launch Partner for the new AWS Forward Deployed Engineering (FDE) Competency",
+          "summary": "AWS 于 2026-11-29 在 re:Invent 期间宣布推出 Forward Deployed Engineering（FDE）能力认证，授予能够通过持有 AWS 认证的 Forward Deployed Engineers 交付生产级 agentic AI 系统的服务类合作方；普华永道位列首批 launch Partners 名单。该认证建立在 AWS 今年早些时候推出的合作方主导 FDE 模式及 10 亿美元投入之上。 普华永道官网亦已上线 AWS FDE Competency 专页。",
+          "summary_en": "On November 29, 2026 at AWS re:Invent, AWS launched the Forward Deployed Engineering (FDE) Competency, which recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers; PwC is among the launch Partners. It builds on the Partner-led FDE motion AWS introduced earlier this year alongside a $1B investment in Forward Deployed Engineering. PwC has also published a dedicated AWS FDE Competency page.",
+          "url": "https://aws.amazon.com/blogs/apn/aws-forward-deployed-engineering-competency/",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 68,
           "dimension_tags": [
-            "governance_risk",
-            "thought_leadership"
+            "tech_partnership",
+            "delivery_production"
           ]
         },
         {
@@ -4227,6 +4245,24 @@
             "industry_coverage"
           ],
           "event_score": 72
+        },
+        {
+          "date": "2026-09-23",
+          "type": "research",
+          "title": "普华永道发布《2026 年度公司董事调查》：董事会 AI 能力与信息缺口凸显",
+          "title_en": "PwC releases its 2026 Annual Corporate Directors Survey: boards face widening AI expertise and information gaps",
+          "summary": "普华永道于 2026-09-23 发布年度公司董事调查：71% 的董事认为董事会最需加强 AI 技能以实现有效监督（是第二位选项的两倍多）；82% 的董事评价董事会所获得的、关联 AI 成果、风险与业务表现的信息为一般、差或未提供；69% 将网络安全、数据隐私或知识产权风险列为首要 AI 相关担忧。该条发布时漏检；12-05 轮曾按 11-30 媒体转载误收，复核后按官方新闻稿日期回填至本期。",
+          "summary_en": "PwC released its 2026 Annual Corporate Directors Survey on September 23, 2026: 71% of directors say their boards need to strengthen AI skills to provide more effective oversight — more than twice the next-highest response; 82% rate the information linking AI outcomes, risks and business performance as fair, poor or not provided; 69% name cybersecurity, data privacy or IP risks as their top AI-related concern. Missed at release; first captured from Nov 30 secondary coverage during the 12-05 round, then re-dated to the official release and backfilled on recheck.",
+          "url": "https://www.pwc.com/us/en/about-us/newsroom/press-releases/pwc-2026-annual-corporate-directors-survey.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_page_lookup_on_recheck",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "governance_risk",
+            "thought_leadership"
+          ]
         },
         {
           "date": "2026-09-02",
@@ -4809,6 +4845,24 @@
           "dimension_tags": [
             "thought_leadership",
             "strategy_signal"
+          ]
+        },
+        {
+          "date": "2026-10-06",
+          "type": "partnership",
+          "title": "安永马来西亚与砂拉越 SAINS 签署合作备忘录，推进数字与 AI 转型",
+          "title_en": "EY Malaysia and SAINS forge strategic collaboration to advance digital and AI transformation in Sarawak",
+          "summary": "EY 马来西亚于 2026-10-06 发布新闻稿：旗下 Ernst & Young Consulting 与砂拉越州属 ICT 公司 SAINS 在古晋 IDECS 2026 期间签署合作备忘录，将围绕数字转型、AI 采用、能力建设、创新与治理，探索支持公共部门及州关联生态的机会。该条发布时恰逢搜索服务故障漏检，于 12-05 轮复核贸易媒体时发现，按官方新闻稿回填。",
+          "summary_en": "EY Malaysia announced on October 6, 2026 that Ernst & Young Consulting and Sarawak Information Systems (SAINS) formalized a Memorandum of Understanding at IDECS 2026 in Kuching to explore opportunities supporting digital transformation, AI adoption, capability building, innovation and governance across the public sector and the broader state-linked ecosystem. Missed during that round's search outage; found via a trade-press sweep and backfilled against the official press release during the 12-05 round recheck.",
+          "url": "https://www.ey.com/en_my/newsroom/2026/10/ey-malaysia-sains-collaborate-to-advance-digital-ai-transformation-in-sarawaksia",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "trade_press_topic_sweep",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "tech_partnership",
+            "industry_coverage"
           ]
         },
         {
@@ -5562,6 +5616,43 @@
             "client_value_proof",
             "industry_coverage",
             "delivery_production"
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "type": "partnership",
+          "title": "埃森哲入选 AWS 首批 Forward Deployed Engineering（FDE）能力认证合作方",
+          "title_en": "Accenture named a launch Partner for the new AWS Forward Deployed Engineering (FDE) Competency",
+          "summary": "AWS 于 2026-11-29 在 re:Invent 期间宣布推出 Forward Deployed Engineering（FDE）能力认证，授予能够通过持有 AWS 认证的 Forward Deployed Engineers 交付生产级 agentic AI 系统的服务类合作方；埃森哲位列首批 launch Partners 名单。该认证建立在 AWS 今年早些时候推出的合作方主导 FDE 模式及 10 亿美元投入之上。",
+          "summary_en": "On November 29, 2026 at AWS re:Invent, AWS launched the Forward Deployed Engineering (FDE) Competency, which recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers; Accenture is among the launch Partners. It builds on the Partner-led FDE motion AWS introduced earlier this year alongside a $1B investment in Forward Deployed Engineering.",
+          "url": "https://aws.amazon.com/blogs/apn/aws-forward-deployed-engineering-competency/",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "tech_partnership",
+            "delivery_production"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "type": "partnership",
+          "title": "阿联酋政府与埃森哲等 9 家公司建立战略伙伴关系，培养联邦雇员的 Agentic AI 能力",
+          "title_en": "UAE Government launches strategic partnerships with Accenture and eight other companies to build Agentic AI expertise across the federal government",
+          "summary": "据阿联酋通讯社（WAM）2026-11-27 报道，阿联酋政府在国家 Agentic AI 项目的能力建设与培训板块下，与 Etisalat、Inception42、Presight、ai71、微软、谷歌云、甲骨文、AWS 及埃森哲 9 家公司建立战略伙伴关系，支持其史上最大规模的政府培训计划（目标让 8 万多名联邦雇员掌握 Agentic AI 技能）。Consultancy Middle East 11-30 指出，埃森哲将贡献 AI、数字化转型与劳动力发展专长。该条发布时漏检，于 12-05 轮复核贸易媒体时发现并回填。",
+          "summary_en": "Emirates News Agency (WAM) reported on November 27, 2026 that the UAE government launched strategic partnerships with nine companies — Etisalat, Inception42, Presight, ai71, Microsoft, Google Cloud, Oracle, Amazon Web Services and Accenture — under the capacity building and training workstream of the National Agentic AI Project, backing the government's largest training programme, which aims to equip more than 80,000 federal employees with Agentic AI skills. Consultancy Middle East (Nov 30) reports that Accenture will contribute AI, digital transformation and workforce development expertise. Missed at release; found via a trade-press sweep and backfilled during the 12-05 round recheck.",
+          "url": "https://www.wam.ae/en/article/c3gt65y-presence-mansour-bin-zayed-uae-government-launches",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "trade_press_topic_sweep",
+          "verification_status": "verified",
+          "event_score": 72,
+          "dimension_tags": [
+            "tech_partnership",
+            "delivery_production",
+            "industry_coverage"
           ]
         },
         {

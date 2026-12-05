@@ -2,30 +2,10 @@
   "meta": {
     "refresh_date": "2026-09-25",
     "comparison_start": "2026-09-19",
-    "description": "Net-new events merged during this refresh. Window: 2026-09-20 to 09-25. Accenture added two official signals (Volvo Cars joins the Accenture-Google Cloud Horizon open-source gen-AI software platform 09-22; strategic investment in Within's work-to-agent platform 09-23). Deloitte launched its AI and agentic AI enabled M&A Platform (09-22). KPMG announced the Client Technology & Innovation Group to build AI-native businesses (09-22, effective Oct 1). BCG merged three of six AI publications this week (Five Ways AI Front-Runners 09-24, Frontline Ops AI by BCG X 09-24, Why AI Sales Can't Stop at the Close 09-25); the other three were held to avoid same-week stacking. L.E.K., McKinsey, Bain, PwC, EY, Capgemini, Oliver Wyman, Kearney, FTI Consulting, Alvarez & Marsal, Roland Berger, Strategy&, and Monitor Deloitte had no verifiable net-new public AI signals in the window."
+    "description": "Net-new events merged during this refresh. Window: 2026-09-20 to 09-25. Accenture added two official signals (Volvo Cars joins the Accenture-Google Cloud Horizon open-source gen-AI software platform 09-22; strategic investment in Within's work-to-agent platform 09-23). Deloitte launched its AI and agentic AI enabled M&A Platform (09-22). KPMG announced the Client Technology & Innovation Group to build AI-native businesses (09-22, effective Oct 1). BCG merged three of six AI publications this week (Five Ways AI Front-Runners 09-24, Frontline Ops AI by BCG X 09-24, Why AI Sales Can't Stop at the Close 09-25); the other three were held to avoid same-week stacking. L.E.K., McKinsey, Bain, PwC, EY, Capgemini, Oliver Wyman, Kearney, FTI Consulting, Alvarez & Marsal, Roland Berger, Strategy&, and Monitor Deloitte had no verifiable net-new public AI signals in the window.",
+    "amended_2026_12_05": "复核回填 1 条：PwC 年度公司董事调查（09-23）"
   },
   "events": [
-    {
-      "company_id": "deloitte",
-      "date": "2026-09-22",
-      "type": "platform",
-      "title": "Deloitte 发布 AI 与 agentic AI 驱动的 M&A Platform，覆盖交易执行全流程",
-      "title_en": "Deloitte expands AI and agentic AI capabilities with an M&A platform for smarter deal execution",
-      "summary": "Deloitte 于 2026-09-22（纽约）发布 M&A Platform，把 AI 与 agentic AI 嵌入并购交易的目标筛选、尽调与执行流程，帮助客户更智能、更流畅地完成交易。这是 Deloitte 首次把 agentic AI 产品化到 M&A 这一高价值交易场景，属于自有平台资产扩张。",
-      "summary_en": "On September 22, 2026, Deloitte launched its M&A Platform, embedding AI and agentic AI into target screening, diligence, and deal execution to enable smarter, more streamlined transactions, productizing agentic AI for the high-value M&A scenario as a proprietary platform asset.",
-      "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-announces-ma-platform.html",
-      "source_level": "official",
-      "confidence": "high",
-      "discovery_channel": "daily_intake_web_search",
-      "verification_status": "verified",
-      "dimension_tags": [
-        "proprietary_assets",
-        "delivery_production",
-        "industry_coverage",
-        "strategy_signal"
-      ],
-      "event_score": 82
-    },
     {
       "company_id": "accenture",
       "date": "2026-09-22",
@@ -46,6 +26,27 @@
         "industry_coverage"
       ],
       "event_score": 80
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-09-22",
+      "type": "platform",
+      "title": "Deloitte 发布 AI 与 agentic AI 驱动的 M&A Platform，覆盖交易执行全流程",
+      "title_en": "Deloitte expands AI and agentic AI capabilities with an M&A platform for smarter deal execution",
+      "summary": "Deloitte 于 2026-09-22（纽约）发布 M&A Platform，把 AI 与 agentic AI 嵌入并购交易的目标筛选、尽调与执行流程，帮助客户更智能、更流畅地完成交易。这是 Deloitte 首次把 agentic AI 产品化到 M&A 这一高价值交易场景，属于自有平台资产扩张。",
+      "summary_en": "On September 22, 2026, Deloitte launched its M&A Platform, embedding AI and agentic AI into target screening, diligence, and deal execution to enable smarter, more streamlined transactions, productizing agentic AI for the high-value M&A scenario as a proprietary platform asset.",
+      "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-announces-ma-platform.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "daily_intake_web_search",
+      "verification_status": "verified",
+      "dimension_tags": [
+        "proprietary_assets",
+        "delivery_production",
+        "industry_coverage",
+        "strategy_signal"
+      ],
+      "event_score": 82
     },
     {
       "company_id": "kpmg",
@@ -86,6 +87,25 @@
         "delivery_production"
       ],
       "event_score": 78
+    },
+    {
+      "company_id": "pwc",
+      "date": "2026-09-23",
+      "type": "research",
+      "title": "普华永道发布《2026 年度公司董事调查》：董事会 AI 能力与信息缺口凸显",
+      "title_en": "PwC releases its 2026 Annual Corporate Directors Survey: boards face widening AI expertise and information gaps",
+      "summary": "普华永道于 2026-09-23 发布年度公司董事调查：71% 的董事认为董事会最需加强 AI 技能以实现有效监督（是第二位选项的两倍多）；82% 的董事评价董事会所获得的、关联 AI 成果、风险与业务表现的信息为一般、差或未提供；69% 将网络安全、数据隐私或知识产权风险列为首要 AI 相关担忧。该条发布时漏检；12-05 轮曾按 11-30 媒体转载误收，复核后按官方新闻稿日期回填至本期。",
+      "summary_en": "PwC released its 2026 Annual Corporate Directors Survey on September 23, 2026: 71% of directors say their boards need to strengthen AI skills to provide more effective oversight — more than twice the next-highest response; 82% rate the information linking AI outcomes, risks and business performance as fair, poor or not provided; 69% name cybersecurity, data privacy or IP risks as their top AI-related concern. Missed at release; first captured from Nov 30 secondary coverage during the 12-05 round, then re-dated to the official release and backfilled on recheck.",
+      "url": "https://www.pwc.com/us/en/about-us/newsroom/press-releases/pwc-2026-annual-corporate-directors-survey.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_page_lookup_on_recheck",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ]
     },
     {
       "company_id": "bcg",
