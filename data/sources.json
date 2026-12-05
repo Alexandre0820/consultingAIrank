@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "updated_at": "2026-11-08",
+    "updated_at": "2026-12-05",
     "purpose": "数据源矩阵与周更 runbook。原则：榜单公信力来自『使用统一、可审计、可复现的方法尽量逼近全面』，任何单一渠道都有系统性盲区——本矩阵把过去数周漏检的教训固化为分层渠道。",
     "review_cadence": "每季度复核一次渠道产出率；连续 4 周零产出的渠道降级为月度。"
   },
@@ -18,6 +18,15 @@
             "全部"
           ],
           "notes": "主干扫描，周更必做"
+        },
+        {
+          "id": "official_rss_feeds",
+          "name": "官方 RSS 直连（McKinsey、Capgemini）",
+          "url": "https://www.mckinsey.com/rss ；https://www.capgemini.com/feed/",
+          "dims": [
+            "全部"
+          ],
+          "notes": "curl 可直取，pubDate 即官方发布日期——McKinsey 文章页对 curl/无头浏览器均超时，RSS 是其唯一稳定通道（2026-12-05 验证）；其余 15 家官方 RSS 端点探测为 404/403"
         },
         {
           "id": "publications",
@@ -66,12 +75,12 @@
         {
           "id": "model_vendors",
           "name": "模型厂商生态公告页",
-          "url": "OpenAI / Anthropic / Microsoft / Google Cloud 官方 blog 与 partner 页",
+          "url": "OpenAI / Anthropic / Microsoft / Google Cloud / NVIDIA 官方 newsroom（anthropic.com/news、nvidianews.nvidia.com）",
           "dims": [
             "tech_partnership",
             "delivery_production"
           ],
-          "notes": "点名咨询公司的交付角色公告按 vendor_official 计"
+          "notes": "点名咨询公司的交付角色公告按 vendor_official 计；2026-12-05 实证：Anthropic《Claude Frontier Academy》一次点名 5 家名单公司（10-02），NVIDIA OpenShell 发布点名 EY（12-01）"
         },
         {
           "id": "platform_vendors",
@@ -106,6 +115,15 @@
             "全部"
           ],
           "notes": "2026-11-08 首次运行即捕获本周漏网 6 条；每周固定运行"
+        },
+        {
+          "id": "google_news_site_rss",
+          "name": "Google News RSS 官网域内检索（site:域名 × 关键词 × when:Nd）",
+          "url": "news.google.com/rss/search?q=site:<官方域名> <关键词> when:10d",
+          "dims": [
+            "全部"
+          ],
+          "notes": "绕开 newsroom 列表页的反爬与 JS 渲染，直接拿到官方发布的索引；但索引日期≠发布日期，入榜前必须以官方 RSS/页面日期核对（2026-12-05 实证）"
         },
         {
           "id": "consultancy_uk",
@@ -228,7 +246,13 @@
       "合作方渠道公告按 vendor_official 权重计入（SCORING_MODEL 3.5）",
       "RSS/贸易媒体的二次传播不重复入榜，回溯到官方原始发布",
       "负向信号（争议/诉讼/质量事故）不在榜单范围内：不入池、不计分、不披露——2026-11-08 申报人决策；RSS 渠道遇到此类内容直接忽略",
-      "所有渠道的发现记录 discovery_channel 必须留痕，季度按渠道统计产出率"
+      "所有渠道的发现记录 discovery_channel 必须留痕，季度按渠道统计产出率",
+      "JS 渲染的 insights 页（OW/L.E.K. 等）用浏览器直取，curl 无法获取内容（2026-11-08 验证）",
+      "官方 RSS 直连优先于列表页：McKinsey、Capgemini 用官方 feed 的 pubDate 作为权威发布日期；文章页打不开不影响入榜（2026-12-05 验证）",
+      "site: 域内检索只用于发现：Google News 的 pubDate 是索引日期，旧文被重新索引时也会出现（McKinsey 2024 年文章在 12-04 被重新索引）——日期必须回到官方 RSS 或文章页元数据核对",
+      "一家官网的 insights 页若列表不显示日期，逐篇取文章页 JSON-LD datePublished（Oliver Wyman、Roland Berger 内嵌数据均可靠）；同一页面出现多个日期且相互矛盾时不入榜",
+      "合作方公告一次点名多家名单公司时，作为横向可比证据分别计入各公司（同一 URL、公司名写进标题），并按事件日期回填到对应期",
+      "A&M 官网（Akamai）与 Bain 新闻室（Cloudflare）对无头浏览器返回 Access Denied/挑战页：Bain 用 WebFetch 可读，A&M 需换网络环境人工核对，否则进观察池"
     ]
   },
   "miss_log": {
@@ -269,6 +293,36 @@
         "missed": "Deloitte 合规工具、McKinsey 风险职能、BCG 保险蓝图等 6 条",
         "root_cause": "仅扫新闻室",
         "fixed_by": "D_google_news_rss（首次运行即验证）"
+      },
+      {
+        "date": "2026-11-12/27",
+        "missed": "Oliver Wyman 11 月 AI insights 共 7 篇（CRO 调查、个人 AI agent 与银行、电信 AI 价值、CEO 五项决策、AI 治理加速器等）",
+        "root_cause": "insights 页为 JS 渲染且列表不显示日期，RSS 矩阵对 oliverwyman.com 覆盖弱",
+        "fixed_by": "浏览器直取 insights 页 + 逐篇取 JSON-LD datePublished"
+      },
+      {
+        "date": "2026-11-16/24",
+        "missed": "McKinsey 4 篇 AI 研究（AI readiness gap、Rewiring GCC countries for AI、The unit of activation、AI in Asia 保险）",
+        "root_cause": "仅依赖 Google News RSS 矩阵，未使用 McKinsey 官方 RSS；文章页对浏览器超时",
+        "fixed_by": "官方 RSS 直连（mckinsey.com/rss）"
+      },
+      {
+        "date": "2026-11-12",
+        "missed": "KPMG 将 Anthropic Claude Mythos 用于四大客户安全场景",
+        "root_cause": "合作方渠道与 KPMG US 新闻稿未被矩阵查询覆盖，仅 Consulting.us 二次报道",
+        "fixed_by": "C_partner_channels + 官网域内检索"
+      },
+      {
+        "date": "2026-10-02",
+        "missed": "Anthropic 启动 Claude Frontier Academy（首批 cohort 含 Accenture、Bain、Capgemini、Deloitte、McKinsey）",
+        "root_cause": "合作方 newsroom 未纳入周扫",
+        "fixed_by": "C_partner_channels（anthropic.com/news）"
+      },
+      {
+        "date": "2026-11-18/23",
+        "missed": "Capgemini《The shelf doesn't wait》《Beyond the Queue》、L.E.K.《AI Answer is the New Digital Shelf》、PwC India Future AI Experience Lab、KPMG UK《Unlocking measurable value from AI》",
+        "root_cause": "官方 RSS/insights 页未逐周直取",
+        "fixed_by": "official_rss_feeds + 浏览器直取 insights 页"
       }
     ]
   },
@@ -325,6 +379,18 @@
         ]
       }
     ],
-    "execution_evidence": "2026-11-08 首轮执行：覆盖薄公司共捕获 16 条（Bain 2、OW 2、Kearney 4、RB 1、FTI 2、PwC 3、L.E.K. 2 上期、PwC 上期 1）"
+    "execution_evidence": "2026-11-08 首轮执行：覆盖薄公司共捕获 16 条（Bain 2、OW 2、Kearney 4、RB 1、FTI 2、PwC 3、L.E.K. 2 上期、PwC 上期 1）",
+    "lessons_2026_11_08": [
+      "Google News RSS 对低产量公司（内容在 JS 渲染的 insights 页）覆盖弱：OW 的 agentic AI 调查、Marsh 品牌横幅都是浏览器直取 insights 页才发现的 → Tier 1 的 insights 直取对 Tier-B 公司必须用浏览器而非 curl",
+      "品牌子品牌（Monitor Deloitte、Strategy&）的事件常挂在母公司叙事里：搜子品牌名 + 查母公司渠道双管齐下；Strategy& 的 Datasparq 收购（11-02）就藏在 Consultancy.uk 的 PwC 报道里",
+      "公司名歧义持续存在：Kearney & Company（美国会计公司）与 Kearney 管理咨询是两家，Q7 人才查询命中了前者；Strategy& 的 & 符号、L.E.K. 的点号都要转义"
+    ],
+    "lessons_2026_12_05": [
+      "官方 RSS 是最便宜且日期最权威的通道：McKinsey /rss（50 条，覆盖约 3 周）与 Capgemini /feed/ 可 curl 直取；其余 15 家官方 feed 端点不可用",
+      "site: 域内检索是绕开反爬列表页的发现利器（Accenture 新闻室、KPMG、EY、PwC、BCG、Bain、FTI、OW 的官方发布均由此定位），但索引日期不等于发布日期，旧文会被重新索引",
+      "子代理并行（5 路）在当前账号下会触发『请求过多』限流而全部中断；单会话串行 + 脚本化批跑（RSS、Playwright 文章页核实）更稳，约 150 条候选的日期核实可在一个批跑里完成",
+      "公司名歧义继续出现：『EY』查询需附加 consulting；Kearney、Strategy&、L.E.K. 仍需加引号；主题类查询（theme_*）噪音大，仅作兜底",
+      "薄覆盖公司的『真安静』需要实证：Roland Berger AI 专题页 59 篇全量取日期、L.E.K. 官网最新 16 篇 insights 逐篇取日期，才能下『本期无新事件』的结论"
+    ]
   }
 }

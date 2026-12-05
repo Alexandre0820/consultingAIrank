@@ -1,0 +1,952 @@
+{
+  "meta": {
+    "status": "published",
+    "note": "49 net-new events for the 2026-12-05 round (window Nov 29 – Dec 5): 13 of 17 firms with verifiable AI signals"
+  },
+  "events": [
+    {
+      "company_id": "mckinsey",
+      "date": "2026-12-02",
+      "type": "research",
+      "title": "McKinsey 发布《The AI value gap》：AI 采用无处不在，价值仍在浮现",
+      "title_en": "McKinsey publishes 'The AI value gap: Adoption everywhere, value still emerging'",
+      "summary": "McKinsey 于 2026-12-02 发布 AI 价值差距研究：AI 采用已无处不在，但其影响尚未体现在大多数公司的盈利中，缩小差距需要重新思考运营方式而不只是部署新技术；配套文章《Bridging the AI value gap》于 12-04 发布，指出这是一个组织问题而非技术问题。",
+      "summary_en": "McKinsey published 'The AI value gap: Adoption everywhere, value still emerging' on December 2, 2026: AI adoption is widespread yet its impact has yet to appear in most companies' earnings, and closing the gap requires rethinking how organizations operate; a companion piece, 'Bridging the AI value gap', followed on December 4.",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 76,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "McKinsey QuantumBlack 发布《Fixing the AI bottleneck》：更聪明地分配算力可创造 680 亿美元额外价值",
+      "title_en": "McKinsey QuantumBlack publishes 'Fixing the AI bottleneck': smarter compute allocation could be worth $68 billion",
+      "summary": "McKinsey QuantumBlack 于 2026-12-01 发布研究《Fixing the AI bottleneck: Get more value from the compute you already have》，估算对现有算力进行更聪明的分配可带来约 680 亿美元的额外经济价值。",
+      "summary_en": "On December 1, 2026, McKinsey QuantumBlack published 'Fixing the AI bottleneck: Get more value from the compute you already have', estimating that smarter allocation of compute could be worth $68 billion of additional economic value.",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "thought_leadership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "McKinsey 发布《Agentic supply chain》：面向动荡世界的新型运营模式",
+      "title_en": "McKinsey publishes 'Agentic supply chain: A new operating model for a volatile world'",
+      "summary": "McKinsey 于 2026-12-01 提出 agentic supply chain 运营模式：保持核心运营精简、针对最大风险做结构性布局，并用 AI agents 在短缺出现之前采取行动。",
+      "summary_en": "McKinsey published 'Agentic supply chain: A new operating model for a volatile world' on December 1, 2026, arguing that leaders can keep core operations lean, make structural moves against the biggest risks, and use AI agents to act before shortages hit.",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "thought_leadership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "McKinsey 发布百年科技系列《2016–2026: When AI went to work》",
+      "title_en": "McKinsey publishes '2016–2026: When AI went to work' in its centenary Tech Forward series",
+      "summary": "在成立百年之际，McKinsey 推出回顾每个十年标志性技术的 Tech Forward 系列，《2016–2026: When AI went to work》于 2026-12-01 发布，回顾这十年 AI 走进工作场所的历程。",
+      "summary_en": "As part of Tech Forward, a series marking its centenary that explores the defining technologies of each decade, McKinsey published '2016–2026: When AI went to work' on December 1, 2026.",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/2016-2026-when-ai-went-to-work",
+      "source_level": "official",
+      "confidence": "medium",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "partially_verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "McKinsey 发布《AI is changing the way consumers shop. Are CMOs ready?》",
+      "title_en": "McKinsey publishes 'AI is changing the way consumers shop. Are CMOs ready?'",
+      "summary": "McKinsey 于 2026-12-03 发布研究：以营销活动为中心的时代正在快速过时，但只有不到 10% 的营销职能部门重构了工作方式；文章给出 CMO 可以补齐差距的五项能力。",
+      "summary_en": "McKinsey published 'AI is changing the way consumers shop. Are CMOs ready?' on December 3, 2026, finding that fewer than 10 percent of marketing functions have rebuilt their work for the shift and outlining five capabilities CMOs can use to close the gap.",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "McKinsey 发布《How cash optimization can make AI pay for itself》",
+      "title_en": "McKinsey publishes 'How cash optimization can make AI pay for itself'",
+      "summary": "McKinsey 于 2026-11-30 发布工业行业研究：制造商不必在保护资产负债表与投资 AI 之间二选一，技术本身可以帮助释放现金，为下一波 AI 与自动化投资提供资金。",
+      "summary_en": "McKinsey published 'How cash optimization can make AI pay for itself' on November 30, 2026, arguing that manufacturers do not have to choose between protecting the balance sheet and investing in AI, as the technology itself can free up cash to fund the next wave of AI and automation.",
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "bcg",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "BCG 发布《Global Retail Banking Report 2026》：赢得 AI 优先的银行客户",
+      "title_en": "BCG releases Global Retail Banking Report 2026: Winning the AI-First Banking Customer",
+      "summary": "BCG 于 2026-12-03 发布 2026 全球零售银行报告：模型估算 2025 年有 6,360 亿美元零售银行收入处于「沉睡」状态，且预计还将进一步攀升；用 AI 做金融决策的客户更换银行的可能性最高可达五倍。",
+      "summary_en": "BCG released its Global Retail Banking Report 2026 on December 3, 2026, estimating that $636 billion of 2025 retail banking revenue was inert, a figure it forecasts will keep rising, and finding that customers who use AI for financial decisions are up to five times as likely to switch banks.",
+      "url": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 76,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "bcg",
+      "date": "2026-12-04",
+      "type": "research",
+      "title": "BCG 发布《Good Governance Speeds Up AI Maturity》",
+      "title_en": "BCG publishes 'Good Governance Speeds Up AI Maturity'",
+      "summary": "BCG 于 2026-12-04 发布研究，以「最快的赛车配有最好的刹车」作比：良好的治理不是 AI 成熟的刹车，而是让企业敢于提速的加速器。",
+      "summary_en": "BCG published 'Good Governance Speeds Up AI Maturity' on December 4, 2026, arguing that, like the fastest cars having the best brakes, good governance lets organizations move faster on AI rather than slowing them down.",
+      "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ]
+    },
+    {
+      "company_id": "bcg",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "BCG 发布《Agentic AI in Commercial Vehicle Sales: Lifetime Value》",
+      "title_en": "BCG publishes 'From Transaction to Lifetime Value: Agentic AI in Commercial Vehicle Sales'",
+      "summary": "BCG 于 2026-12-01 发布研究：agentic AI 可释放商用车销售代表 20%–30% 的时间，在不增加人手的前提下提升容量与单笔销售价值。",
+      "summary_en": "BCG published 'From Transaction to Lifetime Value: Agentic AI in Commercial Vehicle Sales' on December 1, 2026, finding that agentic AI can free 20% to 30% of commercial vehicle sales representatives' time and increase the value of each sale without additional headcount.",
+      "url": "https://www.bcg.com/publications/2026/agentic-ai-commercial-vehicle-sales",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 68,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "bcg",
+      "date": "2026-12-04",
+      "type": "research",
+      "title": "BCG 发布《How Agentic AI Changes Factory Relocation Decisions》",
+      "title_en": "BCG publishes 'How Agentic Productivity Gains Change the Factory Upgrade-or-Relocate Decision'",
+      "summary": "BCG 于 2026-12-04 发布研究：agentic AI 与 physical AI 正在重塑制造企业在「改造旧地工厂」与「把生产迁往更具竞争力的地区」之间的选择。",
+      "summary_en": "BCG published 'How Agentic Productivity Gains Change the Factory Upgrade-or-Relocate Decision' on December 4, 2026, showing how agentic AI and physical AI are reshaping the choice between upgrading plants in legacy locations and relocating production.",
+      "url": "https://www.bcg.com/publications/2026/agentic-ai-factory-relocation-decisions",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "bcg",
+      "date": "2026-12-04",
+      "type": "research",
+      "title": "BCG 报告：82% 的东南亚员工经常使用 AI，但仅 20% 清楚雇主的 AI 战略",
+      "title_en": "BCG report: 82% of employees in Southeast Asia use AI regularly, but only 20% understand their employer's AI strategy",
+      "summary": "据 Newsbytes.ph 2026-12-04 报道，BCG 发布的报告显示 82% 的东南亚受访员工经常使用 AI，但只有 20% 清楚了解雇主的 AI 战略及其对自身工作的意义。",
+      "summary_en": "BCG research reported by Newsbytes.ph on December 4, 2026 finds that 82% of employees surveyed in Southeast Asia use AI regularly, while only 20% have a clear understanding of their employer's AI strategy and what it means for their work.",
+      "url": "https://newsbytes.ph/2026/12/04/82-of-se-asian-workers-use-ai-regularly-survey-finds/",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "single_source",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "bain",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "Bain 发布《The AI Bottlenecks Holding Back PE Software Investors》",
+      "title_en": "Bain publishes 'The AI Bottlenecks Holding Back PE Software Investors'",
+      "summary": "Bain 于 2026-12-01 发布文章：基于对 293 位技术高管的调查，开发者当前多完成约 21% 的任务，但代码评审时间增加约 91%；受访者预期一到两年内发布周期速度提升 148%、生产率提升 95%，瓶颈正从编码转向评审与治理。",
+      "summary_en": "Bain published 'The AI Bottlenecks Holding Back PE Software Investors' on December 1, 2026: based on a survey of 293 senior technology leaders, developers now complete roughly 21% more tasks while review time rises about 91%, and respondents expect a 148% improvement in release cycle speed and a 95% productivity uplift within one to two years, shifting bottlenecks from coding to review and governance.",
+      "url": "https://www.bain.com/insights/the-ai-bottlenecks-holding-back-pe-software-investors/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "bain",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "Bain 发布《Industrial Companies Are Struggling to Capture AI Returns》",
+      "title_en": "Bain publishes 'Industrial Companies Are Struggling to Capture AI Returns'",
+      "summary": "Bain 于 2026-12-03 发布 2026 自动化与 AI Pathfinder 调查（n=121）：90% 的工业企业计划提高 AI 支出，但过去两年以降本 11% 以上为目标的企业中仅 41% 达标；只有 18% 设立了 GenAI 卓越中心（跨行业为 27%）。",
+      "summary_en": "Bain published 'Industrial Companies Are Struggling to Capture AI Returns' on December 3, 2026, drawing on its 2026 Automation and AI Pathfinder Survey (n=121): 90% of industrial firms plan to raise AI spending, yet only 41% of those that targeted cost cuts of 11% or more over the past two years reached that level, and only 18% have a GenAI center of excellence versus 27% across industries.",
+      "url": "https://www.bain.com/insights/industrial-companies-are-struggling-to-capture-ai-returns-shap-chart/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "bain",
+      "date": "2026-12-03",
+      "type": "partnership",
+      "title": "bolttech 宣布与 AWS、Bain 合作，在其分销解决方案中加速 agentic AI",
+      "title_en": "Bolttech teams with AWS and Bain & Company to accelerate agentic AI across its distribution solutions",
+      "summary": "保险科技公司 bolttech 于 2026-12-03 宣布，在 AWS re:Invent 期间与 AWS 和 Bain & Company 达成合作，在其分销解决方案中加速 agentic AI 的落地。",
+      "summary_en": "Insurtech bolttech announced on December 3, 2026 a collaboration with AWS and Bain & Company, announced at AWS re:Invent, to accelerate agentic AI across its distribution solutions.",
+      "url": "https://wisevoter.com/world/2026/12/03/bolttech-agentic-ai-aws-bain-collaboration",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "single_source",
+      "event_score": 70,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-11-30",
+      "type": "partnership",
+      "title": "德勤宣布扩展与 AWS 的合作：用经 AWS 培训的工程师改造客户核心系统，支撑企业 AI",
+      "title_en": "Deloitte expands AWS collaboration to modernize clients' core systems for enterprise AI",
+      "summary": "据 Inside Public Accounting 与 Unite.AI 2026-11-30 报道，德勤宣布扩展与 AWS 的合作：部署经 AWS 培训的工程师，帮助企业改造传统核心系统与碎片化数据，为 AI 打底座；德勤税务部门自身也在使用 Amazon Bedrock 辅助客户分析并自动化交叉核对。",
+      "summary_en": "Deloitte announced an expanded collaboration with AWS on November 30, 2026, deploying AWS-trained engineers to help clients modernize legacy core systems and fragmented data for enterprise AI; Deloitte Tax also uses Amazon Bedrock to help prepare client analyses and automate cross-checks.",
+      "url": "https://insidepublicaccounting.com/2026/11/30/deloitte-expands-aws-collaboration-to-modernize-clients-core-systems/",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
+      "event_score": 76,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "德勤加拿大发布《AI is advancing. But is it delivering?》",
+      "title_en": "Deloitte Canada publishes 'AI is advancing. But is it delivering?'",
+      "summary": "德勤加拿大于 2026-11-30 发布研究：AI 采用在加速，但仅有采用并不必然创造业务价值，机会在于重新设计业务、把 AI 投资转化为可衡量的成果。",
+      "summary_en": "Deloitte Canada published 'AI is advancing. But is it delivering?' on November 30, 2026, arguing that adoption alone does not always create business value and that the opportunity is to redesign the business to turn AI investment into measurable value.",
+      "url": "https://www.deloitte.com/ca/en/services/consulting/perspectives/future-of-business-ai.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "德勤发布与 Workday 联盟合作的《AI & The Future of Work in Financial Services》",
+      "title_en": "Deloitte publishes alliance article with Workday: 'AI & The Future of Work in Financial Services'",
+      "summary": "德勤美国于 2026-11-30 发布与 Workday 的联盟合作文章：金融服务领域的 AI 正从新兴能力进入日常运营，劳动力战略、岗位体系与 HR 系统都面临演进压力。",
+      "summary_en": "Deloitte US published an alliance article with Workday, 'AI & The Future of Work in Financial Services', on November 30, 2026, on how AI is moving from emerging capability into daily operations and putting pressure on workforce strategy, job architecture and HR systems.",
+      "url": "https://www.deloitte.com/us/en/alliances/articles/workday-ai-future-of-work-financial-services.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "德勤英国发布《When AI agents go rogue: the new risk inside insurance》",
+      "title_en": "Deloitte UK publishes 'When AI agents go rogue: the new risk inside insurance'",
+      "summary": "德勤英国于 2026-12-03 发布保险业视角文章，讨论 AI agents 失控给保险公司带来的新风险。",
+      "summary_en": "Deloitte UK published the perspective 'When AI agents go rogue: the new risk inside insurance' on December 3, 2026.",
+      "url": "https://www.deloitte.com/uk/en/Industries/insurance/blogs/when-ai-agents-go-rogue-the-new-risk-inside-insurance.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "governance_risk",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-11-30",
+      "type": "partnership",
+      "title": "Ataccama 与德勤中欧推出基于 AWS 的加速器，帮助企业从第一天起让数据 AI-ready",
+      "title_en": "Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one",
+      "summary": "数据信任公司 Ataccama 与德勤中欧于 2026-11-30 宣布推出运行在 AWS 上的行业加速器（面向生命科学与制造业），把关键业务 AI 用例更快推向生产，并内置治理与审计轨迹。",
+      "summary_en": "Ataccama and Deloitte Central Europe announced accelerators running on AWS on November 30, 2026, helping life sciences and manufacturing enterprises make data AI-ready from day one and put business-critical AI use cases into production faster, with built-in governance and audit trails.",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/ataccama-and-deloitte-central-europe-launch-accelerators-running-on-aws-to-help-enterprises-make-data-ai-ready-from-day-one/2480229",
+      "source_level": "vendor_official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-12-03",
+      "type": "partnership",
+      "title": "Bestow 发布 AI 原生迁移技术，与德勤合作帮助寿险承保商改造遗留系统",
+      "title_en": "Bestow unveils AI-native migration technology, works with Deloitte to help carriers modernize legacy systems",
+      "summary": "寿险与年金技术平台 Bestow 于 2026-12-03 发布 AI 原生迁移技术——用 AI 分析并在其平台上重建承保商现有的寿险与年金产品，以减少数月的人工返工；该技术将通过与德勤的合作推向市场，德勤提供精算与数据迁移能力。",
+      "summary_en": "Bestow unveiled AI-native migration technology on December 3, 2026 that uses AI to analyze and recreate a carrier's existing life and annuity products on Bestow's platform, designed to reduce months of manual rework; it will be brought to market through teaming with Deloitte, which contributes actuarial and data migration capabilities.",
+      "url": "https://www.prnewswire.com/news-releases/bestow-unveils-ai-native-migration-technology-works-with-deloitte-to-help-carriers-modernize-legacy-systems-302956309.html",
+      "source_level": "vendor_official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "tech_partnership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "monitor_deloitte",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "Monitor Deloitte 发布《2027 技术、媒体与电信预测》：AI 增长重塑竞争经济学",
+      "title_en": "Monitor Deloitte releases TMT Predictions 2027: AI growth reshapes the economics of competition",
+      "summary": "Monitor Deloitte（德勤）于 2026-12-03 发布 2027 技术、媒体与电信预测：AI 内存芯片紧缺预计将加剧、缓解可能要到数年之后；电信运营商正投资边缘 AI 基础设施，AI 也在重塑网络安全支出。",
+      "summary_en": "Deloitte released its 2027 Technology, Media & Telecommunications Predictions on December 3, 2026: the AI memory chip crunch is expected to worsen with relief possibly years away, telecom operators are investing in edge AI infrastructure, and AI is reshaping cybersecurity spending.",
+      "url": "https://www.deloitte.com/global/en/about/press-room/ai-reshapes-tmt-competition.html",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 82,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "pwc",
+      "date": "2026-11-30",
+      "type": "partnership",
+      "title": "普华永道与 AWS 扩展三年合作，组建 Intelligent Cloud Group 推动企业级 agentic AI",
+      "title_en": "PwC to establish new Intelligent Cloud Group with AWS through expanded three-year collaboration",
+      "summary": "普华永道于 2026-11-30 宣布与 AWS 签署三年战略合作协议，组建全球业务集团 Intelligent Cloud Group，帮助企业围绕 agentic AI 重新设计核心流程并规模化运行、把 AI 投资转化为可衡量的成果；首批从美国、英国等五个市场启动，普华永道自身的业务也将采用同样的方法。",
+      "summary_en": "PwC announced a three-year strategic collaboration agreement with AWS on November 30, 2026 and will form a new Intelligent Cloud Group, a global business group that helps organizations redesign core processes around agentic AI and run them at scale, starting in five countries including the US and the UK, with PwC applying the same approach across its own businesses.",
+      "url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-and-aws-to-accelerate-enterprise-scale-agentic-ai.html",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 78,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "pwc",
+      "date": "2026-12-01",
+      "type": "partnership",
+      "title": "普华永道与 Armadin 达成合作，用 AI 驱动的进攻性安全加强网络防御",
+      "title_en": "PwC and Armadin announce collaboration to strengthen cyber defenses with AI-powered offensive security",
+      "summary": "普华永道美国于 2026-12-01 宣布与 Armadin 建立新的合作关系：把 Armadin 的 agentic 进攻性安全平台与普华永道的网络安全咨询和托管服务结合，帮助组织更主动地识别和修复漏洞。",
+      "summary_en": "PwC US announced a new collaboration with Armadin on December 1, 2026, combining Armadin's agentic offensive-security platform with PwC's cybersecurity consulting and managed services to help organizations identify and remediate vulnerabilities more proactively.",
+      "url": "https://www.pwc.com/us/en/about-us/newsroom/press-releases/pwc-armadin-collaboration.html",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "tech_partnership",
+        "governance_risk"
+      ]
+    },
+    {
+      "company_id": "pwc",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "普华永道发布《2027 Global Digital Trust Insights》印度版：AI 安全是印度企业最大的网络防御缺口",
+      "title_en": "PwC 2027 Global Digital Trust Insights – India edition: AI security emerges as the biggest cyber preparedness gap",
+      "summary": "普华永道印度于 2026-12-01 发布 2027 全球数字信任洞察印度版：96% 的印度安全与财务领导者预计 2027 年网络安全预算将增加（全球为 84%）；65% 把 AI 列为网络安全预算优先项（全球为 58%）；53% 关注针对 AI 系统的攻击。",
+      "summary_en": "PwC India released the India edition of its 2027 Global Digital Trust Insights on December 1, 2026: 96% of Indian security and finance leaders expect cyber budgets to rise in 2027 (84% globally), 65% rank AI among their top cyber budget priorities (58% globally), and 53% flag attacks targeting AI systems.",
+      "url": "https://www.pwc.in/press-releases/2026/ai-security-emerges-as-the-biggest-cyber-preparedness-gap-as-96-of-indian-organisations-plan-higher-cyber-budgets-pwc.html",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ]
+    },
+    {
+      "company_id": "pwc",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "普华永道年度公司董事调查：美国上市公司董事会缺乏监督 AI 所需的信息与专业能力",
+      "title_en": "PwC Annual Corporate Directors Survey: US public company boards lack the information and expertise to oversee AI",
+      "summary": "普华永道对 599 名美国上市公司董事的调查显示，多数董事会缺乏监督 AI 所需的信息与专业能力：82% 的董事自评 AI 知识为一般或偏低，或认为所获得的 AI 成果与风险信息不足。",
+      "summary_en": "PwC's survey of 599 US public company directors finds most boards lack adequate information and expertise to oversee AI: 82% rate their own AI knowledge as average or poor, or say the information they receive on AI results and risks is insufficient.",
+      "url": "https://wisevoter.com/world/us/2026/11/30/public-company-boards-lack-ai-oversight-expertise",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ]
+    },
+    {
+      "company_id": "ey",
+      "date": "2026-12-02",
+      "type": "platform",
+      "title": "EY-Parthenon 发布 AI 平台 OneEdge，连接战略、交易与转型",
+      "title_en": "EY-Parthenon announces OneEdge, a next-generation AI-powered platform connecting strategy, transactions and transformation",
+      "summary": "EY-Parthenon 于 2026-12-02 发布 AI 优先的多智能体平台 OneEdge，整合定制化的 EY-Parthenon 洞察、工作流、应用和专有数据，帮助客户做出更明智的决策；据《澳大利亚金融评论》报道，该平台将向全球约 26,000 名顾问开放。",
+      "summary_en": "EY-Parthenon announced OneEdge on December 2, 2026, an AI-first, multi-agentic platform that combines customized EY-Parthenon insights, workflows, applications and proprietary data to help clients make better-informed decisions; according to the Australian Financial Review, it is being made available to about 26,000 advisers worldwide.",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-parthenon-announces-oneedge-ai-powered-platform",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 80,
+      "dimension_tags": [
+        "proprietary_assets",
+        "delivery_production",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "ey",
+      "date": "2026-12-01",
+      "type": "partnership",
+      "title": "EY 宣布基于 NVIDIA 技术开发并演示 AI agent 控制与执行证据方案",
+      "title_en": "EY announces development and demonstration of AI agent controls and execution evidence using NVIDIA technologies",
+      "summary": "EY 于 2026-12-01 宣布，团队在为长期运行的专业 AI agent 建立运营与监督控制方面取得进展：基于 NVIDIA OpenShell 参考架构和由 EQTY Lab 验证技术支持的 agent 凭证体系，提供硬件背书的执行记录；NVIDIA 同日的官方发布将 EY 列为 OpenShell 的采用者之一。",
+      "summary_en": "EY announced on December 1, 2026 progress on building controls for the operation and oversight of long-running, specialized AI agents, using the NVIDIA OpenShell reference architecture and agentic credentialing supported by EQTY Lab verification technology to provide hardware-backed execution records; NVIDIA's release the same day lists EY among OpenShell adopters.",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/11/ey-announces-the-development-and-demonstration-of-an-implementation-of-ai-agent-controls-and-execution-evidence-using-nvidia-technologies",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 74,
+      "dimension_tags": [
+        "governance_risk",
+        "tech_partnership",
+        "proprietary_assets"
+      ]
+    },
+    {
+      "company_id": "ey",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "EY 发布首个 Trust in Agentic AI 调查与《The agentic AI paradox》：99% 的组织遇到过 AI agent 事故或险情",
+      "title_en": "EY's first Trust in Agentic AI survey and 'The agentic AI paradox': 99% of organizations have experienced an AI agent issue or near miss",
+      "summary": "EY 于 2026-12-03 发布与牛津经济研究院合作完成的首个 Trust in Agentic AI 调查（1,754 位企业与政府高管）及署名文章《The agentic AI paradox: Control isn't a brake, it's an accelerator》：99% 的组织经历过 AI agent 事故或险情，仅 6% 建立了「agentic 控制链」，41% 允许 AI agent 做出或批准重大决策。",
+      "summary_en": "On December 3, 2026, EY published 'The agentic AI paradox: Control isn't a brake, it's an accelerator' with findings from its first Trust in Agentic AI survey of 1,754 senior business and government leaders, conducted with Oxford Economics: 99% of organizations have experienced an AI agent issue or near miss, only 6% report an agentic chain of control, and 41% allow AI agents to make or approve material decisions.",
+      "url": "https://www.ey.com/en_gl/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ]
+    },
+    {
+      "company_id": "ey",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "EY 调查：AI 加剧审查之际，投资者更青睐报告清晰的公司",
+      "title_en": "Investors reward corporate reporting clarity as AI intensifies scrutiny, EY survey finds",
+      "summary": "EY 于 2026-12-01 发布调查：87% 的受访投资者认为更长、更详尽的披露反而让价值相关信息更难识别；67% 的投资者经常用 AI 发现公司报告中的不一致之处。",
+      "summary_en": "An EY survey released on December 1, 2026 finds that 87% of investors say longer, more detailed disclosures make value-relevant information harder to identify, while 67% regularly use AI to spot inconsistencies in corporate reporting.",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/11/investors-reward-corporate-reporting-clarity-as-ai-intensifies-scrutiny-ey-survey-finds",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "governance_risk"
+      ]
+    },
+    {
+      "company_id": "ey",
+      "date": "2026-12-02",
+      "type": "research",
+      "title": "EY 印度税务与财务运营调查：74% 的印度税务领导者把数据、GenAI 与技术列为优先事项",
+      "title_en": "EY survey: 74% of Indian tax leaders prioritize data, GenAI and technology, but readiness gaps persist",
+      "summary": "EY 于 2026-12-02 发布 2026 税务与财务运营（TFO）调查印度版：74% 的印度税务领导者把利用数据、GenAI 与技术列为优先事项，但 60% 认为 AI-ready 数据不足、53% 指出缺乏构建、部署与治理 AI 的人才，79% 认为打造 agentic 型员工队伍对税务与财务的成功很重要。",
+      "summary_en": "EY's Tax and Finance Operations (TFO) Survey 2026 in India, released December 2, 2026, finds 74% of Indian tax leaders prioritize leveraging data, GenAI and technology, while 60% cite insufficient AI-ready data, 53% point to a lack of skilled AI talent, and 79% say building an agentic workforce will be important to tax and finance success.",
+      "url": "https://www.ey.com/en_in/newsroom/2026/12/74-percent-of-indian-tax-leaders-prioritize-data-genai-and-technology-but-readiness-gaps-persist",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "newsroom_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "governance_risk"
+      ]
+    },
+    {
+      "company_id": "ey",
+      "date": "2026-12-01",
+      "type": "platform",
+      "title": "EY 韩国成员所 EY Han Young 在首尔开设「EY.ai Physical AI Lab」",
+      "title_en": "EY Han Young opens 'EY.ai Physical AI Lab' in Seoul to support adoption and validation of physical AI",
+      "summary": "据韩国媒体 2026-12-01 报道，EY 韩国成员所 EY Han Young 当天在首尔汝矣岛开设「EY.ai Physical AI Lab」，作为物理 AI（physical AI）的验证场，帮助企业在大规模投资前评估物理 AI 的可行性与收益；这是 EY 在印度之后的亚洲第二个验证基地。",
+      "summary_en": "EY Han Young said on December 1, 2026 that it had opened the 'EY.ai Physical AI Lab' in Yeouido, Seoul, a proving ground that helps companies assess the feasibility and benefits of physical AI before large-scale investments — Asia's second such site after India.",
+      "url": "https://www.asiae.co.kr/en/article/2026120110244722301",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "single_source",
+      "event_score": 68,
+      "dimension_tags": [
+        "delivery_production",
+        "industry_coverage",
+        "proprietary_assets"
+      ]
+    },
+    {
+      "company_id": "kpmg",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "KPMG 美国劳动者调查：超过三分之二的美国劳动者每周多次使用 AI，但认为自动化带来新机会的比例下降",
+      "title_en": "KPMG American Worker Survey: workers are embracing AI, but fewer see automation creating new career opportunities",
+      "summary": "KPMG 于 2026-12-01 发布最新美国劳动者调查：超过三分之二的美国劳动者每周多次使用 AI（40% 每天使用）；认为自动化会创造新职业机会的员工比例较一年前下降 15.1 个百分点，从 72.6% 降至 57.5%。",
+      "summary_en": "KPMG's latest American Worker Survey, released December 1, 2026, finds more than two-thirds of American workers use AI multiple times per week, including 40% who use it daily, while the share who believe automation creates new career opportunities fell 15.1 points year over year, from 72.6% to 57.5%.",
+      "url": "https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "kpmg",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "KPMG 发布 2026 全球 CEO 展望行业版：科技、媒体与电信版和银行及资本市场版",
+      "title_en": "KPMG releases 2026 Global CEO Outlook sector editions: TMT, and Banking & Capital Markets",
+      "summary": "KPMG 于 11-30 至 12-02 相继发布 2026 全球 CEO 展望的行业版：科技、媒体与电信版显示 76% 的媒体 CEO 把 AI 列为投资优先项、83% 正在为人机协作重新设计岗位、81% 担忧 AI 相关的员工倦怠；银行与资本市场版显示 120 位受访 CEO 中 82% 预计未来三年年均盈利增长 2.5% 以上，AI 正成为重要的增长引擎。",
+      "summary_en": "KPMG released sector editions of its 2026 Global CEO Outlook between November 30 and December 2, 2026: the TMT edition finds 76% of media CEOs name AI a top investment priority, 83% are redesigning roles for human-AI collaboration and 81% voice concern about AI-related employee burnout, while the Banking & Capital Markets edition finds 82% of 120 CEOs expect annual earnings growth of 2.5% or more over the next three years, with AI emerging as a key growth enabler.",
+      "url": "https://kpmg.com/in/en/insights/2026/11/kpmg-2026-global-ceo-outlook-technology-media-and-telecommunications.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "kpmg",
+      "date": "2026-12-02",
+      "type": "research",
+      "title": "KPMG 发布《Voice of the CDAO》洞察系列：CDAO 重塑运营模式以规模化 AI",
+      "title_en": "KPMG 'Voice of the CDAO' insight series: CDAOs rewire the operating model for scaled AI",
+      "summary": "KPMG 美国于 2026-12-02 发布 Voice of the CDAO 洞察系列：首席数据与分析官（CDAO）正从追踪采用率转向交付可衡量的规模化成果，围绕兼顾中央护栏与业务主导创新的混合运营模式进行重建，并应对 agent 泛滥和数据核心保护等瓶颈。",
+      "summary_en": "KPMG US launched its 'Voice of the CDAO' insight series on December 2, 2026, on how chief data and analytics officers are moving from tracking adoption to delivering scaled outcomes by rebuilding around hybrid operating models that balance central guardrails with business-led innovation while addressing agent sprawl.",
+      "url": "https://kpmg.com/us/en/articles/2026/cdaos-operating-model-scaled-ai.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "kpmg",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "KPMG 加拿大发布《Managing the AI impact on organizational resilience》",
+      "title_en": "KPMG Canada publishes 'Managing the AI impact on organizational resilience'",
+      "summary": "KPMG 加拿大于 2026-11-30 发布洞察：随着 AI 嵌入组织所依赖的系统与流程，它正迅速成为被干扰、操纵和利用的目标，组织韧性面临新的要求。",
+      "summary_en": "KPMG Canada published 'Managing the AI impact on organizational resilience' on November 30, 2026, arguing that as AI becomes embedded in the systems organizations rely on, it is fast becoming a target for disruption, manipulation and exploitation.",
+      "url": "https://kpmg.com/ca/en/insights/2026/11/managing-the-ai-impact-on-organizational-resilience.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ]
+    },
+    {
+      "company_id": "accenture",
+      "date": "2026-11-30",
+      "type": "investment",
+      "title": "大众集团与埃森哲组建 AI 驱动的工程合资公司：埃森哲收购 IAV 70% 股份",
+      "title_en": "Volkswagen Group and Accenture to form AI-driven engineering joint venture: Accenture to acquire a 70% stake in IAV",
+      "summary": "大众集团与埃森哲于 2026-11-30 宣布组建 AI 驱动的工程合资公司：埃森哲收购大众旗下工程服务商 IAV GmbH 70% 的多数股权并主导合资公司，大众保留 30% 少数股权；新股权结构将加速 IAV 的 AI 能力，瞄准汽车、航空航天、工业设备、能源与国防领域 698 亿美元的产品开发与工程市场。",
+      "summary_en": "Volkswagen Group and Accenture announced an AI-driven engineering joint venture on November 30, 2026: Accenture will acquire a 70% majority stake in IAV GmbH and lead the joint venture, while Volkswagen Group retains a 30% minority stake; the new structure aims to accelerate IAV's AI capabilities and target a $69.8 billion market for product development and engineering across automotive, aerospace, industrial equipment, energy and defense.",
+      "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 86,
+      "dimension_tags": [
+        "capital_ma",
+        "proprietary_assets",
+        "delivery_production",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "accenture",
+      "date": "2026-12-02",
+      "type": "investment",
+      "title": "埃森哲与 Jio Platforms 成立新公司，为全球企业提供自主运营路径（双方各出资 2.4 亿美元）",
+      "title_en": "Accenture and Jio to establish a new business to bring autonomy to enterprises worldwide, with $240 million initial capital from each",
+      "summary": "埃森哲与 Jio Platforms 于 2026-12-02 宣布达成协议组建新公司，为全球企业提供现成的自主运营路径：新公司由双方对等出资（各承诺 2.4 亿美元初始资本），把 Reliance 集团公司的运营经验与 Jio、埃森哲的技术产品同埃森哲的行业专长与客户关系相结合，最初服务美国和欧洲客户，预计 2027 年年中至年底开始运营。",
+      "summary_en": "Accenture and Jio Platforms announced an agreement on December 2, 2026 to form a new company that gives global enterprises a ready-made path to autonomous operations: with equal participation and an initial capital contribution of $240 million from each side, it combines the operating experience of Reliance group companies and Jio and Accenture's technology products with Accenture's industry expertise and customer relationships, initially serving customers in the United States and Europe and expected to be operational by mid-to-late 2027.",
+      "url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 84,
+      "dimension_tags": [
+        "capital_ma",
+        "proprietary_assets",
+        "strategy_signal",
+        "tech_partnership"
+      ]
+    },
+    {
+      "company_id": "accenture",
+      "date": "2026-11-30",
+      "type": "partnership",
+      "title": "埃森哲联邦服务与 Databricks 推出 Lakehouse Lab，加速政府机构任务级智能部署",
+      "title_en": "Accenture Federal Services partners with Databricks to launch Lakehouse Lab to deliver mission-ready SI across government",
+      "summary": "埃森哲联邦服务于 2026-11-30 宣布与 Databricks 合作推出 Lakehouse Lab：结合 agentic 与高级数据智能及专业工程能力，帮助联邦机构加快安全、企业级的 SI（super intelligence）部署，把复杂任务数据转化为可执行的情报。",
+      "summary_en": "Accenture Federal Services announced the launch of Lakehouse Lab on November 30, 2026, a new capability developed with Databricks that combines agentic and advanced data intelligence with specialized engineering to help federal agencies accelerate secure, enterprise-scale SI deployment and turn complex mission data into actionable intelligence.",
+      "url": "https://newsroom.accenture.com/news/2026/accenture-federal-services-partners-with-databricks-to-launch-lakehouse-lab-to-deliver-mission-ready-si-across-government",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production",
+        "governance_risk"
+      ]
+    },
+    {
+      "company_id": "accenture",
+      "date": "2026-12-02",
+      "type": "partnership",
+      "title": "埃森哲联邦服务与 Reflection 合作，在美国联邦政府加速主权、开放权重模型部署",
+      "title_en": "Accenture Federal Services and Reflection partner to accelerate sovereign, open-weight SI across the U.S. federal government",
+      "summary": "埃森哲联邦服务于 2026-12-02 宣布与 Reflection 建立战略合作伙伴关系：作为 Reflection 首个公共部门优先合作伙伴，埃森哲联邦服务将在针对关键任务与安全需求定制的私有基础设施上，部署并规模化基于 Reflection 前沿开放权重模型的能力。",
+      "summary_en": "Accenture Federal Services and Reflection announced a strategic partnership on December 2, 2026 to accelerate the deployment of secure, sovereign super intelligence across the U.S. federal government: as Reflection's first preferred public sector partner, Accenture Federal Services can deploy and scale advanced capabilities built on Reflection's frontier open-weight models with privately managed infrastructure.",
+      "url": "https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 68,
+      "dimension_tags": [
+        "tech_partnership",
+        "governance_risk",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "accenture",
+      "date": "2026-12-01",
+      "type": "partnership",
+      "title": "村田制作所与埃森哲达成三年战略合作，用 AI 与数据重塑制造业",
+      "title_en": "Murata and Accenture collaborate to reinvent manufacturing with AI and data",
+      "summary": "村田制作所与埃森哲于 2026-12-01 宣布为期三年的战略合作，推动村田制造流程的 AI 化重塑，以提升质量、生产效率与竞争力。",
+      "summary_en": "Murata Manufacturing and Accenture announced a three-year strategic collaboration on December 1, 2026 to drive the AI-led reinvention of Murata's manufacturing processes, aiming to boost quality, productivity and competitiveness.",
+      "url": "https://newsroom.accenture.com/news/2026/murata-and-accenture-collaborate-to-reinvent-manufacturing-with-ai-and-data",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "tech_partnership",
+        "industry_coverage",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "accenture",
+      "date": "2026-11-30",
+      "type": "client_proof",
+      "title": "Auchan Retail 联合埃森哲与 Vusion，用 AI 重塑门店日常运营",
+      "title_en": "Auchan Retail, Accenture and Vusion reinvent everyday store operations with AI",
+      "summary": "法国零售商 Auchan Retail 与埃森哲、Vusion 于 2026-11-30 宣布，在 Bouliac（波尔多地区）的下一代大卖场规模化测试 AI 等技术，以简化员工日常工作、优化货架管理并改善顾客体验。",
+      "summary_en": "Auchan Retail, Accenture and Vusion announced on November 30, 2026 that Auchan's next-generation hypermarket in Bordeaux-Bouliac is testing at scale technologies that simplify employees' day-to-day work, optimize shelf management and improve the customer shopping experience.",
+      "url": "https://newsroom.accenture.com/news/2026/auchan-retail-accenture-and-vusion-reinvent-everyday-store-operations-with-ai",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "client_value_proof",
+        "industry_coverage",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "capgemini",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "凯捷发布《Top Tech Trends of 2027》",
+      "title_en": "Capgemini releases Top Tech Trends of 2027",
+      "summary": "凯捷于 2026-12-03 发布《2027 顶级科技趋势》，聚焦五个拐点：agent 作为系统相互交互、AI 安全从可解释性转向控制、网络安全需以机器速度运作，以及 agentic 系统重塑研发与商业。",
+      "summary_en": "Capgemini released 'Top Tech Trends of 2027' on December 3, 2026, exploring five inflection points: agents interacting as systems, AI safety evolving from explainability to containment, cybersecurity moving at machine speed, and agentic systems reshaping R&D and commerce.",
+      "url": "https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "capgemini",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "凯捷发布与 AWS 合作的《TechnoVision playbook for financial services》",
+      "title_en": "Capgemini publishes TechnoVision playbook for financial services, developed in partnership with AWS",
+      "summary": "凯捷于 2026-11-30 发布与 AWS 联合打造的金融服务 TechnoVision 手册，梳理九个相互关联的技术趋势，帮助银行、保险公司和财富管理机构从试验走向企业级转型。",
+      "summary_en": "On November 30, 2026, Capgemini published the TechnoVision playbook for financial services, developed in partnership with AWS and exploring nine interconnected technology trends for banks, insurers and wealth managers moving from experimentation to enterprise-scale transformation.",
+      "url": "https://www.capgemini.com/insights/research-library/technovision-playbook-for-financial-services/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "capgemini",
+      "date": "2026-12-04",
+      "type": "research",
+      "title": "凯捷发布《Agentic AI in retail》：零售商如何在不确定性中寻找机会",
+      "title_en": "Capgemini publishes 'Agentic AI in retail: How retailers can find opportunity in uncertainty'",
+      "summary": "凯捷于 2026-12-04 发布文章，把 agentic commerce 拆解为构想（ideate）、策展（curate）、委托（delegate）与倡导（advocate）四类客户任务，对应当下消费者与 AI 互动的不同方式。",
+      "summary_en": "Capgemini published 'Agentic AI in retail: How retailers can find opportunity in uncertainty' on December 4, 2026, framing agentic commerce around four customer missions — ideate, curate, delegate and advocate — that reflect different ways consumers engage with AI.",
+      "url": "https://www.capgemini.com/insights/expert-perspectives/agentic-ai-in-retail-how-retailers-can-find-opportunity-in-uncertainty/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "capgemini",
+      "date": "2026-12-04",
+      "type": "research",
+      "title": "凯捷发布《When your biggest customer's agent calls》：零售商把 agent 指向供应商",
+      "title_en": "Capgemini publishes 'When your biggest customer's agent calls, can your operations keep up?'",
+      "summary": "凯捷于 2026-12-04 发布文章：继「购物者有了 agent」之后，零售商开始把 agent 指向供应商，供应商的后台运营必须跟上客户 agent 的速度。",
+      "summary_en": "On December 4, 2026, Capgemini published 'When your biggest customer's agent calls, can your operations keep up?', on retailers now pointing agents at their suppliers and whether suppliers' back offices can keep pace.",
+      "url": "https://www.capgemini.com/insights/expert-perspectives/when-your-biggest-customers-agent-calls-can-your-operations-keep-up/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "kearney",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "Kearney 发布《The next frontier: AI-driven execution》",
+      "title_en": "Kearney publishes 'The next frontier: AI-driven execution'",
+      "summary": "Kearney 于 2026-11-30 发布汽车行业文章《The next frontier: AI-driven execution》，讨论在软件定义汽车与电气化重塑汽车供应商格局之际，AI 驱动的执行如何帮助企业构建韧性。",
+      "summary_en": "Kearney published 'The next frontier: AI-driven execution' on November 30, 2026, on how AI-driven execution can help automotive players build resilience as software-defined vehicles and electrification reshape the supplier landscape.",
+      "url": "https://www.kearney.com/industry/automotive/article/the-next-frontier-ai-driven-execution",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "kearney",
+      "date": "2026-12-02",
+      "type": "research",
+      "title": "Kearney：AI 每年可为印度制造业从现有工厂释放 200–400 亿美元 EBITDA",
+      "title_en": "AI could unlock $20–40 billion of EBITDA annually for Indian manufacturing firms from existing facilities, says Kearney",
+      "summary": "据《Fortune India》2026-12-02 报道，Kearney 研究指出，仅依托现有工厂，AI 每年就能为印度制造业释放 200 亿至 400 亿美元的 EBITDA。",
+      "summary_en": "A Kearney report covered by Fortune India on December 2, 2026 finds that AI could unlock $20 billion to $40 billion of EBITDA a year for Indian manufacturing firms from plants that already exist.",
+      "url": "https://www.fortuneindia.com/technology/ai-could-unlock-20-40-billion-of-ebitda-annually-for-indian-manufacturing-firms-from-existing-facilities-says-kearney/173458",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "websearch_direct",
+      "verification_status": "partially_verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "fti",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "FTI Consulting 发布《Capturing AI Value in Banking》",
+      "title_en": "FTI Consulting publishes 'Capturing AI Value in Banking'",
+      "summary": "FTI Consulting 于 2026-11-30 发布银行业文章：尽管服务速度大幅提升，欧洲和中东银行的净资产收益率数十年来大体维持在 6%–14%，技术创造的价值大多让渡给了客户——文章据此探讨银行如何真正捕获 AI 价值。",
+      "summary_en": "FTI Consulting published 'Capturing AI Value in Banking' on November 30, 2026, noting that despite large gains in speed and convenience, bank return on equity in Europe and the Middle East has stayed roughly within 6%–14% for four decades as technology value was passed on to customers, and exploring how banks can capture AI value.",
+      "url": "https://www.fticonsulting.com/insights/articles/capturing-ai-value-banking",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "fti",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "FTI Consulting 发布《Trust in Transition: 2026 假日零售韧性调查》",
+      "title_en": "FTI Consulting releases 'Trust in Transition: Retail Resiliency Survey | 2026 Holiday Edition'",
+      "summary": "FTI Consulting 于 2026-12-01 发布假日零售韧性调查：美国消费者对网上看到的内容越来越怀疑，却又更愿意让 AI 替自己做购买决策；据 Chain Store Age 获得的独家数据，66% 的消费者因 AI 生成的商品图片、描述和评论而对陌生网店更加谨慎。",
+      "summary_en": "FTI Consulting released its 2026 Holiday Edition Retail Resiliency Survey on December 1, 2026: shoppers are increasingly skeptical of what they see online yet more willing to let AI decide what to buy; data shared exclusively with Chain Store Age shows 66% of consumers are more cautious buying from unfamiliar online retailers because of AI-generated images, descriptions and reviews.",
+      "url": "https://www.fticonsulting.com/insights/reports/trust-transition-retail-resiliency-survey-2026-holiday-edition",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 66,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    }
+  ]
+}

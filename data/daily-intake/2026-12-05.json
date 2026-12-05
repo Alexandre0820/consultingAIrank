@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "research_date": "2026-12-05",
+    "timezone": "Asia/Shanghai",
+    "leaderboard_snapshot_date": "2026-11-28",
+    "status": "staging",
+    "collection_method": "六通道扫描：①RSS 查询矩阵 22 条（17 家逐家 + 并购/人才/主题专项，when:9d）；②28 个官方 newsroom/insights 页浏览器直取；③官方 RSS 直连（McKinsey、Capgemini）；④官网域内检索（site: 限定 RSS，含 Anthropic/NVIDIA/OpenAI/Google/Microsoft/Databricks/ServiceNow/Snowflake 等合作方官网）；⑤约 150 条候选文章页逐条核实日期；⑥贸易媒体与新闻稿线（Consultancy.*、PR Newswire/GlobeNewswire）。本期净新增 49 条入榜；回填 22 条（11-28 期 +6、11-21 期 +9、11-15 期 +2、10-03 期 +5）。",
+    "notes": "剔除说明——①旧文重索引：McKinsey《Gen AI: A cognitive industrial revolution》为 2024-06 文章、12-04 被重新索引，不入榜；②二次报道：KPMG Clara intelligence 2027 铺开（库内 11-17 已有）、BCG×Schneider Electric（11-19 已有）、Capgemini 59% 成本超支调查（11-18 已有）不重复入榜；③非名单公司误命中：Roland Berger『Gulf banking imperative』实为 Camunda 作者文章、Monitor『Boards approving AI budgets』实为 Verdant Data、FTI『GCC AI build-out』实为 Submer 新闻稿、OW『法律行业 AI 研究』为第三方文章引用；④负面信号按 2026-11-08 决策不入池。覆盖结论——Roland Berger（AI 专题页 59 篇全量核对日期，近 30 天无 AI 新出版物）、L.E.K.（官网最新 16 篇 insights 无本期 AI 文章）、Strategy&、A&M（官网被拦截，仅能依赖 RSS）本期无可验证新事件。"
+  },
+  "items": [
+    {
+      "id": "cand-20261205-w1",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "McKinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《Re:Inventing how work gets done in the age of AI》",
+      "summary": "麦肯锡关于 AI 时代工作方式重塑的文章。",
+      "why_it_matters": "组织与工作方式维度信号。",
+      "url": "https://www.mckinsey.com",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership",
+        "delivery_production"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "Google News 索引日期 12-03，但未出现在 McKinsey 官方 RSS（该 RSS 当期收录到 12-04），无法确认发布日期；教训：索引日期≠发布日期（同期《Gen AI: A cognitive industrial revolution》为 2024 年旧文被重新索引）。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w2",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "McKinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《From adoption to impact: Three horizons of AI transformation》",
+      "summary": "麦肯锡关于 AI 转型三阶段的文章。",
+      "why_it_matters": "战略框架类思想力信号。",
+      "url": "https://www.mckinsey.com",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "索引日期 12-04，官方 RSS 未收录，发布日期待核。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w3",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "McKinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《Rewiring SNAP eligibility: Two opportunities to improve accuracy with AI》",
+      "summary": "麦肯锡关于用 AI 提升 SNAP 资格审核准确性的公共部门文章。",
+      "why_it_matters": "公共部门 AI 落地信号。",
+      "url": "https://www.mckinsey.com",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "索引日期 12-02，官方 RSS 未收录，发布日期待核。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w4",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "alvarez_marsal"
+      ],
+      "company_names": [
+        "Alvarez & Marsal"
+      ],
+      "candidate_event_type": "research",
+      "title": "The A&M Edge | Bridging the AI Gap: From Promise to Enterprise Reality",
+      "summary": "A&M 通讯 The A&M Edge 最新一期：弥合 AI 从承诺到企业现实的差距。",
+      "why_it_matters": "薄覆盖公司的思想力信号。",
+      "url": "https://www.alvarezandmarsal.com/thought-leadership/the-a-m-edge-bridging-the-ai-gap-from-promise-to-enterprise-reality",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "索引日期 12-02；alvarezandmarsal.com 对本机所有抓取方式（Playwright、应用内浏览器、WebFetch、阅读代理）均返回 Access Denied（Akamai），页面日期无法核实。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w5",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "alvarez_marsal"
+      ],
+      "company_names": [
+        "Alvarez & Marsal"
+      ],
+      "candidate_event_type": "research",
+      "title": "The End of the AI Flat-Rate Era",
+      "summary": "A&M 关于 AI 统一定价时代结束的洞察（11-28 期结转）。",
+      "why_it_matters": "AI 成本治理视角。",
+      "url": "https://www.alvarezandmarsal.com/insights",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "websearch_direct",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "官网被拦截（同 w4），日期仍未确认；A&M 官网 RSS/新闻稿线亦不可达，建议换网络环境人工核对。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w6",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "roland_berger"
+      ],
+      "company_names": [
+        "Roland Berger"
+      ],
+      "candidate_event_type": "research",
+      "title": "AI in customer service: from hype to measurable value（11-28 期结转）",
+      "summary": "罗兰贝格 AI 客服研究。",
+      "why_it_matters": "行业场景覆盖信号。",
+      "url": "https://www.rolandberger.com/en/insights/",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "websearch_direct",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ],
+      "merge_recommendation": "skip",
+      "merge_rationale": "12-05 全量核对罗兰贝格 AI 专题页 59 篇出版物的发布日期：与主题最接近的官方页面是 2025-08-20 的《How AI is transforming customer service across financial services》，属旧文；近 30 天内无该标题的官方发布，建议从观察池移除。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w7",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "deloitte"
+      ],
+      "company_names": [
+        "Deloitte"
+      ],
+      "candidate_event_type": "governance",
+      "title": "Deloitte：约 80% 的组织尚未建立成熟的 agentic AI 治理能力",
+      "summary": "据 Brief IA 12-04 报道，德勤调查显示约 80% 的受访组织缺乏成熟的 agentic AI 治理能力。",
+      "why_it_matters": "治理维度信号。",
+      "url": "https://www.briefia.fr/en/article/ai-agents-deloitte-finds-80-of-governance-practices-are-immature",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "governance_risk",
+        "thought_leadership"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "只有二手报道，未定位到德勤官方原始发布（报告/文章页）；待找到官方页与日期后回填。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w8",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "ey"
+      ],
+      "company_names": [
+        "EY"
+      ],
+      "candidate_event_type": "client_proof",
+      "title": "Case study: How Xylem scaled enterprise AI",
+      "summary": "EY 发布 Xylem 企业级 AI 扩展案例。",
+      "why_it_matters": "客户价值证明维度信号。",
+      "url": "https://www.ey.com/en_no/insights/industrial-products/how-xylem-turned-ai-ambition-into-enterprise-execution",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "client_value_proof",
+        "delivery_production"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "官方页无可见发布日期（索引日期 12-02），EY insights 页日期需从页面元数据另行核对。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w9",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "pwc"
+      ],
+      "company_names": [
+        "PwC"
+      ],
+      "candidate_event_type": "partnership",
+      "title": "AWS FDE Competency for agentic AI",
+      "summary": "普华永道获得 AWS 前线部署工程师（FDE）agentic AI 能力认证。",
+      "why_it_matters": "交付能力信号。",
+      "url": "https://www.pwc.com/us/en/technology/alliances/library/fde-competency.html",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "页面无发布日期（索引日期 12-03），无法确认是否为本周新增。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w10",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "pwc"
+      ],
+      "company_names": [
+        "PwC"
+      ],
+      "candidate_event_type": "research",
+      "title": "PwC Ireland CIO Survey：94% 的爱尔兰组织将增加 AI 预算",
+      "summary": "据 Irish Independent 11-30 报道，PwC 爱尔兰 CIO 调查显示 94% 的爱尔兰组织将增加 AI 预算，仅 36% 能主动预测和管理 AI 成本。",
+      "why_it_matters": "区域性调查。",
+      "url": "https://www.independent.ie/business/irish-business/94pc-of-irish-organisations-are-increasing-ai-budgets-according-to-pwc/a/165204011.html",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "区域版调查且未定位到 PwC Ireland 官方页；强度一般，暂不入榜。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w11",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "kpmg"
+      ],
+      "company_names": [
+        "KPMG"
+      ],
+      "candidate_event_type": "client_proof",
+      "title": "Keysight Technologies: Rethinking the tax provision process with AI",
+      "summary": "KPMG 发布 Keysight 税务准备流程 AI 案例。",
+      "why_it_matters": "客户价值证明维度信号。",
+      "url": "https://kpmg.com",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "client_value_proof",
+        "delivery_production"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "索引日期 12-02，页面未能打开核实日期。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w12",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "kpmg"
+      ],
+      "company_names": [
+        "KPMG"
+      ],
+      "candidate_event_type": "client_proof",
+      "title": "Beyond POC: How Fannie Mae and KPMG are modernizing systems that service 17.5 million loans with GenAI",
+      "summary": "KPMG 与房利美（Fannie Mae）的点播网络研讨会：用 GenAI 改造服务 1,750 万笔贷款的遗留系统。",
+      "why_it_matters": "客户证明；但载体为网络研讨会。",
+      "url": "https://kpmg.com/us/en/webcasts/2026/beyond-poc-modernizing-systems-loans-genai.html",
+      "source_level": "official",
+      "confidence": "medium",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "dimension_tags": [
+        "client_value_proof",
+        "delivery_production"
+      ],
+      "merge_recommendation": "skip",
+      "merge_rationale": "12-01 上线的 on-demand webcast，属品牌内容而非可核验的客户成果发布；若后续有正式客户案例页再入榜。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w13",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "oliver_wyman"
+      ],
+      "company_names": [
+        "Oliver Wyman"
+      ],
+      "candidate_event_type": "research",
+      "title": "Winning in agentic commerce requires a new CPG strategy",
+      "summary": "Oliver Wyman 关于 agentic commerce 下 CPG 品牌发现与产品选择策略的文章。",
+      "why_it_matters": "行业场景覆盖信号。",
+      "url": "https://www.oliverwyman.com/our-expertise/insights/2026/oct/ai-brand-discovery-product-selection.html",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "页面元数据日期为 2026-11-13，页面可见日期出现 September 28, 2026，URL 目录为 /2026/oct/——三者不一致，暂不入榜。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w14",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "bcg"
+      ],
+      "company_names": [
+        "BCG"
+      ],
+      "candidate_event_type": "research",
+      "title": "BCG 研究：高强度的 AI 监督导致认知超载、差错与离职倾向上升",
+      "summary": "据 Warsaw Business Journal（12-01）与 WIRED Middle East（12-03）报道，BCG 研究显示高强度 AI 监督让员工更易出错、更可能离职；另有加拿大 AI 劳动力转型缓慢威胁就业的报告（HR Director，12-02）。",
+      "why_it_matters": "组织与人才维度信号。",
+      "url": "https://wbj.pl/business/ai-creating-cognitive-overload-as-workload-increases-1034414",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "两篇均为媒体报道，未在 bcg.com 定位到对应的官方文章；待找到官方页后回填。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    },
+    {
+      "id": "cand-20261205-w15",
+      "published_at": null,
+      "discovered_at": "2026-12-05",
+      "scope": "company",
+      "company_ids": [
+        "deloitte"
+      ],
+      "company_names": [
+        "Deloitte"
+      ],
+      "candidate_event_type": "organization",
+      "title": "Deloitte eyes artificial intelligence hiring push in Big Four race",
+      "summary": "据 Financial News（伦敦）11-30 报道，德勤计划加大 AI 人才招聘。",
+      "why_it_matters": "组织与人才维度信号。",
+      "url": "https://www.fnlondon.com/articles/deloitte-eyes-artificial-intelligence-hiring-push-in-big-four-race-a11200e3",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "strategy_signal"
+      ],
+      "merge_recommendation": "hold",
+      "merge_rationale": "付费墙，正文与具体信息（人数、岗位类型）无法核实。",
+      "leaderboard_action": "watch_only",
+      "matched_leaderboard_event_id": null
+    }
+  ]
+}
