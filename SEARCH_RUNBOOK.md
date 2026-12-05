@@ -2,7 +2,7 @@
 
 > 本文档固化 AI咨询行动榜 周更信息采集的完整逻辑：渠道矩阵、查询设计、去重规则、核实标准、打分校准、写入纪律与防错清单。
 > 所有规则都来自实战教训（每条标注出处案例）。配套文件：`data/sources.json`（渠道与查询矩阵的机器可读版）、`SCORING_MODEL.md`（打分方法）、`DATA_SCHEMA.md`（数据结构）。
-> 版本：v1.0 · 2026-11-08 · 维护人：榜单运营（AI 辅助）
+> 版本：v1.1 · 2026-12-05 · 维护人：榜单运营（AI 辅助）。v1.1 变更：新增 Step 1b/1c/1d（官方 RSS 直连、官网域内检索、文章页日期批跑）、合作方横向公告处理规则、5 条新漏检记录与 4 条新防错项。
 
 ---
 
@@ -20,8 +20,10 @@
 
 ```
 Step 0  基线确认（5 分钟）
-Step 1  RSS 查询矩阵执行（10 分钟，6–7 条并发 curl）
-Step 2  WebSearch 定向核实与补充（4–6 条，20–30 分钟）
+Step 1  RSS 查询矩阵执行（10 分钟，17 家逐家 + 专项，脚本串行 curl）
+Step 1b 官方 RSS 直连 + 官网域内检索（5 分钟，McKinsey/Capgemini 官方 feed；site: 限定 RSS）
+Step 1c 候选文章页日期批跑（10 分钟，无头浏览器 4 并发，约 150 条）
+Step 2  WebSearch 定向核实与补充（4–6 条，20–30 分钟；一次一条，避免并发限流）
 Step 3  查重（5 分钟）
 Step 4  核实与日期交叉验证（10–20 分钟）
 Step 5  打分（同类校准法，10 分钟）
@@ -55,7 +57,25 @@ https://news.google.com/rss/search?q={QUERY}&hl=en-US&gl=US&ceid=US:en
 - 公司名必须加引号：`"L.E.K."` 不加引号会命中 Britannica 的动物条目（实际发生）；`Strategy&` 要转义为 `Strategy%26`；
 - RSS 一次请求返回 10–70 条且自带日期，**单条成本远低于 WebSearch**——先用 RSS 探测，再用 WebSearch 查证与补漏；
 - `when:14d` 覆盖常规周更 + 上期漏检；并购用 30d；
-- 2026-11-08 首轮实战：6 条查询约 2 分钟，捕获 16 条事件（其中覆盖薄公司 14 条）。
+- 2026-11-08 首轮实战：6 条查询约 2 分钟，捕获 16 条事件（其中覆盖薄公司 14 条）；
+- 2026-12-05 实战：17 家逐家查询（公司名加引号，EY 附加 `consulting`，Kearney 附加 `consulting`）+ 并购/人才/主题专项共 22 条，窗口内命中 568 条、AI 相关 337 条——主题类查询（`theme_*`）噪音大，仅作兜底，可用 `site:prnewswire.com`、`site:consultancy.uk` 等定向替代。
+
+### Step 1b 官方 RSS 直连 + 官网域内检索（2026-12-05 新增）
+**官方 RSS 直连**：
+- `curl https://www.mckinsey.com/rss`（约 50 条，覆盖近 3 周）与 `https://www.capgemini.com/feed/`（10 条）可直接取到**官方 pubDate**——McKinsey 文章页对 curl 与无头浏览器均超时，官方 RSS 是其唯一稳定通道（2026-12-05 一次发现前两期漏检的 4 篇 AI 研究）；
+- 其余 15 家的官方 RSS 端点已探测为 404/403（清单见 sources.json `official_rss_feeds`），每季度复测一次。
+
+**官网域内检索（site: 限定的 Google News RSS）**：
+- 查询形如 `site:newsroom.accenture.com when:10d`、`site:kpmg.com AI when:10d`、`site:oliverwyman.com (AI OR agentic) -jobs when:14d`——绕开 newsroom 列表页的反爬与 JS 渲染，直接拿到官方发布的索引（2026-12-05：Accenture 新闻室、KPMG、EY、PwC、BCG、Bain、FTI、Oliver Wyman 的官方发布均由此定位）；
+- 合作方官网同样处理：`site:anthropic.com (Accenture OR Deloitte OR KPMG …) when:30d`、`site:nvidianews.nvidia.com (…)`——Anthropic《Claude Frontier Academy》一次点名 5 家名单公司，即由此发现；
+- **索引日期 ≠ 发布日期**：旧文被重新索引时同样会出现（McKinsey 2024 年的文章在 12-04 被重新索引）——site: 结果只用于发现，日期必须回到官方 RSS 或文章页元数据（JSON-LD `datePublished`）核对；
+- 排除招聘噪音：加 `-"Job Details" -jobs`，或在结果里过滤 "Check out this job at"。
+
+### Step 1c 候选文章页日期批跑（2026-12-05 新增）
+- 把候选的 Google News 链接交给无头浏览器（Playwright，4 并发）逐条打开，落地页提取 `datePublished` / meta / 可见日期并截取正文——约 150 条候选一轮约 8–10 分钟；正文片段同时用于撰写双语摘要，省去逐条 WebFetch；
+- 列表页不显示日期的官网（Oliver Wyman、Roland Berger）：逐篇取文章页内嵌的 `datePublished`（Roland Berger 写在页面内嵌数据里，可见文本为大写月份，正则需忽略大小写）；
+- 页面出现多个互相矛盾的日期（Oliver Wyman CPG 文章：元数据 11-13、可见 9-28、URL 目录 oct）→ 不入榜，进观察池；
+- 站点可达性：Bain（Cloudflare）对无头浏览器返回挑战页、WebFetch 可读；A&M（Akamai）对包括应用内浏览器在内的所有方式返回 Access Denied——进观察池并在周报中标注"未能直取"，不要写成"无事件"。
 
 ### Step 2 WebSearch 定向核实与补充
 RSS 负责"发现"，WebSearch 负责：
@@ -64,13 +84,17 @@ RSS 负责"发现"，WebSearch 负责：
 - **渠道外触达**（Reuters/FT 的深度报道、厂商生态公告）。
 每期 4–6 条为宜，问法带具体日期范围（`October 27-31 2026`）提高命中率。
 
+**并发限制（2026-12-05 教训）**：当前账号下 5 路子代理并行会触发"请求过多/模型繁忙"限流而全部中断，一次并发 2–4 条 WebSearch 也会有一半失败——需要并行的检索最多开 1 路子代理，WebSearch 一次一条，主体发现工作交给脚本化批跑（RSS、Playwright），模型调用只留给判断。
+
 ### Step 3 查重
 - 用**标题 + summary + title_en 拼接后小写关键词匹配**查重（Python/Node 一次性脚本）；
 - 关键词要含：报告名、人名、合作方名、数字特征；
 - 三条特殊规则：
   1. **存根不豁免**：仅年份日期的旧条目命中后，要做"补全"而非"跳过"；
   2. **二次传播不入榜**：行业媒体对公司既有发布的转引直接跳过（EY-Parthenon 10-28 转引案例），回溯官方原始发布；
-  3. **合作方渠道命中 ≠ 公司已覆盖**：TalentNeuron 公告在合作方渠道首发，新闻室扫不到。
+  3. **合作方渠道命中 ≠ 公司已覆盖**：TalentNeuron 公告在合作方渠道首发，新闻室扫不到；
+  4. **合作方公告一次点名多家名单公司**（Anthropic Claude Frontier Academy：Accenture、Bain、Capgemini、Deloitte、McKinsey）→ 作为横向可比证据分别计入各公司（同一 URL，公司名写进标题），按事件日期回填到对应期（SCORING_MODEL 3.5 第 4 条）；
+  5. **媒体二次报道识别**：同一事件在库（如 KPMG Clara intelligence 11-17）而媒体本周再报（"KPMG plans AI rollout across all US private-company audits in 2027"）→ 不重复入榜。
 
 ### Step 4 核实与日期交叉验证
 - **来源分级**（入榜要求）：官方 newsroom/press release = `official`；合作方官方公告 = `vendor_official`；媒体报道 = `media`（需 confidence 高且至少两家独立报道）；
@@ -123,8 +147,10 @@ RSS 负责"发现"，WebSearch 负责：
 | 层 | 渠道 | 频次 | 实战价值 |
 |---|---|---|---|
 | T1 官方一手 | newsroom（17 家）、insights 直取、IR 日历、案例页/careers 基线 | 每周 | 主干；insights 直取修复了全部白皮书漏检 |
+| T1 补充 | **官方 RSS 直连**（McKinsey、Capgemini） | 每周 | pubDate 即官方发布日期；McKinsey 的唯一稳定通道（2026-12-05 一次找回 4 篇漏检） |
 | T2 合作方生态 | OpenAI/Anthropic/Microsoft/Google/ServiceNow/CrowdStrike 等公告页 | 每周 | TalentNeuron 漏检的修复渠道 |
 | T3 贸易媒体与聚合 | **Google News RSS**、Consultancy.uk/.us/.me、PR Newswire/Business Wire、Reuters/FT | 每周 | 人才任命与 M&A 首发地（OW Badman、PwC Priest 线索来源）；RSS 首轮即捕获 6 条 |
+| T3 补充 | **官网域内检索**（`site:` 限定 RSS，含 Anthropic/NVIDIA 等合作方官网） | 每周 | 绕开反爬与 JS 渲染的列表页；索引日期需二次核对（2026-12-05） |
 | T4 结构化第三方 | 分析师机构、事件日历、政府合同记录 | 月度/事件驱动 | 校准用，不计分 |
 | T5 中文本土 | 36氪/晚点/财新、本土公众号 | 样本扩展时激活 | 本土机构样本加入后为主渠道 |
 
@@ -158,6 +184,11 @@ RSS 负责"发现"，WebSearch 负责：
 | 10-23/27 | L.E.K. 临床试验 AI、消费者 GEO 调查 | 仅扫新闻室 | RSS 矩阵 |
 | 11-01/05 | Deloitte 合规工具、McKinsey 风险职能、BCG 保险蓝图等 6 条 | 仅扫新闻室 | Google News RSS |
 | 11-21 | Kearney 能源转型 AI 数据中心研究、L.E.K. 音乐产业 AI 经济学、A&M AI 采纳差距观点（3 条差点判为沉默） | 低覆盖公司只跑了 RSS 矩阵，未按本手册对 Tier-B 公司做 insights 直取 | WebSearch 定向直查 + insights 页直取 |
+| 11-12 → 11-27 | Oliver Wyman 11 月 AI insights 共 7 篇（CRO 调查、个人 AI agent 与银行、电信 AI 价值等） | insights 页 JS 渲染且列表不显示日期；RSS 矩阵对 oliverwyman.com 覆盖弱 | 浏览器直取 insights 页 + 逐篇取 JSON-LD datePublished（12-05 回填） |
+| 11-16 → 11-24 | McKinsey 4 篇 AI 研究（AI readiness gap、Rewiring GCC、The unit of activation、AI in Asia 保险） | 只用 Google News RSS 矩阵，未接官方 RSS；文章页对浏览器超时 | 官方 RSS 直连 mckinsey.com/rss（12-05 回填） |
+| 11-12 | KPMG 将 Anthropic Claude Mythos 用于四大客户安全场景 | 合作方渠道未扫，只有 Consulting.us 二次报道 | 合作方渠道 + 官网域内检索（12-05 回填） |
+| 10-02 | Anthropic 启动 Claude Frontier Academy（首批 cohort 含 Accenture、Bain、Capgemini、Deloitte、McKinsey） | 合作方 newsroom 未纳入周扫 | C_partner_channels（anthropic.com/news，12-05 回填） |
+| 11-18 → 11-23 | Capgemini×2、L.E.K.《AI Answer is the New Digital Shelf》、PwC India Future AI Experience Lab、KPMG UK 观点 | 官方 RSS / insights 页未逐周直取 | official_rss_feeds + insights 页直取（12-05 回填） |
 
 每条新漏检：先补数（按窗口归属回填），再追根因（渠道缺口 or 流程缺口），最后更新本文件与 sources.json。
 
@@ -172,13 +203,18 @@ RSS 负责"发现"，WebSearch 负责：
 5. **日历交叉验证**：财报类传闻先对公司财年日历（Accenture Q1 是 12 月报，不是 10 月）；
 6. **公司名歧义**：RSS 查询公司名加引号（L.E.K. 会命中动物条目；Strategy& 要转义）；
 7. **多账号/多站点**：本地预览（127.0.0.1）与线上（Netlify）行为不同，表单类验证必须在线上做；
-8. **限流按账号**：未来登录体系按账号/浏览器限流，不按 IP（Cloudflare 后面 IP 不准）。
+8. **限流按账号**：未来登录体系按账号/浏览器限流，不按 IP（Cloudflare 后面 IP 不准）；
+9. **索引日期 ≠ 发布日期**：site: 检索和 RSS 的 pubDate 只是线索，入榜日期必须来自官方 RSS 或文章页元数据（McKinsey 2024 年旧文被重新索引，差点当成新事件）；
+10. **一份公告的多个发布节点合并为一条**（McKinsey《The AI value gap》12-02 与配套文章 12-04；KPMG CEO 展望的 TMT 版 11-30 与银行版 12-02；Deloitte TMT Predictions 2027 的新闻稿与各章节）；
+11. **非名单主体误命中**：公司名出现在文章里不等于事件主体——Roland Berger"Gulf banking"文章实为 Camunda 作者、Monitor"Boards"文章实为 Verdant Data、FTI"GCC"稿件实为 Submer 新闻稿；写入前核对作者/发布方；
+12. **"无事件"必须有实证**：下"本期安静"结论前，至少完成官网域内检索 + insights 页直取（Roland Berger 59 篇、L.E.K. 16 篇逐篇取日期）；官网被拦截（A&M）时写"未能直取"，不写"无事件"。
 
 ---
 
 ## 7. 覆盖缺口与下一步（截至 v1.0）
 
-- 17 家中事件数 <10 的：Monitor Deloitte、Strategy&（品牌观察条目为主，属集团子品牌，低优先）、Roland Berger、Kearney、A&M——Kearney/RB/FTI/OW 本轮已大幅补齐，A&M 两周无产出持续观察；
+- 17 家中事件数 <10 的：Strategy&、A&M、Roland Berger、Monitor Deloitte——12-05 期已逐家实证：Roland Berger AI 专题页近 30 天无新 AI 出版物，Strategy& 官网无新 AI 文章，A&M 官网被 Akamai 拦截（需换网络环境人工核对），Monitor Deloitte 以 TMT Predictions 等年度旗舰为主；
+- 子品牌归属：Deloitte TMT Predictions 计入 Monitor Deloitte；PwC UK 收购 Datasparq 计入 Strategy&——母公司渠道的子品牌内容要按品牌归属入库；
 - 存根事件补日期：Quotient 上线日、AI @ Scale 发布日等（顺手工作，周更时遇到就查）；
 - careers 页岗位数基线：已设计未执行（月度任务）；
 - 本土机构样本：Tier 5 渠道待激活（与覆盖扩展至 50 家的计划绑定）。
