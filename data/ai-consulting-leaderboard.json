@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI咨询行动榜 / AI Consulting Signal Index",
     "version": "standalone-mvp-0.2",
-    "previous_updated_at": "2026-10-03",
-    "updated_at": "2026-10-11",
+    "previous_updated_at": "2026-10-11",
+    "updated_at": "2026-10-17",
     "timezone": "Asia/Shanghai",
     "status": "MVP 数据集，不代表最终排名",
     "method_note": "2026-12-05 期：周更（11-29 至 12-05）。本期执行六通道扫描：RSS 查询矩阵 22 条（17 家逐家 + 并购/人才/主题专项）、28 个官方 newsroom/insights 页浏览器直取、官方 RSS 直连（McKinsey、Capgemini）、官网域内检索（site: 限定 RSS，含 Anthropic、NVIDIA 等合作方官网）、约 150 条候选文章页逐条核实日期、贸易媒体与新闻稿线。查重后净新增 49 条（17 家中 13 家有可验证信号）——Accenture×6（大众 IAV 合资 86、与 Jio 成立新公司 84、村田 72、AFS×Databricks 70、Auchan 70、AFS×Reflection 68）、McKinsey×6（AI value gap 76、算力瓶颈 72 等）、Deloitte×6（扩展 AWS 合作 76、加拿大 AI 交付研究 70 等）、EY×6（EY-Parthenon OneEdge 平台 80、NVIDIA agent 控制 74、Trust in Agentic AI 调查 72 等）、BCG×5（全球零售银行报告 76 等）、KPMG×4（CEO 展望行业版 72、美国劳动者调查 70 等）、PwC×4（AWS Intelligent Cloud Group 78、Armadin 70 等）、Capgemini×4（Top Tech Trends 2027 72 等）、Bain×3、Kearney×2、FTI×2、Monitor Deloitte×1（TMT Predictions 2027 82）。Oliver Wyman、L.E.K.、Roland Berger、A&M、Strategy& 本期无可验证新事件。同期回填 22 条往期漏网（Oliver Wyman 11 月 insights×7、McKinsey×4、Capgemini×2、Anthropic Claude Frontier Academy 合作方公告涉及 5 家等），按事件日期分别计入 11-28、11-21、11-15、10-03 期。评分口径不变：相对行动力指数（当期榜首=100）；锚点：收购/新公司 84–86、平台发布 76–80、旗舰年度研究 76–82、数据型联盟 68–78、常规研究 62–72；来源、置信度、时效权重不变。负面信号按 2026-11-08 决策不梳理；媒体二次报道不重复入榜。",
