@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "published",
-    "note": "51 net-new events for the 2026-12-05 round (window Nov 29 – Dec 5): 13 of 17 firms with verifiable AI signals. 2026-12-05 self-recheck: +3 AWS FDE Competency launch-Partner signals (Accenture, Deloitte, PwC; Nov 29, AWS official blog); -1 PwC directors survey (official release is dated Sep 23, 2026 — moved to the 2026-09-25 period); bolttech×AWS×Bain re-sourced to the AWS press release (Dec 2). Deloitte×AWS expansion re-sourced to Deloitte's PR Newswire release (Nov 30)."
+    "note": "54 net-new events for the 2026-12-05 round (window Nov 29 – Dec 5): 15 of 17 firms with verifiable AI signals. 2026-12-05 self-recheck: +3 AWS FDE Competency launch-Partner signals (Accenture, Deloitte, PwC; Nov 29, AWS official blog); +3 zero-capture-firm passes (L.E.K. Nov 30, A&M Dec 1, Roland Berger Dec 3); -1 PwC directors survey (official release is dated Sep 23, 2026 — moved to the 2026-09-25 period); bolttech×AWS×Bain re-sourced to the AWS press release (Dec 2); Deloitte×AWS expansion re-sourced to Deloitte's PR Newswire release (Nov 30)."
   },
   "events": [
     {
@@ -294,6 +294,25 @@
       ]
     },
     {
+      "company_id": "lek",
+      "date": "2026-11-30",
+      "type": "research",
+      "title": "L.E.K.：买前更懂客户——用定制 AI 工作流把情感分析嵌入建筑服务并购尽调",
+      "title_en": "L.E.K.: learn more from the customer before you buy — custom AI workflows bring sentiment analysis into built services M&A",
+      "summary": "L.E.K. 于 2026-11-30 发布 Executive Insights：在住宅与商业服务并购竞争加剧的背景下，L.E.K. 把已使用 15 年以上的情感分析方法升级为定制 AI 工作流，更易嵌入尽职调查与价值创造工作，帮助投资者理解客户评分背后的驱动因素，并与问卷调研配合用于筛选标的、对标目标与设计交割后的价值创造计划。",
+      "summary_en": "L.E.K. published an Executive Insights piece on November 30, 2026: with M&A in residential and commercial services more competitive, L.E.K.'s customized AI workflows make sentiment analysis, a technique it has used for 15+ years, far easier to build into diligence and value-creation work, helping investors understand what drives customer ratings and, paired with surveys, to screen opportunities, benchmark targets and shape post-close plans.",
+      "url": "https://www.lek.com/insights/building-construction/learning-more-customer-you-buy-sentiment-analysis-built-services-ma",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "proprietary_assets",
+        "thought_leadership"
+      ]
+    },
+    {
       "company_id": "mckinsey",
       "date": "2026-11-30",
       "type": "research",
@@ -350,6 +369,24 @@
         "tech_partnership",
         "industry_coverage",
         "delivery_production"
+      ]
+    },
+    {
+      "company_id": "alvarez_marsal",
+      "date": "2026-12-01",
+      "type": "research",
+      "title": "A&M 推出新视频系列《The A&M Edge》，首集探讨企业为何难以弥合 AI 落地差距",
+      "title_en": "Alvarez & Marsal launches new video series 'The A&M Edge'; episode one on bridging the AI gap from promise to enterprise reality",
+      "summary": "Alvarez & Marsal 于 2026-12-01 在官方 YouTube 频道发布新系列《The A&M Edge》首集（约 5 分钟）：Dorian Gaertner 解读“AI 落地差距”为何存在——AI 常被当作技术项目而非业务转型，企业受困于数据质量、遗留基础设施与割裂的运营模式而停留在试点阶段——以及仅靠技术无法解决的领导力挑战。官网文章页对自动化访问返回 Access Denied，日期以官方频道视频的上传时间为准。",
+      "summary_en": "Alvarez & Marsal published the first episode of its new video series The A&M Edge (about five minutes) on its official YouTube channel on December 1, 2026: Dorian Gaertner explains why the AI gap exists — AI is often treated as a technology initiative rather than a business transformation, leaving companies stuck in the pilot phase because of poor data quality, legacy infrastructure and fragmented operating models — and the leadership challenges technology alone cannot solve. The firm's article page returns Access Denied to automated fetchers; the date is taken from the official channel's upload metadata.",
+      "url": "https://www.youtube.com/watch?v=XfIZFjUAc-4",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 60,
+      "dimension_tags": [
+        "thought_leadership"
       ]
     },
     {
@@ -888,6 +925,25 @@
       "dimension_tags": [
         "thought_leadership",
         "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "roland_berger",
+      "date": "2026-12-03",
+      "type": "research",
+      "title": "罗兰贝格发布《智慧城市的下一代运营模式》：以“自治式联邦”让 AI 城市系统协同运行",
+      "title_en": "Roland Berger publishes 'The next operating model for smart cities': an autonomously federated operating model for AI-enabled urban operations",
+      "summary": "罗兰贝格于 2026-12-03 发布报告：数字孪生、无人机与 AI 城市系统正从试点走向实战运行，由众多运营方、主管机构与服务商共担责任；城市需要“自治式联邦”运营模式——各领域保留本地权限，由城市级共享智能与机器辅助的协调联动，受治理的软件代理在明确边界内执行部分动作，最终责任仍归于人与机构，AI 系统还需解决验证、可审计性与人工监督问题。报告并以海湾国家（GCC）的大规模项目为重要测试场景。",
+      "summary_en": "Roland Berger published a report on December 3, 2026 arguing that digital twins, drones and AI-enabled city systems are entering live urban operations shared by many operators, authorities and service providers, and that cities need an autonomously federated operating model: domains keep local authority while shared city-level intelligence and machine-assisted coordination let the city respond dynamically, with governed software agents automating selected actions within defined limits and responsibility staying with human and institutional actors; AI-enabled systems raise questions of validation, auditability and human oversight, and the GCC's large-scale projects are a key test case.",
+      "url": "https://www.rolandberger.com/en/insights/publications/report/the-next-operating-model-for-smart-cities",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 64,
+      "dimension_tags": [
+        "thought_leadership",
+        "governance_risk"
       ]
     },
     {
