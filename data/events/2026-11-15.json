@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "published",
-    "note": "25 net-new events for the 2026-11-15 round (window Nov 8–15)"
+    "note": "25 net-new events for the 2026-11-15 round (window Nov 8–15) | 2026-12-05 修订：回填 2 条（Oliver Wyman CRO 调查、KPMG×Anthropic）"
   },
   "events": [
     {
@@ -489,6 +489,45 @@
       "dimension_tags": [
         "thought_leadership",
         "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "oliver_wyman",
+      "date": "2026-11-12",
+      "type": "research",
+      "title": "Oliver Wyman 发布 2027 风险展望调查：AI 如何重塑银行风险管理",
+      "title_en": "Oliver Wyman 2027 Risk Outlook Survey: this is how AI is reshaping bank risk management",
+      "summary": "Oliver Wyman 于 2026-11-12 发布与 ProSight Financial Association 合作完成的 2027 风险展望调查，访问 160 位北美银行高级风险决策者，揭示首席风险官们如何在 AI 加速采用之际转向更强的监督、更快的决策与更高的韧性。",
+      "summary_en": "Oliver Wyman published its 2027 Risk Outlook Survey on November 12, 2026, conducted with ProSight Financial Association among 160 senior risk decisionmakers at North American banks, on how AI is reshaping bank risk management and turning change into stronger oversight, faster decisions and greater resilience.",
+      "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/cro-survey-ai-reshapes-banks-risk-management.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "thought_leadership",
+        "governance_risk"
+      ]
+    },
+    {
+      "company_id": "kpmg",
+      "date": "2026-11-12",
+      "type": "partnership",
+      "title": "KPMG 将 Anthropic 的网络安全模型 Claude Mythos 用于四大客户服务场景",
+      "title_en": "KPMG to use Anthropic's Claude Mythos cybersecurity model across four client service areas",
+      "summary": "据 Consulting.us 2026-11-27 报道，KPMG 美国于 11-12 宣布将在客户工作中使用 Anthropic 最强的网络安全模型 Claude Mythos——KPMG 是 Anthropic「Cyber Verification Program」的少数参与机构之一，可在自身安全环境中运行该模型，并计划将其嵌入应用安全与漏洞管理、身份与访问管理、泄露风险管理和数据保护四大领域。",
+      "summary_en": "Consulting.us reported on November 27, 2026 that KPMG US said on November 12 it will use Claude Mythos, Anthropic's most capable cybersecurity model, in client work: KPMG is among a select group in Anthropic's Cyber Verification Program running the model inside its own secure environments, embedding it across application security and vulnerability management, identity and access management, breach-risk management and data protection.",
+      "url": "https://www.consulting.us/news/14287/kpmg-rolls-out-three-new-ai-cybersecurity-offerings",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "tech_partnership",
+        "governance_risk",
+        "delivery_production"
       ]
     }
   ]
