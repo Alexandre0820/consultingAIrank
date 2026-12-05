@@ -1,61 +1,23 @@
 {
   "meta": {
     "status": "published",
-    "note": "8 net-new events for the 2026-11-28 round (window Nov 22–28) | 2026-12-05 修订：回填 6 条（McKinsey×3、Oliver Wyman×2、PwC India×1）"
+    "note": "8 net-new events for the 2026-11-28 round (window Nov 22–28) | 2026-12-05 修订：回填 6 条（McKinsey×3、Oliver Wyman×2、PwC India×1） | 复核回填 1 条：阿联酋政府×埃森哲（11-27）"
   },
   "events": [
     {
-      "company_id": "mckinsey",
-      "date": "2026-11-23",
+      "company_id": "capgemini",
+      "date": "2026-11-22",
       "type": "research",
-      "title": "McKinsey 发布《AI economics in action》：四家企业的 AI 经济学实践",
-      "title_en": "McKinsey publishes 'AI economics in action: What four companies have done and learned'",
-      "summary": "McKinsey 于 2026-11-23 发布四家企业的 AI 经济学实践案例研究，把 ROI 议题落到具体企业动作。",
-      "summary_en": "McKinsey published 'AI economics in action: What four companies have done and learned' on November 23, 2026.",
-      "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights",
+      "title": "Capgemini 发布物理 AI 与机器人跨行业研究",
+      "title_en": "Capgemini publishes on how physical AI is transforming robotics across industries",
+      "summary": "Capgemini 于 2026-11-22 发布物理 AI 跨行业机器人转型研究。",
+      "summary_en": "Capgemini published research on physical AI transforming robotics across industries on November 22, 2026.",
+      "url": "https://www.capgemini.com/insights/research-institute/",
       "source_level": "official",
       "confidence": "high",
       "discovery_channel": "google_news_rss",
       "verification_status": "partially_verified",
-      "event_score": 72,
-      "dimension_tags": [
-        "thought_leadership",
-        "client_value_proof"
-      ]
-    },
-    {
-      "company_id": "mckinsey",
-      "date": "2026-11-24",
-      "type": "research",
-      "title": "McKinsey 发布《What is the agentic factory?》：金融服务业转型机器的更新",
-      "title_en": "McKinsey publishes 'What is the agentic factory?' for financial services",
-      "summary": "McKinsey 于 2026-11-24 发布金融服务业的「agentic factory」概念更新——把 agentic AI 的规模化运营比作可管理的工厂体系。",
-      "summary_en": "McKinsey published 'What is the agentic factory?' — an update on the machinery of transformation for financial services on November 24, 2026.",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights",
-      "source_level": "official",
-      "confidence": "high",
-      "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
-      "event_score": 72,
-      "dimension_tags": [
-        "thought_leadership",
-        "delivery_production"
-      ]
-    },
-    {
-      "company_id": "bcg",
-      "date": "2026-11-23",
-      "type": "research",
-      "title": "BCG 发布全球制造业地图研究：技术、地缘与能源如何重绘格局",
-      "title_en": "BCG publishes on how technology, geopolitics, and energy could redraw the global manufacturing map",
-      "summary": "BCG 于 2026-11-23 发布全球制造业格局研究：技术、地缘政治与能源三重变量下的重绘。",
-      "summary_en": "BCG published research on how technology, geopolitics, and energy could redraw the global manufacturing map on November 23, 2026.",
-      "url": "https://www.bcg.com/publications",
-      "source_level": "official",
-      "confidence": "high",
-      "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
-      "event_score": 70,
+      "event_score": 68,
       "dimension_tags": [
         "thought_leadership",
         "industry_coverage"
@@ -81,60 +43,22 @@
       ]
     },
     {
-      "company_id": "deloitte",
-      "date": "2026-11-25",
+      "company_id": "bcg",
+      "date": "2026-11-23",
       "type": "research",
-      "title": "Deloitte 发布《2026 秋季欧洲 CFO 调查》",
-      "title_en": "Deloitte releases European CFO Survey, Autumn 2026",
-      "summary": "Deloitte 于 2026-11-25 发布秋季欧洲 CFO 调查（既有系列）。",
-      "summary_en": "Deloitte released the European CFO Survey, Autumn 2026 on November 25, 2026.",
-      "url": "https://www.deloitte.com/insights",
+      "title": "BCG 发布全球制造业地图研究：技术、地缘与能源如何重绘格局",
+      "title_en": "BCG publishes on how technology, geopolitics, and energy could redraw the global manufacturing map",
+      "summary": "BCG 于 2026-11-23 发布全球制造业格局研究：技术、地缘政治与能源三重变量下的重绘。",
+      "summary_en": "BCG published research on how technology, geopolitics, and energy could redraw the global manufacturing map on November 23, 2026.",
+      "url": "https://www.bcg.com/publications",
       "source_level": "official",
       "confidence": "high",
       "discovery_channel": "google_news_rss",
       "verification_status": "partially_verified",
-      "event_score": 74,
-      "dimension_tags": [
-        "thought_leadership",
-        "strategy_signal"
-      ]
-    },
-    {
-      "company_id": "capgemini",
-      "date": "2026-11-22",
-      "type": "research",
-      "title": "Capgemini 发布物理 AI 与机器人跨行业研究",
-      "title_en": "Capgemini publishes on how physical AI is transforming robotics across industries",
-      "summary": "Capgemini 于 2026-11-22 发布物理 AI 跨行业机器人转型研究。",
-      "summary_en": "Capgemini published research on physical AI transforming robotics across industries on November 22, 2026.",
-      "url": "https://www.capgemini.com/insights/research-institute/",
-      "source_level": "official",
-      "confidence": "high",
-      "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
-      "event_score": 68,
+      "event_score": 70,
       "dimension_tags": [
         "thought_leadership",
         "industry_coverage"
-      ]
-    },
-    {
-      "company_id": "oliver_wyman",
-      "date": "2026-11-25",
-      "type": "research",
-      "title": "Oliver Wyman 调查：仅 12% 企业领导者在高采用率下看到显著 AI 收益",
-      "title_en": "Oliver Wyman survey: only 12% of business leaders see big AI gains despite high adoption",
-      "summary": "Oliver Wyman 于 2026-11-25 发布调查（CNBC 报道）：尽管采用率高，仅 12% 的企业领导者看到显著 AI 收益——『AI 差距』叙事的又一量化证据。",
-      "summary_en": "Oliver Wyman released a survey on November 25, 2026 (CNBC coverage): only 12% of business leaders see big AI gains despite high adoption.",
-      "url": "https://www.cnbc.com/",
-      "source_level": "media",
-      "confidence": "high",
-      "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
-      "event_score": 72,
-      "dimension_tags": [
-        "thought_leadership",
-        "strategy_signal"
       ]
     },
     {
@@ -157,41 +81,22 @@
       ]
     },
     {
-      "company_id": "kearney",
-      "date": "2026-11-27",
-      "type": "research",
-      "title": "Kearney 发布《Innovation Unpacked：从原型到量产的增材制造》",
-      "title_en": "Kearney publishes 'Innovation Unpacked: From prototypes to production with additive manufacturing'",
-      "summary": "Kearney 于 2026-11-27 发布增材制造研究：从原型到量产的路径拆解。",
-      "summary_en": "Kearney published 'Innovation Unpacked: From prototypes to production with additive manufacturing' on November 27, 2026.",
-      "url": "https://www.kearney.com/insights",
-      "source_level": "official",
-      "confidence": "high",
-      "discovery_channel": "websearch_direct",
-      "verification_status": "partially_verified",
-      "event_score": 68,
-      "dimension_tags": [
-        "thought_leadership",
-        "industry_coverage"
-      ]
-    },
-    {
       "company_id": "mckinsey",
-      "date": "2026-11-24",
+      "date": "2026-11-23",
       "type": "research",
-      "title": "McKinsey 发布《The AI readiness gap》",
-      "title_en": "McKinsey publishes 'The AI readiness gap'",
-      "summary": "McKinsey 于 2026-11-24 发布研究：员工已经为 AI 转型做好准备，真正的缺口在于领导者能否把这份准备转化为成果。",
-      "summary_en": "McKinsey published 'The AI readiness gap' on November 24, 2026, arguing that employees are ready for the AI transition and asking what prevents leaders from turning that readiness into results.",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
+      "title": "McKinsey 发布《AI economics in action》：四家企业的 AI 经济学实践",
+      "title_en": "McKinsey publishes 'AI economics in action: What four companies have done and learned'",
+      "summary": "McKinsey 于 2026-11-23 发布四家企业的 AI 经济学实践案例研究，把 ROI 议题落到具体企业动作。",
+      "summary_en": "McKinsey published 'AI economics in action: What four companies have done and learned' on November 23, 2026.",
+      "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights",
       "source_level": "official",
       "confidence": "high",
-      "discovery_channel": "official_rss_feed",
-      "verification_status": "verified",
-      "event_score": 68,
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
+      "event_score": 72,
       "dimension_tags": [
         "thought_leadership",
-        "strategy_signal"
+        "client_value_proof"
       ]
     },
     {
@@ -233,22 +138,98 @@
       ]
     },
     {
-      "company_id": "oliver_wyman",
-      "date": "2026-11-27",
-      "type": "research",
-      "title": "Oliver Wyman 发布《When customers send AI agents, banks must rethink their role》",
-      "title_en": "Oliver Wyman publishes 'When customers send AI agents, banks must rethink their role'",
-      "summary": "Oliver Wyman 于 2026-11-27 发布文章：当消费者开始让 AI agent 代为管理支出与选择金融产品，银行在产品选择、存款归属与信任格局中的角色将被重塑；Oliver Wyman Forum 最新的 AI 趋势调查显示，三分之二受访者愿意让 AI agent 管理部分家庭支出。",
-      "summary_en": "Oliver Wyman published 'When customers send AI agents, banks must rethink their role' on November 27, 2026; the latest Oliver Wyman Forum survey on trends in AI finds two-thirds of respondents would be comfortable letting an AI agent manage some of their household spending.",
-      "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/how-personal-ai-agents-could-reshape-banking.html",
-      "source_level": "official",
-      "confidence": "high",
-      "discovery_channel": "insights_page_browser_fetch",
-      "verification_status": "verified",
+      "company_id": "pwc",
+      "date": "2026-11-23",
+      "type": "platform",
+      "title": "普华永道印度在古尔冈启用「Future AI Experience Lab」",
+      "title_en": "PwC India launches Future AI Experience Lab in Gurugram",
+      "summary": "据 DataQuest 2026-11-29 报道，普华永道印度于 11-23 在古尔冈启用 Future AI Experience Lab，汇集 90 多项 AI 解决方案与资产，供企业领导者在部署前测试想法、推演流程改造。",
+      "summary_en": "PwC India launched its Future AI Experience Lab in Gurugram on November 23, 2026 with more than 90 AI solutions and assets, a facility where business leaders can test ideas and explore process changes before deployment, DataQuest reported.",
+      "url": "https://www.dqindia.com/data-and-ai/pwc-indias-ai-lab-tackles-the-gap-between-ambition-and-execution-12850086",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
       "event_score": 70,
       "dimension_tags": [
-        "thought_leadership",
+        "delivery_production",
         "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-11-24",
+      "type": "research",
+      "title": "McKinsey 发布《What is the agentic factory?》：金融服务业转型机器的更新",
+      "title_en": "McKinsey publishes 'What is the agentic factory?' for financial services",
+      "summary": "McKinsey 于 2026-11-24 发布金融服务业的「agentic factory」概念更新——把 agentic AI 的规模化运营比作可管理的工厂体系。",
+      "summary_en": "McKinsey published 'What is the agentic factory?' — an update on the machinery of transformation for financial services on November 24, 2026.",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "thought_leadership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-11-24",
+      "type": "research",
+      "title": "McKinsey 发布《The AI readiness gap》",
+      "title_en": "McKinsey publishes 'The AI readiness gap'",
+      "summary": "McKinsey 于 2026-11-24 发布研究：员工已经为 AI 转型做好准备，真正的缺口在于领导者能否把这份准备转化为成果。",
+      "summary_en": "McKinsey published 'The AI readiness gap' on November 24, 2026, arguing that employees are ready for the AI transition and asking what prevents leaders from turning that readiness into results.",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_rss_feed",
+      "verification_status": "verified",
+      "event_score": 68,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-11-25",
+      "type": "research",
+      "title": "Deloitte 发布《2026 秋季欧洲 CFO 调查》",
+      "title_en": "Deloitte releases European CFO Survey, Autumn 2026",
+      "summary": "Deloitte 于 2026-11-25 发布秋季欧洲 CFO 调查（既有系列）。",
+      "summary_en": "Deloitte released the European CFO Survey, Autumn 2026 on November 25, 2026.",
+      "url": "https://www.deloitte.com/insights",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
+      "event_score": 74,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
+    },
+    {
+      "company_id": "oliver_wyman",
+      "date": "2026-11-25",
+      "type": "research",
+      "title": "Oliver Wyman 调查：仅 12% 企业领导者在高采用率下看到显著 AI 收益",
+      "title_en": "Oliver Wyman survey: only 12% of business leaders see big AI gains despite high adoption",
+      "summary": "Oliver Wyman 于 2026-11-25 发布调查（CNBC 报道）：尽管采用率高，仅 12% 的企业领导者看到显著 AI 收益——『AI 差距』叙事的又一量化证据。",
+      "summary_en": "Oliver Wyman released a survey on November 25, 2026 (CNBC coverage): only 12% of business leaders see big AI gains despite high adoption.",
+      "url": "https://www.cnbc.com/",
+      "source_level": "media",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "partially_verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
       ]
     },
     {
@@ -271,21 +252,60 @@
       ]
     },
     {
-      "company_id": "pwc",
-      "date": "2026-11-23",
-      "type": "platform",
-      "title": "普华永道印度在古尔冈启用「Future AI Experience Lab」",
-      "title_en": "PwC India launches Future AI Experience Lab in Gurugram",
-      "summary": "据 DataQuest 2026-11-29 报道，普华永道印度于 11-23 在古尔冈启用 Future AI Experience Lab，汇集 90 多项 AI 解决方案与资产，供企业领导者在部署前测试想法、推演流程改造。",
-      "summary_en": "PwC India launched its Future AI Experience Lab in Gurugram on November 23, 2026 with more than 90 AI solutions and assets, a facility where business leaders can test ideas and explore process changes before deployment, DataQuest reported.",
-      "url": "https://www.dqindia.com/data-and-ai/pwc-indias-ai-lab-tackles-the-gap-between-ambition-and-execution-12850086",
-      "source_level": "media",
-      "confidence": "medium",
-      "discovery_channel": "google_news_rss",
+      "company_id": "accenture",
+      "date": "2026-11-27",
+      "type": "partnership",
+      "title": "阿联酋政府与埃森哲等 9 家公司建立战略伙伴关系，培养联邦雇员的 Agentic AI 能力",
+      "title_en": "UAE Government launches strategic partnerships with Accenture and eight other companies to build Agentic AI expertise across the federal government",
+      "summary": "据阿联酋通讯社（WAM）2026-11-27 报道，阿联酋政府在国家 Agentic AI 项目的能力建设与培训板块下，与 Etisalat、Inception42、Presight、ai71、微软、谷歌云、甲骨文、AWS 及埃森哲 9 家公司建立战略伙伴关系，支持其史上最大规模的政府培训计划（目标让 8 万多名联邦雇员掌握 Agentic AI 技能）。Consultancy Middle East 11-30 指出，埃森哲将贡献 AI、数字化转型与劳动力发展专长。该条发布时漏检，于 12-05 轮复核贸易媒体时发现并回填。",
+      "summary_en": "Emirates News Agency (WAM) reported on November 27, 2026 that the UAE government launched strategic partnerships with nine companies — Etisalat, Inception42, Presight, ai71, Microsoft, Google Cloud, Oracle, Amazon Web Services and Accenture — under the capacity building and training workstream of the National Agentic AI Project, backing the government's largest training programme, which aims to equip more than 80,000 federal employees with Agentic AI skills. Consultancy Middle East (Nov 30) reports that Accenture will contribute AI, digital transformation and workforce development expertise. Missed at release; found via a trade-press sweep and backfilled during the 12-05 round recheck.",
+      "url": "https://www.wam.ae/en/article/c3gt65y-presence-mansour-bin-zayed-uae-government-launches",
+      "source_level": "vendor_official",
+      "confidence": "high",
+      "discovery_channel": "trade_press_topic_sweep",
+      "verification_status": "verified",
+      "event_score": 72,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "kearney",
+      "date": "2026-11-27",
+      "type": "research",
+      "title": "Kearney 发布《Innovation Unpacked：从原型到量产的增材制造》",
+      "title_en": "Kearney publishes 'Innovation Unpacked: From prototypes to production with additive manufacturing'",
+      "summary": "Kearney 于 2026-11-27 发布增材制造研究：从原型到量产的路径拆解。",
+      "summary_en": "Kearney published 'Innovation Unpacked: From prototypes to production with additive manufacturing' on November 27, 2026.",
+      "url": "https://www.kearney.com/insights",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "websearch_direct",
       "verification_status": "partially_verified",
+      "event_score": 68,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "oliver_wyman",
+      "date": "2026-11-27",
+      "type": "research",
+      "title": "Oliver Wyman 发布《When customers send AI agents, banks must rethink their role》",
+      "title_en": "Oliver Wyman publishes 'When customers send AI agents, banks must rethink their role'",
+      "summary": "Oliver Wyman 于 2026-11-27 发布文章：当消费者开始让 AI agent 代为管理支出与选择金融产品，银行在产品选择、存款归属与信任格局中的角色将被重塑；Oliver Wyman Forum 最新的 AI 趋势调查显示，三分之二受访者愿意让 AI agent 管理部分家庭支出。",
+      "summary_en": "Oliver Wyman published 'When customers send AI agents, banks must rethink their role' on November 27, 2026; the latest Oliver Wyman Forum survey on trends in AI finds two-thirds of respondents would be comfortable letting an AI agent manage some of their household spending.",
+      "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/how-personal-ai-agents-could-reshape-banking.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "verified",
       "event_score": 70,
       "dimension_tags": [
-        "delivery_production",
+        "thought_leadership",
         "industry_coverage"
       ]
     }
