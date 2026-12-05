@@ -2,8 +2,8 @@
   "meta": {
     "title": "AI咨询行动榜 / AI Consulting Signal Index",
     "version": "standalone-mvp-0.2",
-    "previous_updated_at": "2026-11-21",
-    "updated_at": "2026-11-28",
+    "previous_updated_at": "2026-09-25",
+    "updated_at": "2026-10-03",
     "timezone": "Asia/Shanghai",
     "status": "MVP 数据集，不代表最终排名",
     "method_note": "2026-11-28 期：双周合并更新（11-16 至 11-28；11-16–21 已由上轮覆盖 40 条）。本轮 RSS 查询矩阵（7 条 × when:14d）+ 查重后：净新增 8 条（11-22 至 11-28）——McKinsey×2（AI 经济学四案例 72、agentic factory 72）、BCG 制造业地图 70、Bain agent 支出治理 70、Deloitte 欧洲 CFO 调查 74、Capgemini 物理 AI 机器人 68、OW 12% 调查 72、KPMG GTR 金融服务章节 70；上期（11-21 轮）补扫回填 7 条漏网（McKinsey×2、PwC 投资会计 72、Bain×2、FTI×2，计入 11-21 期文件）。评分口径不变：相对行动力指数（当期榜首=100）；锚点：旗舰/系列调查 74、案例研究 72、常规研究 68–70。负面信号按 2026-11-08 决策不梳理（Deloitte 起诉前承包商、Accenture 葡萄牙裁员等已忽略）。【11-28 补扫 11-28 当日】应用户要求对本期零捕获公司（EY/Accenture/L.E.K./Kearney/RB/A&M/Strategy&/Monitor/OW）做专项补扫：浏览器直取 insights 页 + 逐司 WebSearch。结果：Kearney 增材制造研究（11-27）入榜；RB 客服研究、A&M 定价洞察因日期未确认入观察池；EY/Accenture insights 为常青内容、OW/L.E.K./Strategy&/Monitor 本期真安静。",
@@ -215,6 +215,24 @@
           ]
         },
         {
+          "date": "2026-11-24",
+          "type": "research",
+          "title": "McKinsey 发布《The AI readiness gap》",
+          "title_en": "McKinsey publishes 'The AI readiness gap'",
+          "summary": "McKinsey 于 2026-11-24 发布研究：员工已经为 AI 转型做好准备，真正的缺口在于领导者能否把这份准备转化为成果。",
+          "summary_en": "McKinsey published 'The AI readiness gap' on November 24, 2026, arguing that employees are ready for the AI transition and asking what prevents leaders from turning that readiness into results.",
+          "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "thought_leadership",
+            "strategy_signal"
+          ]
+        },
+        {
           "date": "2026-11-23",
           "type": "research",
           "title": "McKinsey 发布《AI economics in action》：四家企业的 AI 经济学实践",
@@ -230,6 +248,42 @@
           "dimension_tags": [
             "thought_leadership",
             "client_value_proof"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "type": "research",
+          "title": "McKinsey QuantumBlack 发布《Rewiring GCC countries for AI: Realizing value in government》",
+          "title_en": "McKinsey publishes 'Rewiring GCC countries for AI: Realizing value in government'",
+          "summary": "McKinsey QuantumBlack 于 2026-11-23 发布研究：AI 在海湾合作委员会（GCC）国家的使用已接近普及，但价值创造并未同步；在公共部门，把采用转化为影响需要关注交付与主权问题。",
+          "summary_en": "McKinsey QuantumBlack published 'Rewiring GCC countries for AI: Realizing value in government' on November 23, 2026: AI use is near universal in the Gulf Cooperation Council but value creation has not kept pace, and in the public sector turning adoption into impact requires attention to delivery and sovereignty.",
+          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/rewiring-gcc-countries-for-ai-realizing-value-in-government",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "type": "research",
+          "title": "McKinsey 发布《The unit of activation: How industrial companies can make AI work》",
+          "title_en": "McKinsey publishes 'The unit of activation: How industrial companies can make AI work'",
+          "summary": "McKinsey 于 2026-11-23 发布工业行业研究：工业企业无法靠在旧流程上叠加新工具来释放 AI 的全部潜力，需要重新设计工作流。",
+          "summary_en": "McKinsey published 'The unit of activation: How industrial companies can make AI work' on November 23, 2026, arguing that industrial companies will not unlock AI's full potential by adding new tools to old processes and need to redesign workflows instead.",
+          "url": "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "thought_leadership",
+            "delivery_production"
           ]
         },
         {
@@ -283,6 +337,24 @@
           "dimension_tags": [
             "tech_partnership",
             "delivery_production"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "type": "research",
+          "title": "McKinsey 发布《AI in Asia: Reimagining insurance operations through agentic AI》",
+          "title_en": "McKinsey publishes 'AI in Asia: Reimagining insurance operations through agentic AI'",
+          "summary": "McKinsey 于 2026-11-16 发布研究：亚太保险公司可以围绕 AI 与 agent 带来的新可能重新设计保险运营，从而从 agentic AI 中获取价值。",
+          "summary_en": "McKinsey published 'AI in Asia: Reimagining insurance operations through agentic AI' on November 16, 2026, on how insurers in Asia-Pacific can realize value from agentic AI by redesigning insurance operations around what AI and agents now make possible.",
+          "url": "https://www.mckinsey.com/capabilities/operations/our-insights/ai-in-asia-reimagining-insurance-operations-through-agentic-ai",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
           ]
         },
         {
@@ -486,6 +558,24 @@
             "proprietary_assets"
           ],
           "event_score": 70
+        },
+        {
+          "date": "2026-10-02",
+          "type": "partnership",
+          "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，麦肯锡进入首批学员 cohort",
+          "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with McKinsey in the first cohorts",
+          "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自麦肯锡的工程师进入首批 cohort。",
+          "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from McKinsey are in the first cohorts.",
+          "url": "https://www.anthropic.com/news/claude-frontier-academy",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "partner_channel_vendor_newsroom",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "tech_partnership",
+            "delivery_production"
+          ]
         },
         {
           "date": "2026-09-17",
@@ -1719,6 +1809,24 @@
           "event_score": 72
         },
         {
+          "date": "2026-10-02",
+          "type": "partnership",
+          "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，Bain进入首批学员 cohort",
+          "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with Bain & Company in the first cohorts",
+          "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自Bain的工程师进入首批 cohort。",
+          "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from Bain & Company are in the first cohorts.",
+          "url": "https://www.anthropic.com/news/claude-frontier-academy",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "partner_channel_vendor_newsroom",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "tech_partnership",
+            "delivery_production"
+          ]
+        },
+        {
           "date": "2026-09-29",
           "type": "research",
           "title": "Bain 发布第 7 届全球技术报告：AI 需在 2031 年前创造约 6 万亿美元年收入才能支撑基建投入",
@@ -2354,6 +2462,24 @@
       },
       "events": [
         {
+          "date": "2026-11-27",
+          "type": "research",
+          "title": "Oliver Wyman 发布《When customers send AI agents, banks must rethink their role》",
+          "title_en": "Oliver Wyman publishes 'When customers send AI agents, banks must rethink their role'",
+          "summary": "Oliver Wyman 于 2026-11-27 发布文章：当消费者开始让 AI agent 代为管理支出与选择金融产品，银行在产品选择、存款归属与信任格局中的角色将被重塑；Oliver Wyman Forum 最新的 AI 趋势调查显示，三分之二受访者愿意让 AI agent 管理部分家庭支出。",
+          "summary_en": "Oliver Wyman published 'When customers send AI agents, banks must rethink their role' on November 27, 2026; the latest Oliver Wyman Forum survey on trends in AI finds two-thirds of respondents would be comfortable letting an AI agent manage some of their household spending.",
+          "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/how-personal-ai-agents-could-reshape-banking.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
           "date": "2026-11-25",
           "type": "research",
           "title": "Oliver Wyman 调查：仅 12% 企业领导者在高采用率下看到显著 AI 收益",
@@ -2369,6 +2495,42 @@
           "dimension_tags": [
             "thought_leadership",
             "strategy_signal"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "type": "research",
+          "title": "Oliver Wyman 发布《Why telcos struggle to solve the AI value equation》",
+          "title_en": "Oliver Wyman publishes 'Why telcos struggle to solve the AI value equation'",
+          "summary": "Oliver Wyman 于 2026-11-25 发布电信行业 AI 研究：随着董事会和投资者要求更清晰的回报，对电信 AI 的审视正在加剧；研究基于对电信高管的访谈，覆盖 AI 部署、价值捕获与治理。",
+          "summary_en": "Oliver Wyman published its telecom AI research on November 25, 2026, examining the hard truths of scaling AI in telecom for CEOs, boards and investors, drawing on interviews with telecom executives on AI deployment, value capture and governance.",
+          "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/ai-telecom-value-equation.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "type": "research",
+          "title": "Oliver Wyman 发布《Turning AI governance into an AI accelerator》",
+          "title_en": "Oliver Wyman publishes 'Turning AI governance into an AI accelerator' (How AI governance enables faster, safer AI scaling)",
+          "summary": "Oliver Wyman 于 2026-11-20 发布观点：从零散的 AI 试点到广泛的生产力工具铺开，许多部署缺乏从创意到生产再到可衡量价值的可复制路径；良好的 AI 治理可以成为规模化 AI 的加速器（引用 Oliver Wyman Forum《2026 CEO Agenda》报告）。",
+          "summary_en": "Oliver Wyman published 'Turning AI governance into an AI accelerator' on November 20, 2026, arguing that varied AI deployment patterns often lack a repeatable path from idea to production to measurable value and that governance can speed up safer AI scaling (citing the Oliver Wyman Forum's 2026 CEO Agenda report).",
+          "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/how-ai-governance-helps-enterprises-scale-ai.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "governance_risk",
+            "thought_leadership"
           ]
         },
         {
@@ -2388,6 +2550,78 @@
             "capital_ma",
             "delivery_production",
             "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "type": "research",
+          "title": "Oliver Wyman 发布《Which agentic AI decisions belong to the CEO and the ExCo?》",
+          "title_en": "Oliver Wyman publishes 'Which agentic AI decisions belong to the CEO and the ExCo?'",
+          "summary": "Oliver Wyman 于 2026-11-17 发布观点：虽然 agentic AI 的设计与实施主要由 CIO 和 IT 部门负责，但要释放其全部潜力，取决于 CEO 与执行委员会必须亲自做出的五项决策。",
+          "summary_en": "Oliver Wyman published 'Which agentic AI decisions belong to the CEO and the ExCo?' on November 17, 2026, setting out five decisions the CEO and executive committee must make before agentic AI can reach its full potential, even though the CIO and IT function lead design and implementation.",
+          "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/agentic-ai-five-ceo-decisions.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "thought_leadership",
+            "strategy_signal"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "type": "research",
+          "title": "Oliver Wyman 发布《Agentic AI — a new opportunity for railroads to win freight》",
+          "title_en": "Oliver Wyman publishes 'Agentic AI — a new opportunity for railroads to win freight'",
+          "summary": "Oliver Wyman 于 2026-11-16 发布文章：基于「Bridging the rail-shipper gap」研究，货运客户希望铁路在响应速度等方面改进，agentic AI 为铁路赢得货源提供了新机会。",
+          "summary_en": "Oliver Wyman published 'Agentic AI — a new opportunity for railroads to win freight' on November 16, 2026, drawing on its 'Bridging the rail-shipper gap' research on where freight customers want rail to improve.",
+          "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/agentic-ai-railroads-win-freight.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "type": "research",
+          "title": "Oliver Wyman 发布《Rethinking trust in digital assets and agentic payments》",
+          "title_en": "Oliver Wyman publishes 'Rethinking trust in digital assets and agentic payments' (Building a modular trust framework for digital finance)",
+          "summary": "Oliver Wyman 于 2026-11-16 发布文章：随着支付变得更快、更可编程，用于确立身份、权限与合规的流程仍与单一机构和账户绑定，金融机构因此难以信任来自其他机构的外部证据，文章提出面向数字金融的模块化信任框架。",
+          "summary_en": "Oliver Wyman published 'Rethinking trust in digital assets and agentic payments' on November 16, 2026: as payments become faster and more programmable, the processes used to establish identity, authority and compliance remain tied to individual institutions, and the article proposes a modular trust framework for digital finance.",
+          "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/rethinking-trust-digital-assets-agentic-payments.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "thought_leadership",
+            "governance_risk"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "type": "research",
+          "title": "Oliver Wyman 发布 2027 风险展望调查：AI 如何重塑银行风险管理",
+          "title_en": "Oliver Wyman 2027 Risk Outlook Survey: this is how AI is reshaping bank risk management",
+          "summary": "Oliver Wyman 于 2026-11-12 发布与 ProSight Financial Association 合作完成的 2027 风险展望调查，访问 160 位北美银行高级风险决策者，揭示首席风险官们如何在 AI 加速采用之际转向更强的监督、更快的决策与更高的韧性。",
+          "summary_en": "Oliver Wyman published its 2027 Risk Outlook Survey on November 12, 2026, conducted with ProSight Financial Association among 160 senior risk decisionmakers at North American banks, on how AI is reshaping bank risk management and turning change into stronger oversight, faster decisions and greater resilience.",
+          "url": "https://www.oliverwyman.com/our-expertise/insights/2026/nov/cro-survey-ai-reshapes-banks-risk-management.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 72,
+          "dimension_tags": [
+            "thought_leadership",
+            "governance_risk"
           ]
         },
         {
@@ -2878,6 +3112,24 @@
           ]
         },
         {
+          "date": "2026-10-02",
+          "type": "partnership",
+          "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，德勤进入首批学员 cohort",
+          "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with Deloitte in the first cohorts",
+          "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自德勤的工程师进入首批 cohort。",
+          "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from Deloitte are in the first cohorts.",
+          "url": "https://www.anthropic.com/news/claude-frontier-academy",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "partner_channel_vendor_newsroom",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "tech_partnership",
+            "delivery_production"
+          ]
+        },
+        {
           "date": "2026-10-01",
           "type": "research",
           "title": "Deloitte 2026 未来基础设施调查：AI 与复杂性重塑全球基建格局（上轮漏检回填）",
@@ -3219,6 +3471,24 @@
         "brand_strength": 5
       },
       "events": [
+        {
+          "date": "2026-11-23",
+          "type": "platform",
+          "title": "普华永道印度在古尔冈启用「Future AI Experience Lab」",
+          "title_en": "PwC India launches Future AI Experience Lab in Gurugram",
+          "summary": "据 DataQuest 2026-11-29 报道，普华永道印度于 11-23 在古尔冈启用 Future AI Experience Lab，汇集 90 多项 AI 解决方案与资产，供企业领导者在部署前测试想法、推演流程改造。",
+          "summary_en": "PwC India launched its Future AI Experience Lab in Gurugram on November 23, 2026 with more than 90 AI solutions and assets, a facility where business leaders can test ideas and explore process changes before deployment, DataQuest reported.",
+          "url": "https://www.dqindia.com/data-and-ai/pwc-indias-ai-lab-tackles-the-gap-between-ambition-and-execution-12850086",
+          "source_level": "media",
+          "confidence": "medium",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "partially_verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "delivery_production",
+            "industry_coverage"
+          ]
+        },
         {
           "date": "2026-11-20",
           "type": "research",
@@ -4146,6 +4416,24 @@
           ]
         },
         {
+          "date": "2026-11-19",
+          "type": "research",
+          "title": "KPMG 英国发布观点《Unlocking measurable value from AI》",
+          "title_en": "KPMG UK publishes viewpoint 'Unlocking measurable value from AI'",
+          "summary": "KPMG 英国于 2026-11-19 发布署名观点：对许多企业而言 AI 的投资回报尚未得到证明，但以战略性、系统性的方式推进，AI 的价值毋庸置疑。",
+          "summary_en": "KPMG UK published the viewpoint 'Unlocking measurable value from AI' on November 19, 2026, arguing that while the ROI of AI is not yet proven for many businesses, approached strategically and systematically the value is not in doubt.",
+          "url": "https://kpmg.com/uk/en/insights/ai/unlocking-measurable-value-from-ai.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "thought_leadership",
+            "strategy_signal"
+          ]
+        },
+        {
           "date": "2026-11-18",
           "type": "platform",
           "title": "KPMG『Project Exponential』：100+ AI agents 并行完成 FTSE 250 公司审计试点",
@@ -4251,6 +4539,25 @@
           "dimension_tags": [
             "delivery_production",
             "tech_partnership"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "type": "partnership",
+          "title": "KPMG 将 Anthropic 的网络安全模型 Claude Mythos 用于四大客户服务场景",
+          "title_en": "KPMG to use Anthropic's Claude Mythos cybersecurity model across four client service areas",
+          "summary": "据 Consulting.us 2026-11-27 报道，KPMG 美国于 11-12 宣布将在客户工作中使用 Anthropic 最强的网络安全模型 Claude Mythos——KPMG 是 Anthropic「Cyber Verification Program」的少数参与机构之一，可在自身安全环境中运行该模型，并计划将其嵌入应用安全与漏洞管理、身份与访问管理、泄露风险管理和数据保护四大领域。",
+          "summary_en": "Consulting.us reported on November 27, 2026 that KPMG US said on November 12 it will use Claude Mythos, Anthropic's most capable cybersecurity model, in client work: KPMG is among a select group in Anthropic's Cyber Verification Program running the model inside its own secure environments, embedding it across application security and vulnerability management, identity and access management, breach-risk management and data protection.",
+          "url": "https://www.consulting.us/news/14287/kpmg-rolls-out-three-new-ai-cybersecurity-offerings",
+          "source_level": "media",
+          "confidence": "medium",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "partially_verified",
+          "event_score": 72,
+          "dimension_tags": [
+            "tech_partnership",
+            "governance_risk",
+            "delivery_production"
           ]
         },
         {
@@ -4712,6 +5019,24 @@
           "event_score": 86
         },
         {
+          "date": "2026-10-02",
+          "type": "partnership",
+          "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，埃森哲进入首批学员 cohort",
+          "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with Accenture in the first cohorts",
+          "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自埃森哲的工程师进入首批 cohort。",
+          "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from Accenture are in the first cohorts.",
+          "url": "https://www.anthropic.com/news/claude-frontier-academy",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "partner_channel_vendor_newsroom",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "tech_partnership",
+            "delivery_production"
+          ]
+        },
+        {
           "date": "2026-09-23",
           "type": "investment",
           "title": "Accenture 战略投资 Within，结合其 work-to-agent 平台加速企业级 AI 采纳",
@@ -4999,6 +5324,24 @@
           ]
         },
         {
+          "date": "2026-11-20",
+          "type": "research",
+          "title": "凯捷发布《The shelf doesn't wait》：用 agentic AI 提升消费品供应链响应速度",
+          "title_en": "Capgemini publishes 'The shelf doesn't wait': how agentic AI can improve supply chain responsiveness in consumer products",
+          "summary": "凯捷于 2026-11-20 发布文章：agentic AI 可以提升消费品供应链的响应速度，实现更快的决策、更强的韧性与人工监督。",
+          "summary_en": "Capgemini published 'The shelf doesn't wait' on November 20, 2026, on how agentic AI can improve supply chain responsiveness in consumer products, enabling faster decisions, greater resilience and human oversight.",
+          "url": "https://www.capgemini.com/insights/expert-perspectives/the-shelf-doesnt-wait/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
           "date": "2026-11-18",
           "type": "research",
           "title": "Capgemini 调查：59% 企业 AI 超预算，59% 已用/试点 multi-agent 但仅 10% 完成编排",
@@ -5014,6 +5357,24 @@
           "dimension_tags": [
             "thought_leadership",
             "governance_risk"
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "type": "research",
+          "title": "凯捷发布《Beyond the Queue: Rethinking operational excellence in the age of AI》",
+          "title_en": "Capgemini publishes 'Beyond the Queue: Rethinking operational excellence in the age of AI'",
+          "summary": "凯捷于 2026-11-18 发布文章：客户运营的未来不在于做得更多，而在于持续、规模化地做得更好。",
+          "summary_en": "Capgemini published 'Beyond the Queue: Rethinking operational excellence in the age of AI' on November 18, 2026, arguing that the future of customer operations is not about doing more but doing better consistently, at scale.",
+          "url": "https://www.capgemini.com/insights/expert-perspectives/beyond-the-queue-rethinking-operational-excellence-in-the-age-of-ai/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "thought_leadership",
+            "delivery_production"
           ]
         },
         {
@@ -5123,6 +5484,24 @@
             "industry_coverage"
           ],
           "event_score": 76
+        },
+        {
+          "date": "2026-10-02",
+          "type": "partnership",
+          "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，凯捷进入首批学员 cohort",
+          "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with Capgemini in the first cohorts",
+          "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自凯捷的工程师进入首批 cohort。",
+          "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from Capgemini are in the first cohorts.",
+          "url": "https://www.anthropic.com/news/claude-frontier-academy",
+          "source_level": "vendor_official",
+          "confidence": "high",
+          "discovery_channel": "partner_channel_vendor_newsroom",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "tech_partnership",
+            "delivery_production"
+          ]
         },
         {
           "date": "2026-09-07",
@@ -5635,6 +6014,24 @@
         "brand_strength": 4
       },
       "events": [
+        {
+          "date": "2026-11-20",
+          "type": "research",
+          "title": "L.E.K. 发布《The AI Answer is the New Digital Shelf》",
+          "title_en": "L.E.K. publishes 'The AI Answer is the New Digital Shelf: Does Your Brand Appear When the Consumer Asks?'",
+          "summary": "L.E.K. 于 2026-11-20 发布零售研究：当消费者向 AI 提问时，AI 给出的答案正在成为品牌的新「数字货架」，品牌需要确保自己出现在消费者的提问结果中。",
+          "summary_en": "L.E.K. published 'The AI Answer is the New Digital Shelf: Does Your Brand Appear When the Consumer Asks?' on November 20, 2026, on AI answers becoming the new digital shelf for brands.",
+          "url": "https://www.lek.com/insights/retail/ai-answer-new-digital-shelf-does-your-brand-appear-when-consumer-asks",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
         {
           "date": "2026-11-18",
           "type": "research",

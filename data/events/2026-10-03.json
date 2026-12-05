@@ -2,7 +2,8 @@
   "meta": {
     "refresh_date": "2026-10-03",
     "comparison_start": "2026-09-25",
-    "description": "Net-new events merged during this refresh. Window: 2026-09-26 to 10-03. A thin week: Bain released its 7th annual Global Technology Report (09-29, headline: AI needs ~$6T annual revenue by 2031 to fund the buildout, with four sibling reports), and L.E.K. published two healthcare-IT AI pieces (09-29, 09-30). BCG had a zero-publication week for the first time since tracking began (its Oct 2 batch contained no AI pieces); McKinsey, Deloitte, Accenture, KPMG, PwC, EY, Capgemini (fourth consecutive quiet round), Oliver Wyman, Kearney, FTI Consulting, Alvarez & Marsal, Roland Berger, Strategy&, and Monitor Deloitte had no verifiable net-new public AI signals in the window. An Oliver Wyman Forum-NYSE CEO survey (profitable AI + risk control) surfaced in media coverage but lacks a confirmed first-party date; held for next round."
+    "description": "Net-new events merged during this refresh. Window: 2026-09-26 to 10-03. A thin week: Bain released its 7th annual Global Technology Report (09-29, headline: AI needs ~$6T annual revenue by 2031 to fund the buildout, with four sibling reports), and L.E.K. published two healthcare-IT AI pieces (09-29, 09-30). BCG had a zero-publication week for the first time since tracking began (its Oct 2 batch contained no AI pieces); McKinsey, Deloitte, Accenture, KPMG, PwC, EY, Capgemini (fourth consecutive quiet round), Oliver Wyman, Kearney, FTI Consulting, Alvarez & Marsal, Roland Berger, Strategy&, and Monitor Deloitte had no verifiable net-new public AI signals in the window. An Oliver Wyman Forum-NYSE CEO survey (profitable AI + risk control) surfaced in media coverage but lacks a confirmed first-party date; held for next round.",
+    "amended_2026_12_05": "Backfill via partner channel (Anthropic newsroom): Claude Frontier Academy launch on 10-02 naming Accenture, Bain, Capgemini, Deloitte and McKinsey in the first cohorts — 5 events added."
   },
   "events": [
     {
@@ -63,6 +64,101 @@
         "client_value_proof"
       ],
       "event_score": 70
+    },
+    {
+      "company_id": "accenture",
+      "date": "2026-10-02",
+      "type": "partnership",
+      "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，埃森哲进入首批学员 cohort",
+      "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with Accenture in the first cohorts",
+      "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自埃森哲的工程师进入首批 cohort。",
+      "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from Accenture are in the first cohorts.",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "source_level": "vendor_official",
+      "confidence": "high",
+      "discovery_channel": "partner_channel_vendor_newsroom",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "bain",
+      "date": "2026-10-02",
+      "type": "partnership",
+      "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，Bain进入首批学员 cohort",
+      "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with Bain & Company in the first cohorts",
+      "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自Bain的工程师进入首批 cohort。",
+      "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from Bain & Company are in the first cohorts.",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "source_level": "vendor_official",
+      "confidence": "high",
+      "discovery_channel": "partner_channel_vendor_newsroom",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "capgemini",
+      "date": "2026-10-02",
+      "type": "partnership",
+      "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，凯捷进入首批学员 cohort",
+      "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with Capgemini in the first cohorts",
+      "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自凯捷的工程师进入首批 cohort。",
+      "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from Capgemini are in the first cohorts.",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "source_level": "vendor_official",
+      "confidence": "high",
+      "discovery_channel": "partner_channel_vendor_newsroom",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "deloitte",
+      "date": "2026-10-02",
+      "type": "partnership",
+      "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，德勤进入首批学员 cohort",
+      "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with Deloitte in the first cohorts",
+      "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自德勤的工程师进入首批 cohort。",
+      "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from Deloitte are in the first cohorts.",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "source_level": "vendor_official",
+      "confidence": "high",
+      "discovery_channel": "partner_channel_vendor_newsroom",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production"
+      ]
+    },
+    {
+      "company_id": "mckinsey",
+      "date": "2026-10-02",
+      "type": "partnership",
+      "title": "Anthropic 启动 Claude Frontier Academy：出资 1 亿美元培训 1 万名前线部署工程师，麦肯锡进入首批学员 cohort",
+      "title_en": "Anthropic launches Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers, with McKinsey in the first cohorts",
+      "summary": "Anthropic 于 2026-10-02 宣布启动 Claude Frontier Academy，以 1 亿美元投入在 2027 年底前培训 1 万名前线部署工程师（FDE），解决企业 AI 落地的人才缺口；来自麦肯锡的工程师进入首批 cohort。",
+      "summary_en": "Anthropic launched Claude Frontier Academy on October 2, 2026 with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027 and tackle the enterprise AI talent gap; engineers from McKinsey are in the first cohorts.",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "source_level": "vendor_official",
+      "confidence": "high",
+      "discovery_channel": "partner_channel_vendor_newsroom",
+      "verification_status": "verified",
+      "event_score": 70,
+      "dimension_tags": [
+        "tech_partnership",
+        "delivery_production"
+      ]
     }
   ]
 }
