@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-14",
     "purpose": "数据源矩阵与周更 runbook。原则：榜单公信力来自『使用统一、可审计、可复现的方法尽量逼近全面』，任何单一渠道都有系统性盲区——本矩阵把过去数周漏检的教训固化为分层渠道。",
     "review_cadence": "每季度复核一次渠道产出率；连续 4 周零产出的渠道降级为月度。"
   },
@@ -261,14 +261,17 @@
       "site: 域内检索只用于发现：Google News 的 pubDate 是索引日期，旧文被重新索引时也会出现（McKinsey 2024 年文章在 12-04 被重新索引）——日期必须回到官方 RSS 或文章页元数据核对",
       "一家官网的 insights 页若列表不显示日期，逐篇取文章页 JSON-LD datePublished（Oliver Wyman、Roland Berger 内嵌数据均可靠）；同一页面出现多个日期且相互矛盾时不入榜",
       "合作方公告一次点名多家名单公司时，作为横向可比证据分别计入各公司（同一 URL、公司名写进标题），并按事件日期回填到对应期",
-        "A&M 官网（Akamai）与 Bain 新闻室（Cloudflare）对无头浏览器返回 Access Denied/挑战页：Bain 用 WebFetch 可读，A&M 需换网络环境人工核对，否则进观察池",
-        "媒体转载的调研/报告入池前必须回溯官方原始发布日期：PwC 董事调查的 11-30 媒体稿实为 09-23 官方稿、BCG 认知超载研究的 12 月报道实为 3 月旧文（2026-12-05 复核，均按原日期处理）",
-        "贸易媒体按 Consultancy.org 的 AI 专题页扫（聚合各区），分站首页只列最新 20–40 条会漏区域稿；人才任命、非 AI 并购、仅带数字化字样的行业指数不入池（2026-12-05 复核）",
-        "合作类事件的线索出现后补查客户/政府方官方渠道：埃森哲新闻室无稿的阿联酋政府合作首发于阿联酋通讯社 WAM（2026-12-05 复核）",
-        "向历史期回填事件后，必须把该期之后的全部快照逐期重建（amend 循环到最新一期），否则 rank-history 会出现某期有、其后几期无的断层（2026-12-05 复核修复 10-11 至 11-07 五期）",
-        "“本期零收录”的结论要有双路证据：对每家零收录公司至少完成公司名 RSS（when:Nd）与 site: 官网域两路查询并打印返回条数；某一路报错（如 SSL EOF）必须重试，不能当作无结果（2026-12-05 复核：Roland Berger、L.E.K.、A&M 三家因此差点被判为沉默）",
-        "A&M 官网全站对自动化访问返回 403（含 robots.txt、sitemap），Wayback 亦无存档；视频/播客类内容改用官方 YouTube 频道核实（watch 页内嵌 uploadDate）；仅有文章页的条目进观察池（2026-12-05 复核）"
-      ]
+      "A&M 官网（Akamai）与 Bain 新闻室（Cloudflare）对无头浏览器返回 Access Denied/挑战页：Bain 用 WebFetch 可读，A&M 需换网络环境人工核对，否则进观察池",
+      "媒体转载的调研/报告入池前必须回溯官方原始发布日期：PwC 董事调查的 11-30 媒体稿实为 09-23 官方稿、BCG 认知超载研究的 12 月报道实为 3 月旧文（2026-12-05 复核，均按原日期处理）",
+      "贸易媒体按 Consultancy.org 的 AI 专题页扫（聚合各区），分站首页只列最新 20–40 条会漏区域稿；人才任命、非 AI 并购、仅带数字化字样的行业指数不入池（2026-12-05 复核）",
+      "合作类事件的线索出现后补查客户/政府方官方渠道：埃森哲新闻室无稿的阿联酋政府合作首发于阿联酋通讯社 WAM（2026-12-05 复核）",
+      "向历史期回填事件后，必须把该期之后的全部快照逐期重建（amend 循环到最新一期），否则 rank-history 会出现某期有、其后几期无的断层（2026-12-05 复核修复 10-11 至 11-07 五期）",
+      "“本期零收录”的结论要有双路证据：对每家零收录公司至少完成公司名 RSS（when:Nd）与 site: 官网域两路查询并打印返回条数；某一路报错（如 SSL EOF）必须重试，不能当作无结果（2026-12-05 复核：Roland Berger、L.E.K.、A&M 三家因此差点被判为沉默）",
+      "A&M 官网全站对自动化访问返回 403（含 robots.txt、sitemap），Wayback 亦无存档；视频/播客类内容改用官方 YouTube 频道核实（watch 页内嵌 uploadDate）；仅有文章页的条目进观察池（2026-12-05 复核）",
+      "官方 RSS 的 pubDate 是权威日期，但 McKinsey /rss 会跟随 301 跳转（curl -L 必需）；无 -L 时返回 0 字节（2026-12-14 验证）",
+      "RSS 查询矩阵当周 1228 条原始候选、800 条窗口内，必须用脚本按日期+标题归一化去重并按官方来源/动作词收窄后再逐篇核实；人工逐条读 800 条不可行",
+      "同名旧文被重新索引持续出现：Lyft 收购、EY agentic audit（原 4 月）、Deloitte Open Model Engineering（原 9 月）、EY work reimagined（2025）均被 12 月索引命中，必须以文章页 datePublished 为准"
+    ]
   },
   "miss_log": {
     "purpose": "已发生漏检的记录（防再犯）：每条注明根因与对应修复渠道。负向信号按 2026-11-08 决策不梳理。",
@@ -362,6 +365,18 @@
         "missed": "L.E.K. 定制 AI 工作流情感分析（11-30）、A&M《The A&M Edge》首集（12-01）、Roland Berger 智慧城市运营模式报告（12-03）——三家差点被判为本期零收录",
         "root_cause": "零收录公司只走了单一通道：Roland Berger 的 site: 查询遇 SSL 瞬时错误未重试即当作无结果；A&M 官网全站 403 即搁置",
         "fixed_by": "零收录结论须有公司名 RSS + site: 双路证据并打印条数；A&M 视频/播客类内容用官方 YouTube 频道 uploadDate 核实"
+      },
+      {
+        "date": "2026-12-11/14",
+        "missed": "多家官网旧文被 Google News 重新索引（EY agentic audit、Deloitte Open Model Engineering、EY work reimagined、PwC robotics）",
+        "root_cause": "site: 与 RSS 的 pubDate 是索引日期，非发布日期",
+        "fixed_by": "逐篇取文章页 datePublished / 官方 RSS pubDate 核对"
+      },
+      {
+        "date": "2026-12-08",
+        "missed": "Bain《AWS re:Invent 2026: The Agent Ecosystem Needs Your Rule Book》正文被 Cloudflare 挑战页拦截",
+        "root_cause": "Bain 站点对无头浏览器返回安全验证",
+        "fixed_by": "官方 RSS 索引日期 + WebFetch/浏览器 RSS 线索；按 partially_verified 入池"
       }
     ]
   },

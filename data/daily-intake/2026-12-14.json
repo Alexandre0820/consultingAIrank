@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "research_date": "2026-12-14",
+    "timezone": "Asia/Shanghai",
+    "leaderboard_snapshot_date": "2026-12-14",
+    "status": "published",
+    "collection_method": "RSS 查询矩阵 + 官方 RSS 直连 + site: 域内检索 + Playwright 文章页日期批跑 + 贸易媒体/合作方渠道",
+    "notes": "41 条 RSS 查询共 1228 条原始候选，窗口内去重 800 条，收窄后 69 条优先候选逐篇核实；29 条入池（9/17 家）。负向信号不梳理。"
+  },
+  "items": [
+    {
+      "id": "cand-20261214-w1",
+      "published_at": null,
+      "discovered_at": "2026-12-14",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "mckinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《2026: The year in charts》《year in conversations》",
+      "summary": "年度图表/访谈合集，非单一可验证 AI 行动，未入池",
+      "why_it_matters": "观察池",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "年度图表/访谈合集，非单一可验证 AI 行动，未入池"
+    },
+    {
+      "id": "cand-20261214-w2",
+      "published_at": null,
+      "discovered_at": "2026-12-14",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "mckinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《Putting AI to work when disaster strikes》",
+      "summary": "website 页面文章，正文缺乏明确行动/数据，留观察池",
+      "why_it_matters": "观察池",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "website 页面文章，正文缺乏明确行动/数据，留观察池"
+    },
+    {
+      "id": "cand-20261214-w3",
+      "published_at": null,
+      "discovered_at": "2026-12-14",
+      "scope": "company",
+      "company_ids": [
+        "kpmg"
+      ],
+      "company_names": [
+        "kpmg"
+      ],
+      "candidate_event_type": "research",
+      "title": "KPMG Vultron 智能网络运营新闻稿（12-06 索引）",
+      "summary": "Vultron 产品 11-18 已入榜（74），本次为后续新闻稿，不重复入池",
+      "why_it_matters": "观察池",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "Vultron 产品 11-18 已入榜（74），本次为后续新闻稿，不重复入池"
+    },
+    {
+      "id": "cand-20261214-w4",
+      "published_at": null,
+      "discovered_at": "2026-12-14",
+      "scope": "company",
+      "company_ids": [
+        "ey"
+      ],
+      "company_names": [
+        "ey"
+      ],
+      "candidate_event_type": "research",
+      "title": "EY launches enterprise-scale agentic AI to redefine the audit experience",
+      "summary": "文章页 datePublished 为 2026-09-21（原 4 月/11 月旧文重新索引），非本期事件",
+      "why_it_matters": "观察池",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "文章页 datePublished 为 2026-09-21（原 4 月/11 月旧文重新索引），非本期事件"
+    },
+    {
+      "id": "cand-20261214-w5",
+      "published_at": null,
+      "discovered_at": "2026-12-14",
+      "scope": "company",
+      "company_ids": [
+        "deloitte"
+      ],
+      "company_names": [
+        "deloitte"
+      ],
+      "candidate_event_type": "research",
+      "title": "Deloitte launches Open Model Engineering practice",
+      "summary": "datePublished 2026-09-02，库内已有，非本期事件",
+      "why_it_matters": "观察池",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "datePublished 2026-09-02，库内已有，非本期事件"
+    },
+    {
+      "id": "cand-20261214-w6",
+      "published_at": null,
+      "discovered_at": "2026-12-14",
+      "scope": "company",
+      "company_ids": [
+        "pwc"
+      ],
+      "company_names": [
+        "pwc"
+      ],
+      "candidate_event_type": "research",
+      "title": "PwC《What's important to the CHRO in 2027》《Take on Tomorrow》播客",
+      "summary": "页面无日期或为播客/清单页，未入池",
+      "why_it_matters": "观察池",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "页面无日期或为播客/清单页，未入池"
+    },
+    {
+      "id": "cand-20261214-w7",
+      "published_at": null,
+      "discovered_at": "2026-12-14",
+      "scope": "company",
+      "company_ids": [
+        "accenture"
+      ],
+      "company_names": [
+        "accenture"
+      ],
+      "candidate_event_type": "research",
+      "title": "Accenture Americas CEO 解雇/接任（多家媒体报道）",
+      "summary": "负面/人事，按 2026-11-08 决策不梳理",
+      "why_it_matters": "观察池",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "负面/人事，按 2026-11-08 决策不梳理"
+    },
+    {
+      "id": "cand-20261214-w8",
+      "published_at": null,
+      "discovered_at": "2026-12-14",
+      "scope": "company",
+      "company_ids": [
+        "bain"
+      ],
+      "company_names": [
+        "bain"
+      ],
+      "candidate_event_type": "research",
+      "title": "Bain AWS re:Invent 规则手册正文（Cloudflare 挑战页）",
+      "summary": "按官方 RSS 12-08 日期以 partially_verified 入池；正文未能直取",
+      "why_it_matters": "观察池",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "按官方 RSS 12-08 日期以 partially_verified 入池；正文未能直取"
+    }
+  ]
+}
