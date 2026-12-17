@@ -53,6 +53,12 @@
       .tool-button--ghost { background: rgba(255, 255, 255, 0.42); color: var(--ink); }
       .tool-button:hover { opacity: 0.88; }
       .copy-note { color: var(--muted); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; align-self: center; }
+      .contact-grid { display: grid; grid-template-columns: 1fr 1fr 1.15fr; gap: 10px; }
+      @media (max-width: 700px) { .contact-grid { grid-template-columns: 1fr; } }
+      .contact-field { display: grid; gap: 4px; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; font-weight: 800; color: var(--muted); }
+      .contact-field input { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: rgba(255, 255, 255, 0.5); color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 15px; font-weight: 600; }
+      .tool-actions[hidden] { display: none; }
+      .result-hint { margin: 12px 0 0; }
       .method-foot { margin-top: 26px; border: 1px solid var(--line); border-radius: 24px; padding: 18px 20px; background: var(--panel); }
       .method-foot h2 { margin: 0 0 6px; font-size: 20px; }
       .method-foot p { margin: 0 0 8px; color: var(--muted); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; line-height: 1.65; }
@@ -105,7 +111,11 @@
             <h2>第一步:逐维打分</h2>
             <p class="panel-note">凭你掌握的公开证据与内部认知打分。拿不准时,选你能拿出证据的那个分数——这套模型对"说得好"和"做得到"是分开计分的。</p>
             <div class="dim-row" style="border-top:0; padding-top:0;">
-              <input id="firmName" class="firm-name" type="text" placeholder="公司名(可选,用于生成结果摘要)" aria-label="公司名" />
+              <div class="contact-grid">
+                <label class="contact-field"><span>姓名</span><input id="contactName" type="text" placeholder="你的姓名" autocomplete="name" /></label>
+                <label class="contact-field"><span>公司</span><input id="contactCompany" type="text" placeholder="公司名称" autocomplete="organization" /></label>
+                <label class="contact-field"><span>联系方式</span><input id="contactInfo" type="text" placeholder="邮箱 / 手机 / 微信" /></label>
+              </div>
             </div>
             <div id="dimList"></div>
             <div class="tool-actions">
@@ -129,10 +139,12 @@
             <div id="bars"></div>
             <p class="median-note">条内黑色竖线 = 17 家跟踪公司的人工九维分中位线(2026-08 口径,已停更,仅作粗对照)。</p>
           </div>
-          <div class="tool-actions">
+          <div class="tool-actions" id="resultActions" hidden>
             <button id="copySummary" class="tool-button" type="button">复制结果摘要</button>
+            <button id="exportImage" class="tool-button tool-button--ghost" type="button">导出图片</button>
             <span class="copy-note" id="copyNote"></span>
           </div>
+          <p class="copy-note result-hint" id="resultHint"></p>
         </aside>
       </div>
 
@@ -264,9 +276,17 @@
       function loadState() {
         try {
           const raw = localStorage.getItem(STORE_KEY);
-          if (raw) return JSON.parse(raw);
+          if (raw) {
+            const saved = JSON.parse(raw) || {};
+            return {
+              contactName: saved.contactName || "",
+              company: saved.company || saved.name || "",
+              contact: saved.contact || "",
+              scores: saved.scores || {},
+            };
+          }
         } catch (error) { /* 忽略本地存储不可用 */ }
-        return { name: "", scores: {} };
+        return { contactName: "", company: "", contact: "", scores: {} };
       }
 
       let state = loadState();
@@ -312,6 +332,36 @@
 
       function answeredCount() {
         return DIMS.filter((dim) => state.scores[dim.id] != null).length;
+      }
+
+      function contactValues() {
+        return {
+          name: document.getElementById("contactName").value.trim(),
+          company: document.getElementById("contactCompany").value.trim(),
+          contact: document.getElementById("contactInfo").value.trim(),
+        };
+      }
+
+      function isComplete() {
+        const c = contactValues();
+        return answeredCount() === 9 && Boolean(c.name && c.company && c.contact);
+      }
+
+      function updateActions() {
+        const complete = isComplete();
+        document.getElementById("resultActions").hidden = !complete;
+        const hint = document.getElementById("resultHint");
+        hint.hidden = complete;
+        if (!complete) {
+          const missing = [];
+          const left = 9 - answeredCount();
+          if (left > 0) missing.push(`${left} 个维度未打分`);
+          const c = contactValues();
+          if (!c.name) missing.push("姓名");
+          if (!c.company) missing.push("公司");
+          if (!c.contact) missing.push("联系方式");
+          hint.textContent = `完成全部内容后，这里会出现「复制结果摘要」和「导出图片」按钮。还需：${missing.join("、")}`;
+        }
       }
 
       function renderResult() {
@@ -434,6 +484,7 @@
       function refresh() {
         renderResult();
         refreshBenchButton();
+        updateActions();
         document.querySelectorAll(".pill").forEach((pill) => {
           const value = state.scores[pill.dataset.dim];
           pill.classList.toggle("is-active", value === Number(pill.dataset.value));
@@ -441,19 +492,28 @@
         });
       }
 
-      async function copySummary() {
-        const count = answeredCount();
-        if (count === 0) {
-          document.getElementById("copyNote").textContent = "先打分,再复制。";
-          return;
-        }
-        const name = document.getElementById("firmName").value.trim() || "我的公司";
+      function summaryText() {
+        const c = contactValues();
         const total = totalScore();
-        const sorted = [...DIMS].filter((dim) => state.scores[dim.id] != null).sort((a, b) => state.scores[b.id] - state.scores[a.id]);
+        const sorted = [...DIMS].sort((a, b) => state.scores[b.id] - state.scores[a.id]);
         const strong = sorted[0];
         const weak = sorted[sorted.length - 1];
-        const partial = count === 9 ? "" : `(已评 ${count}/9 维)`;
-        const text = `我用「AI咨询行动榜」的九维模型给「${name}」做了 AI 行动力自评:总分 ${total.toFixed(1)}/100(${bandOf(total)})${partial}。最强:${strong.name} ${state.scores[strong.id]}/5;最弱:${weak.name} ${state.scores[weak.id]}/5。模型与 17 家咨询公司追踪数据见 AI咨询行动榜。`;
+        const dimsText = DIMS.map((dim) => `${dim.name} ${state.scores[dim.id]}/5`).join("、");
+        return [
+          "AI 行动力自评结果（AI咨询行动榜 · 九维模型）",
+          `姓名：${c.name}`,
+          `公司：${c.company}`,
+          `联系方式：${c.contact}`,
+          `总分：${total.toFixed(1)}/100（${bandOf(total)}）`,
+          `最强：${strong.name} ${state.scores[strong.id]}/5；最弱：${weak.name} ${state.scores[weak.id]}/5`,
+          `各维度：${dimsText}`,
+          "模型与 17 家咨询公司追踪数据见 AI咨询行动榜 consultingrank.netlify.app",
+        ].join("\n");
+      }
+
+      async function copySummary() {
+        if (!isComplete()) return;
+        const text = summaryText();
         try {
           await navigator.clipboard.writeText(text);
           document.getElementById("copyNote").textContent = "已复制到剪贴板。";
@@ -468,9 +528,203 @@
         }
       }
 
+      function fitCanvasText(ctx, text, maxWidth) {
+        const value = String(text ?? "");
+        if (ctx.measureText(value).width <= maxWidth) return value;
+        let cut = value;
+        while (cut.length > 1 && ctx.measureText(cut + "…").width > maxWidth) cut = cut.slice(0, -1);
+        return cut + "…";
+      }
+
+      function roundRectPath(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+      }
+
+      function exportResultImage() {
+        if (!isComplete()) return;
+        const c = contactValues();
+        const total = totalScore();
+        const band = bandOf(total);
+        const sorted = [...DIMS].sort((a, b) => state.scores[b.id] - state.scores[a.id]);
+        const strong = sorted[0];
+        const weak = sorted[sorted.length - 1];
+        const W = 1200;
+        const H = 1460;
+        const PAD = 80;
+        const scale = 2;
+        const canvas = document.createElement("canvas");
+        canvas.width = W * scale;
+        canvas.height = H * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+
+        // 背景
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, "#fff8ec");
+        bg.addColorStop(0.62, "#f6ecd9");
+        bg.addColorStop(1, "#f0e0c4");
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = "#b42318";
+        ctx.fillRect(0, 0, W, 10);
+
+        const serif = '"Songti SC", "Noto Serif SC", "STSong", Georgia, "Times New Roman", serif';
+        const sans = '"PingFang SC", "Helvetica Neue", "Microsoft YaHei", Arial, sans-serif';
+        const mono = 'ui-monospace, "SF Mono", Menlo, Consolas, monospace';
+
+        // 眉题 + 标题
+        ctx.fillStyle = "#b42318";
+        ctx.font = `800 20px ${sans}`;
+        ctx.fillText("AI CONSULTING SIGNAL INDEX · SELF-ASSESSMENT", PAD, 88);
+        ctx.fillStyle = "#171411";
+        ctx.font = `700 64px ${serif}`;
+        ctx.fillText("AI 行动力自评结果", PAD, 172);
+
+        // 联系信息
+        const cols = [
+          ["姓名", c.name, PAD],
+          ["公司", c.company, PAD + 360],
+          ["联系方式", c.contact, PAD + 720],
+        ];
+        cols.forEach(([label, value, x]) => {
+          ctx.fillStyle = "#746b5f";
+          ctx.font = `700 16px ${sans}`;
+          ctx.fillText(label, x, 232);
+          ctx.fillStyle = "#171411";
+          ctx.font = `600 26px ${sans}`;
+          ctx.fillText(fitCanvasText(ctx, value, 330), x, 270);
+        });
+
+        // 分隔线
+        ctx.strokeStyle = "rgba(23,20,17,.16)";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(PAD, 306);
+        ctx.lineTo(W - PAD, 306);
+        ctx.stroke();
+
+        // 总分卡
+        roundRectPath(ctx, PAD, 338, W - PAD * 2, 210, 24);
+        ctx.fillStyle = "rgba(255,255,255,.45)";
+        ctx.fill();
+        ctx.strokeStyle = "rgba(23,20,17,.16)";
+        ctx.stroke();
+
+        ctx.fillStyle = "#171411";
+        ctx.font = `700 130px ${serif}`;
+        const totalText = total.toFixed(1);
+        ctx.fillText(totalText, PAD + 40, 338 + 138);
+        const numWidth = ctx.measureText(totalText).width;
+        ctx.fillStyle = "#746b5f";
+        ctx.font = `500 32px ${sans}`;
+        ctx.fillText("/ 100", PAD + 40 + numWidth + 14, 338 + 138);
+
+        // 等级 pill
+        ctx.font = `800 24px ${sans}`;
+        const bandW = ctx.measureText(band).width + 48;
+        roundRectPath(ctx, PAD + 40, 338 + 160, bandW, 44, 22);
+        ctx.fillStyle = "#171411";
+        ctx.fill();
+        ctx.fillStyle = "#fff8ec";
+        ctx.fillText(band, PAD + 40 + 24, 338 + 190);
+
+        // 最强 / 最弱
+        ctx.textAlign = "right";
+        ctx.fillStyle = "#746b5f";
+        ctx.font = `600 20px ${sans}`;
+        ctx.fillText("最强维度", W - PAD - 40, 338 + 88);
+        ctx.fillStyle = "#171411";
+        ctx.font = `700 28px ${sans}`;
+        ctx.fillText(fitCanvasText(ctx, `${strong.name} ${state.scores[strong.id]}/5`, 380), W - PAD - 40, 338 + 124);
+        ctx.fillStyle = "#746b5f";
+        ctx.font = `600 20px ${sans}`;
+        ctx.fillText("最弱维度", W - PAD - 40, 338 + 168);
+        ctx.fillStyle = "#b42318";
+        ctx.font = `700 28px ${sans}`;
+        ctx.fillText(fitCanvasText(ctx, `${weak.name} ${state.scores[weak.id]}/5`, 380), W - PAD - 40, 338 + 204);
+        ctx.textAlign = "left";
+
+        // 九维明细
+        let y = 604;
+        DIMS.forEach((dim) => {
+          const value = state.scores[dim.id] ?? 0;
+          ctx.fillStyle = "#171411";
+          ctx.font = `600 26px ${sans}`;
+          ctx.fillText(dim.name, PAD, y);
+          const nameW = ctx.measureText(dim.name).width;
+          ctx.fillStyle = "#746b5f";
+          ctx.font = `500 18px ${sans}`;
+          ctx.fillText(`权重 ${(dim.weight * 100).toFixed(1)}%`, PAD + nameW + 14, y);
+
+          ctx.textAlign = "right";
+          ctx.fillStyle = "#171411";
+          ctx.font = `700 26px ${mono}`;
+          ctx.fillText(`${value} / 5`, W - PAD, y);
+          ctx.textAlign = "left";
+
+          const barY = y + 16;
+          const barW = W - PAD * 2;
+          roundRectPath(ctx, PAD, barY, barW, 12, 6);
+          ctx.fillStyle = "rgba(23,20,17,.08)";
+          ctx.fill();
+          if (value > 0) {
+            roundRectPath(ctx, PAD, barY, Math.max(12, (barW * value) / 5), 12, 6);
+            ctx.fillStyle = value <= 2 ? "#b42318" : "#171411";
+            ctx.fill();
+          }
+          y += 76;
+        });
+
+        // 页脚
+        ctx.strokeStyle = "rgba(23,20,17,.16)";
+        ctx.beginPath();
+        ctx.moveTo(PAD, 1318);
+        ctx.lineTo(W - PAD, 1318);
+        ctx.stroke();
+        const dateStr = new Date().toLocaleDateString("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit" });
+        ctx.fillStyle = "#746b5f";
+        ctx.font = `500 18px ${sans}`;
+        ctx.fillText("自评结果由本人填写 · 九维模型与 17 家咨询公司追踪数据见 AI咨询行动榜", PAD, 1360);
+        ctx.textAlign = "right";
+        ctx.fillText("consultingrank.netlify.app", W - PAD, 1360);
+        ctx.textAlign = "left";
+        ctx.font = `500 16px ${sans}`;
+        ctx.fillText(`生成日期：${dateStr}`, PAD, 1396);
+
+        // 下载
+        const safeCompany = (c.company || "公司").replace(/[\\/:*?"<>|\s]+/g, "_").slice(0, 40);
+        const stamp = new Date().toISOString().slice(0, 10);
+        const filename = `AI行动力自评_${safeCompany}_${stamp}.png`;
+        canvas.toBlob((blob) => {
+          if (!blob) {
+            document.getElementById("copyNote").textContent = "图片生成失败，请重试。";
+            return;
+          }
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = filename;
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 3000);
+          document.getElementById("copyNote").textContent = `已生成图片并开始下载：${filename}`;
+        }, "image/png");
+      }
+
       function fillDemo() {
-        state.name = "";
-        document.getElementById("firmName").value = "";
+        state.contactName = "张三";
+        state.company = "示例咨询公司";
+        state.contact = "zhangsan@example.com";
+        document.getElementById("contactName").value = state.contactName;
+        document.getElementById("contactCompany").value = state.company;
+        document.getElementById("contactInfo").value = state.contact;
         const demo = { strategy_signal: 3, tech_partnership: 2, proprietary_assets: 2, delivery_production: 2, capital_ma: 1, industry_coverage: 3, client_value_proof: 1, governance_risk: 2, thought_leadership: 3 };
         state.scores = demo;
         saveState();
@@ -478,8 +732,10 @@
       }
 
       function resetAll() {
-        state = { name: "", scores: {} };
-        document.getElementById("firmName").value = "";
+        state = { contactName: "", company: "", contact: "", scores: {} };
+        document.getElementById("contactName").value = "";
+        document.getElementById("contactCompany").value = "";
+        document.getElementById("contactInfo").value = "";
         try { localStorage.removeItem(STORE_KEY); } catch (error) { /* 忽略 */ }
         refresh();
       }
@@ -500,11 +756,15 @@
         }
       }
 
-      document.getElementById("firmName").addEventListener("input", (event) => {
-        state.name = event.target.value;
-        saveState();
+      [["contactName", "contactName"], ["contactCompany", "company"], ["contactInfo", "contact"]].forEach(([id, key]) => {
+        document.getElementById(id).addEventListener("input", (event) => {
+          state[key] = event.target.value;
+          saveState();
+          updateActions();
+        });
       });
       document.getElementById("copySummary").addEventListener("click", copySummary);
+      document.getElementById("exportImage").addEventListener("click", exportResultImage);
       document.getElementById("submitBenchmark").addEventListener("click", submitBenchmark);
       document.getElementById("benchConsent").addEventListener("change", refreshBenchButton);
       document.getElementById("segmentType").addEventListener("change", refreshBenchButton);
@@ -512,7 +772,9 @@
       document.getElementById("resetAll").addEventListener("click", resetAll);
 
       (async () => {
-        document.getElementById("firmName").value = state.name || "";
+        document.getElementById("contactName").value = state.contactName || "";
+        document.getElementById("contactCompany").value = state.company || "";
+        document.getElementById("contactInfo").value = state.contact || "";
         renderDims();
         await loadMedians();
         refresh();
