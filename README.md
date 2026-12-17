@@ -122,11 +122,12 @@ bash start-local.sh
 
 ## 匿名提交数据管道(自评基准 / 证据线索)
 
-1. 前端两个表单(自评页 `benchmark-submission`、公司页 `evidence-clue`)在 Netlify 用 Forms 接收,本地由 `app.py` 的 `do_POST` 落盘到 `data/submissions/<form>/pending-*.jsonl`。
+1. 前端三个表单(自评页 `benchmark-submission`、自评页 `needs-submission` 需求提交、公司页 `evidence-clue`)在 Netlify 用 Forms 接收,本地由 `app.py` 的 `do_POST` 落盘到 `data/submissions/<form>/pending-*.jsonl`。
 2. Netlify 后台 → Forms → 导出 CSV,放入 `data/benchmark-submissions/`(基准)或复核后手工整理。
 3. **复核纪律**:只把人工确认过的文件留在目录里(本地把 `pending-` 前缀改成 `approved-`),垃圾/重复行直接删。
 4. 聚合:`node scripts/build-benchmark.js` → `data/benchmark.json`(仅聚合,无个体记录;分层展示要求 n≥5)→ 部署后行业基准页自动展示。
 5. `data/submissions/` 已加入 .gitignore,不进 git。
+6. **需求提交 `needs-submission`(第五步)**:字段 `name` / `company` / `contact` / `needs`(文字需求)/ `voice`(语音文件,可选)/ `assessment`(自评摘要);文字或语音二选一即可。本地由 `app.py` 接收 multipart,音频存 `data/submissions/needs-submission/audio/`;线上在 Netlify 后台 → Forms → needs-submission 查看(音频是附件链接),建议在 Form notifications 配 Email notification 到运营邮箱。
 
 ## 重要说明
 

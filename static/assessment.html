@@ -59,6 +59,16 @@
       .contact-field input { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: rgba(255, 255, 255, 0.5); color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 15px; font-weight: 600; }
       .tool-actions[hidden] { display: none; }
       .result-hint { margin: 12px 0 0; }
+      .needs-form { display: grid; gap: 12px; margin-top: 4px; }
+      .needs-form .bench-label { display: grid; gap: 6px; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; font-weight: 800; color: var(--muted); }
+      .needs-form textarea { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: rgba(255, 255, 255, 0.6); font-size: 14px; color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; resize: vertical; min-height: 96px; }
+      .needs-or { display: flex; align-items: center; gap: 12px; color: var(--muted); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; }
+      .needs-or::before, .needs-or::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+      .needs-voice { display: grid; gap: 8px; }
+      .needs-voice__row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+      .needs-voice label.tool-button { display: inline-flex; align-items: center; }
+      .needs-voice audio { width: 100%; max-width: 420px; }
+      .needs-voice [hidden], .needs-voice audio[hidden] { display: none; }
       .method-foot { margin-top: 26px; border: 1px solid var(--line); border-radius: 24px; padding: 18px 20px; background: var(--panel); }
       .method-foot h2 { margin: 0 0 6px; font-size: 20px; }
       .method-foot p { margin: 0 0 8px; color: var(--muted); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; line-height: 1.65; }
@@ -190,6 +200,38 @@
         <h2>你的对标报告(外部评估口径)</h2>
         <p class="panel-note">「17 家中位」= 我们对 17 家跟踪公司的人工九维分;「同类中位」= 同一类型组的中位数。这是外部观察者口径——你的自评与它的差距本身就是信息,不是谁对谁错。</p>
         <div id="benchReportBody"></div>
+      </section>
+
+      <section class="tool-panel" id="needsPanel" style="margin-top:18px;" aria-label="提交你的需求">
+        <h2>第五步:告诉我们你的需求</h2>
+        <p class="panel-note">想让我们就你的自评结果给一份具体建议?写下你的需求,或者直接录一段语音(60 秒以内)——<b>文字或语音,二选一即可</b>。我们会通过你上面填写的姓名、公司、联系方式回复你。</p>
+        <form id="needsForm" name="needs-submission" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" class="needs-form" novalidate>
+          <input type="hidden" name="form-name" value="needs-submission" />
+          <p class="bench-consent" hidden aria-hidden="true"><label>勿填此字段<input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <label class="bench-label" for="needsText">你的需求
+            <textarea id="needsText" name="needs" rows="4" placeholder="例如:我们是一家制造业公司,想评估 AI 落地该从哪开始;或:想请你们帮我们看一下这份 AI 战略……"></textarea>
+          </label>
+          <div class="needs-or"><span>或者,说给我们听</span></div>
+          <div class="needs-voice">
+            <div class="needs-voice__row">
+              <button id="recordStart" class="tool-button tool-button--ghost" type="button">● 开始录音</button>
+              <button id="recordStop" class="tool-button tool-button--ghost" type="button" hidden>■ 停止录音</button>
+              <span id="recordTimer" class="copy-note">最长 60 秒</span>
+              <label class="tool-button tool-button--ghost" for="voiceFile">上传录音文件</label>
+              <input id="voiceFile" type="file" name="voice" accept="audio/*" hidden />
+            </div>
+            <audio id="voicePreview" controls hidden></audio>
+            <div class="needs-voice__row">
+              <button id="voiceClear" class="tool-button tool-button--ghost" type="button" hidden>删除语音</button>
+              <span id="voiceNote" class="copy-note"></span>
+            </div>
+          </div>
+          <div class="tool-actions" style="margin-top:2px;">
+            <button id="submitNeeds" class="tool-button" type="button" disabled>提交需求</button>
+            <span class="copy-note" id="needsStatus"></span>
+          </div>
+          <p class="copy-note" id="needsHint" style="margin:0;"></p>
+        </form>
       </section>
 
       <section class="method-foot" aria-label="口径说明">
@@ -485,6 +527,7 @@
         renderResult();
         refreshBenchButton();
         updateActions();
+        updateNeeds();
         document.querySelectorAll(".pill").forEach((pill) => {
           const value = state.scores[pill.dataset.dim];
           pill.classList.toggle("is-active", value === Number(pill.dataset.value));
@@ -736,6 +779,9 @@
         document.getElementById("contactName").value = "";
         document.getElementById("contactCompany").value = "";
         document.getElementById("contactInfo").value = "";
+        document.getElementById("needsText").value = "";
+        document.getElementById("needsStatus").textContent = "";
+        clearVoice();
         try { localStorage.removeItem(STORE_KEY); } catch (error) { /* 忽略 */ }
         refresh();
       }
@@ -756,13 +802,199 @@
         }
       }
 
+      // ---------- 第五步：需求提交（文字或语音二选一，Netlify Forms 表单 needs-submission） ----------
+      const MAX_RECORD_MS = 60000;
+      let voiceBlob = null;
+      let voiceFileName = "";
+      let voiceUrl = "";
+      let recorder = null;
+      let recordStream = null;
+      let recordChunks = [];
+      let recordTimerId = null;
+      let recordStartedAt = 0;
+
+      function needsTextValue() {
+        return document.getElementById("needsText").value.trim();
+      }
+
+      function needsReady() {
+        const c = contactValues();
+        return Boolean(c.name && c.company && c.contact && (needsTextValue() || voiceBlob));
+      }
+
+      function assessmentSummary() {
+        if (answeredCount() === 0) return "未完成自评";
+        const dims = DIMS.map((dim) => `${dim.name}${state.scores[dim.id] != null ? state.scores[dim.id] : "-"}/5`).join("；");
+        return `总分 ${totalScore().toFixed(1)}/100（${bandOf(totalScore())}）｜${dims}`;
+      }
+
+      function updateNeeds() {
+        const ready = needsReady();
+        document.getElementById("submitNeeds").disabled = !ready;
+        const hint = document.getElementById("needsHint");
+        if (ready) {
+          hint.textContent = "已就绪，可提交。";
+          return;
+        }
+        const missing = [];
+        const c = contactValues();
+        if (!c.name) missing.push("姓名");
+        if (!c.company) missing.push("公司");
+        if (!c.contact) missing.push("联系方式");
+        if (!needsTextValue() && !voiceBlob) missing.push("需求描述或语音（二选一）");
+        hint.textContent = `还需：${missing.join("、")}`;
+      }
+
+      function setVoice(blob, filename, note) {
+        if (voiceUrl) URL.revokeObjectURL(voiceUrl);
+        voiceBlob = blob;
+        voiceFileName = filename;
+        voiceUrl = URL.createObjectURL(blob);
+        const audio = document.getElementById("voicePreview");
+        audio.src = voiceUrl;
+        audio.hidden = false;
+        document.getElementById("voiceClear").hidden = false;
+        document.getElementById("voiceNote").textContent = note || "";
+        updateNeeds();
+      }
+
+      function clearVoice() {
+        if (voiceUrl) URL.revokeObjectURL(voiceUrl);
+        voiceBlob = null;
+        voiceFileName = "";
+        voiceUrl = "";
+        const audio = document.getElementById("voicePreview");
+        audio.pause();
+        audio.removeAttribute("src");
+        audio.hidden = true;
+        document.getElementById("voiceClear").hidden = true;
+        document.getElementById("voiceFile").value = "";
+        document.getElementById("voiceNote").textContent = "";
+        updateNeeds();
+      }
+
+      function fmtSeconds(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+      }
+
+      function pickRecorderMime() {
+        if (!window.MediaRecorder || !MediaRecorder.isTypeSupported) return "";
+        const candidates = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg;codecs=opus"];
+        return candidates.find((m) => MediaRecorder.isTypeSupported(m)) || "";
+      }
+
+      async function startRecording() {
+        const note = document.getElementById("voiceNote");
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+          note.textContent = "当前浏览器不支持网页录音，请写文字，或点「上传录音文件」。";
+          return;
+        }
+        try {
+          recordStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        } catch (error) {
+          note.textContent = "无法访问麦克风：请在浏览器中允许麦克风权限，或改用文字 / 上传录音文件。";
+          return;
+        }
+        clearVoice();
+        recordChunks = [];
+        const mime = pickRecorderMime();
+        try {
+          recorder = mime ? new MediaRecorder(recordStream, { mimeType: mime }) : new MediaRecorder(recordStream);
+        } catch (error) {
+          recorder = new MediaRecorder(recordStream);
+        }
+        recorder.addEventListener("dataavailable", (event) => {
+          if (event.data && event.data.size) recordChunks.push(event.data);
+        });
+        recorder.addEventListener("stop", () => {
+          const type = recorder.mimeType || mime || "audio/webm";
+          const blob = new Blob(recordChunks, { type });
+          const ext = type.includes("mp4") ? "m4a" : type.includes("ogg") ? "ogg" : "webm";
+          const seconds = Math.min(MAX_RECORD_MS, Date.now() - recordStartedAt) / 1000;
+          if (recordStream) recordStream.getTracks().forEach((track) => track.stop());
+          recordStream = null;
+          document.getElementById("recordStart").hidden = false;
+          document.getElementById("recordStop").hidden = true;
+          document.getElementById("recordTimer").textContent = "最长 60 秒";
+          if (blob.size > 0) setVoice(blob, `voice-${Date.now()}.${ext}`, `已录制 ${seconds.toFixed(1)} 秒`);
+        });
+        recorder.start();
+        recordStartedAt = Date.now();
+        document.getElementById("recordStart").hidden = true;
+        document.getElementById("recordStop").hidden = false;
+        document.getElementById("recordTimer").textContent = "00:00 / 01:00";
+        recordTimerId = setInterval(() => {
+          const elapsed = Date.now() - recordStartedAt;
+          document.getElementById("recordTimer").textContent = `${fmtSeconds(elapsed / 1000)} / 01:00`;
+          if (elapsed >= MAX_RECORD_MS) stopRecording();
+        }, 200);
+      }
+
+      function stopRecording() {
+        if (recordTimerId) {
+          clearInterval(recordTimerId);
+          recordTimerId = null;
+        }
+        if (recorder && recorder.state !== "inactive") recorder.stop();
+      }
+
+      async function submitNeeds() {
+        if (!needsReady()) return;
+        const btn = document.getElementById("submitNeeds");
+        const status = document.getElementById("needsStatus");
+        const c = contactValues();
+        btn.disabled = true;
+        status.textContent = "提交中…";
+        const fd = new FormData();
+        fd.append("form-name", "needs-submission");
+        fd.append("bot-field", document.querySelector('#needsForm [name="bot-field"]').value);
+        fd.append("name", c.name);
+        fd.append("company", c.company);
+        fd.append("contact", c.contact);
+        if (needsTextValue()) fd.append("needs", needsTextValue());
+        if (voiceBlob) fd.append("voice", voiceBlob, voiceFileName || "voice.webm");
+        fd.append("assessment", assessmentSummary());
+        try {
+          const res = await fetch("/", { method: "POST", body: fd });
+          let payload = null;
+          try { payload = await res.json(); } catch (error) { /* Netlify Forms 返回 HTML 页面，不是 JSON */ }
+          if (res.ok && (!payload || payload.ok !== false)) {
+            status.textContent = "已提交 ✓ 我们收到后会通过你填写的联系方式回复你。";
+            document.getElementById("needsText").value = "";
+            clearVoice();
+          } else {
+            status.textContent = `提交失败${payload && payload.error ? "：" + payload.error : "（HTTP " + res.status + "）"}，请稍后重试。`;
+          }
+        } catch (error) {
+          status.textContent = "网络错误——本地预览请用 python3 app.py 启动，或到线上版本提交。";
+        }
+        updateNeeds();
+      }
+
       [["contactName", "contactName"], ["contactCompany", "company"], ["contactInfo", "contact"]].forEach(([id, key]) => {
         document.getElementById(id).addEventListener("input", (event) => {
           state[key] = event.target.value;
           saveState();
           updateActions();
+          updateNeeds();
         });
       });
+      document.getElementById("needsText").addEventListener("input", updateNeeds);
+      document.getElementById("recordStart").addEventListener("click", startRecording);
+      document.getElementById("recordStop").addEventListener("click", stopRecording);
+      document.getElementById("voiceClear").addEventListener("click", clearVoice);
+      document.getElementById("voiceFile").addEventListener("change", (event) => {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        if (file.size > 10 * 1024 * 1024) {
+          document.getElementById("voiceNote").textContent = "文件超过 10MB，请换一个小一点的录音。";
+          event.target.value = "";
+          return;
+        }
+        setVoice(file, file.name || "voice-audio", `已选择文件：${file.name}（${Math.max(1, Math.round(file.size / 1024))} KB）`);
+      });
+      document.getElementById("submitNeeds").addEventListener("click", submitNeeds);
       document.getElementById("copySummary").addEventListener("click", copySummary);
       document.getElementById("exportImage").addEventListener("click", exportResultImage);
       document.getElementById("submitBenchmark").addEventListener("click", submitBenchmark);

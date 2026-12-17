@@ -6,7 +6,10 @@ It serves only the AI consulting action leaderboard files.
 """
 import json
 import os
+import re
 from datetime import datetime, timezone
+from email import policy as email_policy
+from email.parser import BytesParser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -172,6 +175,45 @@ class Handler(SimpleHTTPRequestHandler):
                 return False, f"missing_or_bad_score_{dim}"
         return True, ""
 
+    NEEDS_MAX_BYTES = 12 * 1024 * 1024
+
+    @staticmethod
+    def _parse_multipart(body: bytes, content_type: str):
+        """解析 multipart/form-data（本地预览接收语音附件用）。"""
+        raw = b"Content-Type: " + content_type.encode("utf-8") + b"\r\nMIME-Version: 1.0\r\n\r\n" + body
+        msg = BytesParser(policy=email_policy.default).parsebytes(raw)
+        fields, files = {}, {}
+        if not msg.is_multipart():
+            return fields, files
+        for part in msg.iter_parts():
+            name = part.get_param("name", header="content-disposition")
+            if not name:
+                continue
+            payload = part.get_payload(decode=True) or b""
+            filename = part.get_filename()
+            if filename:
+                files[name] = {"filename": filename, "content_type": part.get_content_type(), "data": payload}
+            else:
+                fields[name] = payload.decode("utf-8", "replace")
+        return fields, files
+
+    def _validate_needs(self, fields, files):
+        if fields.get("bot-field", "").strip():
+            return False, "spam"
+        for key in ("name", "company", "contact"):
+            value = fields.get(key, "").strip()
+            if not value:
+                return False, f"missing_{key}"
+            if len(value) > 200:
+                return False, f"too_long_{key}"
+        needs = fields.get("needs", "").strip()
+        voice = files.get("voice")
+        if not needs and not (voice and voice["data"]):
+            return False, "needs_or_voice_required"
+        if len(needs) > 4000:
+            return False, "needs_too_long"
+        return True, ""
+
     def _validate_clue(self, fields):
         if fields.get("bot-field", "").strip():
             return False, "spam"
@@ -224,21 +266,32 @@ class Handler(SimpleHTTPRequestHandler):
             length = int(self.headers.get("Content-Length", "0"))
         except ValueError:
             length = 0
-        if length <= 0 or length > 65536:
+        if length <= 0:
             self.send_json({"ok": False, "error": "bad_request"}, status=400)
             return
         content_type = self.headers.get("Content-Type", "")
-        if "application/x-www-form-urlencoded" not in content_type:
+        is_multipart = "multipart/form-data" in content_type
+        if length > (self.NEEDS_MAX_BYTES if is_multipart else 65536):
+            self.send_json({"ok": False, "error": "bad_request"}, status=400)
+            return
+        if is_multipart:
+            body = self.rfile.read(length)
+            fields, files = self._parse_multipart(body, content_type)
+        elif "application/x-www-form-urlencoded" in content_type:
+            body = self.rfile.read(length).decode("utf-8", errors="replace")
+            fields = {k: v[0] for k, v in parse_qs(body, keep_blank_values=True).items()}
+            files = {}
+        else:
             self.send_json({"ok": False, "error": "unsupported_content_type"}, status=415)
             return
-        body = self.rfile.read(length).decode("utf-8", errors="replace")
-        fields = {k: v[0] for k, v in parse_qs(body, keep_blank_values=True).items()}
         form_name = fields.get("form-name", "")
 
         if form_name == "benchmark-submission":
             ok, error = self._validate_benchmark(fields)
         elif form_name == "evidence-clue":
             ok, error = self._validate_clue(fields)
+        elif form_name == "needs-submission":
+            ok, error = self._validate_needs(fields, files)
         else:
             ok, error = False, "unknown_form"
 
@@ -249,9 +302,23 @@ class Handler(SimpleHTTPRequestHandler):
                 self._send_thanks("提交未完成", f"原因：{error}。请返回检查表单后重新提交。")
             return
 
+        if form_name == "needs-submission" and files.get("voice") and files["voice"]["data"]:
+            voice = files["voice"]
+            audio_dir = DATA_DIR / "submissions" / form_name / "audio"
+            audio_dir.mkdir(parents=True, exist_ok=True)
+            stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
+            safe_name = re.sub(r"[^A-Za-z0-9._-]+", "_", voice["filename"] or "voice")[:80]
+            audio_path = audio_dir / f"{stamp}-{safe_name}"
+            audio_path.write_bytes(voice["data"])
+            fields["voice_file"] = str(audio_path.relative_to(DATA_DIR))
+            fields["voice_bytes"] = str(len(voice["data"]))
+            fields["voice_content_type"] = voice["content_type"]
+
         self._save_submission(form_name, fields)
         if fields.get("ajax") == "1":
             self.send_json({"ok": True})
+        elif form_name == "needs-submission":
+            self._send_thanks("已收到，谢谢你", "你的需求已提交，我们会通过你留下的联系方式回复你。")
         else:
             self._send_thanks("已收到，谢谢你", "你的匿名提交已进入待审队列：人工复核后才会进入聚合基准，不会公开任何可识别个人的信息。")
 
