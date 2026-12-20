@@ -714,14 +714,13 @@ function recentActionScore(company) {
   };
 }
 
-function historicalActionScore(company, asOfDate, filterFn = () => true) {
+function historicalActionTotal(company, asOfDate, filterFn = () => true) {
   const now = Date.parse(`${asOfDate}T00:00:00Z`) || Date.now();
   const weightedRows = scoreActionEvents(
     company.events.filter((event) => eventTimestamp(event.date) <= now && filterFn(event)),
     now,
   );
-  const total = weightedRows.reduce((sum, row) => sum + row.contribution, 0);
-  return Math.round((100 * (1 - Math.exp(-total / ACTION_SCORE_CURVE))) * 10) / 10;
+  return weightedRows.reduce((sum, row) => sum + row.contribution, 0);
 }
 
 
@@ -788,12 +787,17 @@ function collectWeeklyNetNewEvents() {
 }
 
 function buildEventDrivenRankMap(rows) {
-  const baselineRows = rows
+  const rawRows = rows
     .map(({ company }) => ({
       company,
-      score: historicalActionScore(company, data.meta.updated_at, (event) => !isNetNewEvent(event)),
+      totalWeight: historicalActionTotal(company, data.meta.updated_at, (event) => !isNetNewEvent(event)),
       latestTimestamp: latestCompanySignal(company).latestTimestamp,
-    }))
+    }));
+  const maxWeight = Math.max(...rawRows.map((row) => row.totalWeight), 0);
+  // 基线与主榜同口径：相对行动力指数（基线榜首 = 100）。不能用饱和曲线分取整到一位小数来排——
+  // 证据量大了以后头部公司的基线会全是 99.9，只能按最近证据日期硬排，升降标记随之失真。
+  const baselineRows = rawRows
+    .map((row) => ({ ...row, score: displayActionScore(row.totalWeight, maxWeight) }))
     .sort((a, b) => b.score - a.score || b.latestTimestamp - a.latestTimestamp);
 
   return new Map(baselineRows.map((row, index) => [row.company.id, index + 1]));
