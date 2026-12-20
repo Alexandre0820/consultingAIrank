@@ -167,6 +167,7 @@ function buildPageShell({ title, description, body, jsonLd }) {
       </div>
     </nav>
 ${body}
+    <script src="../site-nav.js"></script>
   </body>
 </html>
 `;
