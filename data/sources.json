@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-20",
     "purpose": "数据源矩阵与周更 runbook。原则：榜单公信力来自『使用统一、可审计、可复现的方法尽量逼近全面』，任何单一渠道都有系统性盲区——本矩阵把过去数周漏检的教训固化为分层渠道。",
     "review_cadence": "每季度复核一次渠道产出率；连续 4 周零产出的渠道降级为月度。"
   },
@@ -270,7 +270,12 @@
       "A&M 官网全站对自动化访问返回 403（含 robots.txt、sitemap），Wayback 亦无存档；视频/播客类内容改用官方 YouTube 频道核实（watch 页内嵌 uploadDate）；仅有文章页的条目进观察池（2026-12-05 复核）",
       "官方 RSS 的 pubDate 是权威日期，但 McKinsey /rss 会跟随 301 跳转（curl -L 必需）；无 -L 时返回 0 字节（2026-12-14 验证）",
       "RSS 查询矩阵当周 1228 条原始候选、800 条窗口内，必须用脚本按日期+标题归一化去重并按官方来源/动作词收窄后再逐篇核实；人工逐条读 800 条不可行",
-      "同名旧文被重新索引持续出现：Lyft 收购、EY agentic audit（原 4 月）、Deloitte Open Model Engineering（原 9 月）、EY work reimagined（2025）均被 12 月索引命中，必须以文章页 datePublished 为准"
+      "同名旧文被重新索引持续出现：Lyft 收购、EY agentic audit（原 4 月）、Deloitte Open Model Engineering（原 9 月）、EY work reimagined（2025）均被 12 月索引命中，必须以文章页 datePublished 为准",
+      "已对外发布的期次不重述（2026-12-20 起）：上期截稿后才发布的稿件（含上一快照日当天、海外时区发布的）与历史漏检，一律按真实日期记入下一期轮次文件，并在 method_note 说明；需整体回填历史时另行复核",
+      "对比基线：若上期截稿后仍有“上一快照日当天”发布的稿件，previous_updated_at 取上一快照日前一天（2026-12-20 期取 12-13），使这些稿件进入“本周净新增”、且不被算进上期基线；否则取上一快照日",
+      "同一联盟/报告的介绍页、产品页、地区通讯社二次分发不算新事件：先回溯官方新闻稿的 datePublished（KPMG Digital Gateway 介绍页 12-17 → 新闻稿 5-19；EY Trust in Agentic AI 安塔拉稿 12-17 → 官方稿 12-03）",
+      "周更必须重新生成公司追踪页与 llms.txt（node scripts/build-company-pages.js）并随数据提交，否则 /companies/ 与 AI 爬虫读到的榜单停留在旧快照",
+      "首页“较上期升降”= 剔除本周净新增后按相对行动力指数重排；2026-12-20 修复了基线用饱和曲线分取整导致头部公司并列 99.9 的问题"
     ]
   },
   "miss_log": {
@@ -377,6 +382,42 @@
         "missed": "Bain《AWS re:Invent 2026: The Agent Ecosystem Needs Your Rule Book》正文被 Cloudflare 挑战页拦截",
         "root_cause": "Bain 站点对无头浏览器返回安全验证",
         "fixed_by": "官方 RSS 索引日期 + WebFetch/浏览器 RSS 线索；按 partially_verified 入池"
+      },
+      {
+        "date": "2026-05-19",
+        "missed": "KPMG 与 Anthropic 签署全球联盟并推出 Digital Gateway Powered by Claude（Claude 覆盖 27.6 万名员工，Anthropic 指定 KPMG 为 PE 首选顾问）",
+        "root_cause": "合作方渠道（anthropic.com/news）与 KPMG 新闻室在 5 月当周均未扫到；之后只凭 Google News site: 索引日期判断新旧",
+        "fixed_by": "12-17 新介绍页的 datePublished 触发回溯，读官方新闻稿正文日期（NEW YORK, May 19 2026）后按真实日期补录进 12-20 期"
+      },
+      {
+        "date": "2026-11-12",
+        "missed": "L.E.K.《Five Ways AI Is Already Speeding Up Post-Merger Integration》",
+        "root_cause": "11-15 期只跑了 RSS 矩阵，未直取 L.E.K. insights 列表页",
+        "fixed_by": "L.E.K. insights 页直取 + 页面日期后补录（12-20 期）"
+      },
+      {
+        "date": "2026-12-08",
+        "missed": "凯捷《Operational excellence in the era of AI》",
+        "root_cause": "官方 RSS pubDate 为 12-10、文内日期 12-08；12-14 期分拣时被当作窗口外旧稿跳过且未入库",
+        "fixed_by": "12-20 期把官方 RSS 全量条目与库内 URL 逐条比对后补录"
+      },
+      {
+        "date": "2026-12-11",
+        "missed": "KPMG 法国客户案例：Groupe Hueber Assurances 用 Salesforce Agentforce 扩展客服",
+        "root_cause": "客户案例页标题不含 AI 关键词，分拣时被过滤",
+        "fixed_by": "site:kpmg.com 结果逐条取 datePublished 后补录（12-20 期）"
+      },
+      {
+        "date": "2026-11-28 → 2026-12-14",
+        "missed": "公司追踪页（static/companies/*.html）与 static/llms.txt 自 11-28 起未随周更重新生成，停留在 11-28 快照（KPMG 仍显示 78.6 分 / 17 条信号）",
+        "root_cause": "周更流程缺 build-company-pages.js 一步；且生成器模板此前不含 site-nav.js，重新生成会丢双语 logo 导航，上两期因此被跳过",
+        "fixed_by": "生成器模板补回 site-nav.js；周更 Step 6 加入“重新生成公司追踪页 + llms.txt 并提交”；12-20 期已更新到 12-20 快照"
+      },
+      {
+        "date": "2026-12-20",
+        "missed": "待统一回填的历史漏检候选（已进观察池 data/daily-intake/2026-12-20.json，本期未补录）：PwC×Esri 扩大联盟（10-05）、KPMG Global Healthcare CEO Outlook（疑为 10 月发布）、CRN：埃森哲 22 个 AI 智能体（12-01）、EY 韩国安永多智能体审计（4 月上线）、L.E.K. 11 月三篇 AI 为次要主题的文章",
+        "root_cause": "单一渠道未覆盖或当期分拣遗漏",
+        "fixed_by": "已登记；待整体历史复核时按窗口回填并重述"
       }
     ]
   },
@@ -445,6 +486,13 @@
       "子代理并行（5 路）在当前账号下会触发『请求过多』限流而全部中断；单会话串行 + 脚本化批跑（RSS、Playwright 文章页核实）更稳，约 150 条候选的日期核实可在一个批跑里完成",
       "公司名歧义继续出现：『EY』查询需附加 consulting；Kearney、Strategy&、L.E.K. 仍需加引号；主题类查询（theme_*）噪音大，仅作兜底",
       "薄覆盖公司的『真安静』需要实证：Roland Berger AI 专题页 59 篇全量取日期、L.E.K. 官网最新 16 篇 insights 逐篇取日期，才能下『本期无新事件』的结论"
+    ],
+    "lessons_2026_12_20": [
+      "窗口放宽到 when:8d、60 条查询（17 家逐家 × 公司名/site: 双路 + 9 家合作方 + 7 条贸易媒体 + 4 条专项）共 2404 条：先按日期窗口与岗位/股市噪音过滤到约 1000 条，再按来源分层（官方域 / 新闻稿 / 贸易媒体 / 其他媒体）逐层看标题，约 230 条进入无头浏览器核实",
+      "site: 结果里被重新索引的旧文比例很高：EY 20 条候选中 9 条是 9–12 月初旧文，KPMG、Deloitte、PwC 各有多条——datePublished 核实不可省",
+      "无日期页面（Deloitte 约 25 条案例页/服务页、PwC 中东报告、EY 芬兰 Xylem 案例）宁可进观察池：很可能是站点改版后的重新索引",
+      "官网全站拦截的公司：McKinsey 非 RSS 稿件（博客/专栏）与 Kearney、A&M 的文章页对所有通道拒绝；非官方 RSS 收录的进观察池等下周 RSS 定日期，A&M 沿用“索引日 + partially_verified”入池",
+      "官网 insights 列表页可用路径：L.E.K. /insights（分页）、FTI /insights、BCG /publications、Roland Berger publications（日期在正文中、大写月份）；Oliver Wyman /our-perspective.html 与 /insights.html 为 404，Kearney /insights 超时，Strategy&、Monitor 列表页无可核实新稿"
     ]
   }
 }

@@ -86,6 +86,15 @@ node scripts/rank.js
 
 `scripts/rank.js` 会用与前端一致的行动榜口径输出最新排名，方便推送前检查。
 
+数据提交之后还要跑两个生成步骤（都读取上一步的产物，结果一并提交）：
+
+```bash
+node scripts/build-rank-history.js   # 历史排名（读 git 已提交的快照，所以要先 commit 数据）
+node scripts/build-company-pages.js  # 公司追踪页 static/companies/ + static/llms.txt（静态页，不重新生成就停在旧快照）
+```
+
+`data/config.json` 的 `meta.previous_updated_at` 是"本周净新增"与升降标记的对比基线，通常等于上一期快照日；如果上期截稿后仍有上一快照日当天发布的稿件，取上一快照日前一天（见 SEARCH_RUNBOOK.md Step 6）。
+
 ## 本地启动
 
 ```bash
