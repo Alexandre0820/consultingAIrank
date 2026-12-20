@@ -1,0 +1,760 @@
+{
+  "meta": {
+    "research_date": "2026-12-20",
+    "timezone": "Asia/Shanghai",
+    "leaderboard_snapshot_date": "2026-12-20",
+    "status": "published",
+    "collection_method": "RSS 查询矩阵 + 官方 RSS 直连 + site: 域内检索 + Playwright 文章页日期批跑 + 官网 insights 页直取 + 贸易媒体/合作方渠道",
+    "notes": "60 条 RSS 查询共 2404 条原始候选，软窗口内 1554 条，约 230 条候选逐篇核实；76 条入池（14/17 家，其中 72 条为 12-14 至 12-18 净新增、4 条为复核补录）。负面的按 2026-11-08 决策不梳理。科尔尼、Strategy&、Monitor Deloitte 本期无可核实的新 AI 信号：科尔尼官网直取超时（GO ROBOT, GO! 待核）；Strategy& site: 查询 2 条、Monitor Deloitte 2 条，均无 AI 新稿。"
+  },
+  "items": [
+    {
+      "id": "cand-20261220-w1",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "McKinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《From adoption to impact: Three horizons of AI transformation》",
+      "summary": "官方 RSS 未收录，文章页对所有抓取通道拒绝；Google News 索引日 12-19。待下周官方 RSS 给出权威日期后入池",
+      "why_it_matters": "三地平线框架（Enablement→Automation→Reinvention），基于 750 人调查",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/from-adoption-to-impact-three-horizons-of-ai-transformation",
+      "source_level": "official",
+      "confidence": "medium",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "下周复核官方 RSS"
+    },
+    {
+      "id": "cand-20261220-w2",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "McKinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《How five companies captured greater value from AI in 2026》",
+      "summary": "New at McKinsey 博客，索引日 12-16，文章页被拦截，待官方 RSS 日期",
+      "why_it_matters": "五个 2026 年 AI 价值案例合集",
+      "url": "https://www.mckinsey.com/about-us/new-at-mckinsey-blog/how-five-companies-captured-greater-value-from-ai-in-2026",
+      "source_level": "official",
+      "confidence": "medium",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "client_value_proof"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "下周复核官方 RSS"
+    },
+    {
+      "id": "cand-20261220-w3",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "McKinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《How to build business meaning so AI agents act》（Tech Forward 专栏）",
+      "summary": "索引日 12-18，文章页被拦截，待官方 RSS 日期",
+      "why_it_matters": "智能体的业务语义层",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/how-to-build-business-meaning-so-ai-agents-act",
+      "source_level": "official",
+      "confidence": "medium",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "delivery_production"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "下周复核官方 RSS"
+    },
+    {
+      "id": "cand-20261220-w4",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "McKinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey《The making of McKinsey's AI Wrapped》",
+      "summary": "New at McKinsey 博客，索引日 12-18，文章页被拦截；疑为内部 AI 工具（Lilli）年终回顾，正文未能直取",
+      "why_it_matters": "内部 AI 部署信号，需正文确认",
+      "url": "https://www.mckinsey.com/about-us/new-at-mckinsey-blog/the-making-of-mckinseys-ai-wrapped",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "proprietary_assets"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "下周复核官方 RSS"
+    },
+    {
+      "id": "cand-20261220-w5",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "mckinsey"
+      ],
+      "company_names": [
+        "McKinsey"
+      ],
+      "candidate_event_type": "research",
+      "title": "McKinsey 两封邮件通讯《Weekend read 12-18》《Re:think 12-16》",
+      "summary": "邮件通讯归档页，非单一事件，未入池",
+      "why_it_matters": "—",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "通讯归档，不入池"
+    },
+    {
+      "id": "cand-20261220-w6",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "deloitte"
+      ],
+      "company_names": [
+        "Deloitte"
+      ],
+      "candidate_event_type": "client_proof",
+      "title": "德勤约 25 条无日期页面（案例与服务页）",
+      "summary": "Google 索引日 12-14 至 12-19，但页面无任何发布日期，可能是站点改版后的重新索引；未入池。要点：HORSE Powertrain 物理 AI、Unicaja 对话式 AI、渥太华医院数字队友、AWS 医保理赔 AI 编排、NZHL 生成式 AI 客户回顾（准备时间 -80%）、印度 AI 就绪数据中心蓝图、Health NZ 两天原型、Champalimaud 肿瘤 GenAI、Tower 保险 AI 客服中心、卢森堡 AI 治理调查、瑞士公用事业 AI 的 EBIT 影响、Agentic AI Blueprint（零售银行/保险）、2026 全球外包调查、State of AI 2026 各国页",
+      "why_it_matters": "若能确认发布日期，多为 70–76 分的客户证明类信号",
+      "url": "https://www.deloitte.com/ke/en/what-we-do/capabilities/ai/case-studies/horse-powertrain-physical-ai.html",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "client_value_proof"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "需官方渠道确认发布日期"
+    },
+    {
+      "id": "cand-20261220-w7",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "kearney"
+      ],
+      "company_names": [
+        "Kearney"
+      ],
+      "candidate_event_type": "research",
+      "title": "Kearney《GO ROBOT, GO!》",
+      "summary": "索引日 12-16；科尔纳官网对无头浏览器与抓取工具均超时，日期与正文未能直取",
+      "why_it_matters": "机器人/自动化主题文章",
+      "url": "https://www.kearney.com/service/digital-analytics/article/go-robot-go",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "换网络环境人工核对"
+    },
+    {
+      "id": "cand-20261220-w8",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "ey"
+      ],
+      "company_names": [
+        "EY"
+      ],
+      "candidate_event_type": "client_proof",
+      "title": "EY 芬兰《How Xylem turned AI ambition into enterprise execution》",
+      "summary": "客户案例（Xylem 企业 AI 平台、1.5 万名员工），页面无日期，索引日 12-18，未入池",
+      "why_it_matters": "客户证明类信号",
+      "url": "https://www.ey.com/en_fi/insights/industrial-products/how-xylem-turned-ai-ambition-into-enterprise-execution",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "client_value_proof"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "需日期"
+    },
+    {
+      "id": "cand-20261220-w9",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "ey"
+      ],
+      "company_names": [
+        "EY"
+      ],
+      "candidate_event_type": "research",
+      "title": "EY 新西兰《AI won't decide what work becomes. We will》",
+      "summary": "元数据 12-14、可见日期 10 Dec 2026，两处矛盾，未入池",
+      "why_it_matters": "—",
+      "url": "https://www.ey.com/en_nz/insights/ai/ai-wont-decide-what-work-becomes-we-will",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "日期矛盾，观察"
+    },
+    {
+      "id": "cand-20261220-w10",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "ey"
+      ],
+      "company_names": [
+        "EY"
+      ],
+      "candidate_event_type": "partnership",
+      "title": "EY 韩国安永与 Udmtek 签署物理 AI 制造业 MOU",
+      "summary": "韩国媒体 12-16 报道，原文未能加载；单一来源，未入池",
+      "why_it_matters": "—",
+      "url": "https://mbiz.heraldcorp.com/article/10971523",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "tech_partnership"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "待第二来源或官方稿"
+    },
+    {
+      "id": "cand-20261220-w11",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "ey"
+      ],
+      "company_names": [
+        "EY"
+      ],
+      "candidate_event_type": "platform",
+      "title": "EY 韩国安永把多 AI 智能体引入审计工作（매일경제 12-13 专题）",
+      "summary": "付费专题（special-edition），内容为回顾 4 月已上线的做法，非当期事件；4 月上线本身库内缺，列为历史漏检候选",
+      "why_it_matters": "平台部署类信号",
+      "url": "https://www.mk.co.kr/en/special-edition/12232914",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "platform"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "历史漏检候选：需回溯 4 月官方稿"
+    },
+    {
+      "id": "cand-20261220-w12",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "pwc"
+      ],
+      "company_names": [
+        "PwC"
+      ],
+      "candidate_event_type": "research",
+      "title": "三一普华永道《把自研 AI 方案推向全球》（매일경제 12-13 付费专题）",
+      "summary": "付费专题、年终回顾性质，未入池",
+      "why_it_matters": "—",
+      "url": "https://www.mk.co.kr/en/special-edition/12232913",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "付费专题，不入池"
+    },
+    {
+      "id": "cand-20261220-w13",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "pwc"
+      ],
+      "company_names": [
+        "PwC"
+      ],
+      "candidate_event_type": "research",
+      "title": "PwC 中东《Building the Middle East's AI infrastructure advantage》",
+      "summary": "页面无日期，索引日 12-15 至 12-19，未入池",
+      "why_it_matters": "—",
+      "url": "https://www.pwc.com/m1/en/publications/building-the-middle-easts-ai-infrastructure-advantage.html",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "industry_coverage"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "需日期"
+    },
+    {
+      "id": "cand-20261220-w14",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "pwc"
+      ],
+      "company_names": [
+        "PwC"
+      ],
+      "candidate_event_type": "partnership",
+      "title": "PwC 与 Esri 扩大联盟（AI 地理空间洞察）",
+      "summary": "官方页日期 2026-10-05，库内缺——历史漏检（PwC 成为 Esri Platinum SI 层级首家组织）",
+      "why_it_matters": "合作类信号，约 70 分",
+      "url": "https://www.pwc.com/us/en/about-us/newsroom/press-releases/pwc-esri-intelligent-enterprise.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_page_lookup",
+      "verification_status": "verified",
+      "dimension_tags": [
+        "tech_partnership"
+      ],
+      "merge_recommendation": "review_for_merge",
+      "recheck_resolution": "历史漏检：10-05 期窗口，待整体历史复核时回填"
+    },
+    {
+      "id": "cand-20261220-w15",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "pwc"
+      ],
+      "company_names": [
+        "PwC"
+      ],
+      "candidate_event_type": "research",
+      "title": "PwC《What 4,454 CEOs told PwC》（Thought Catalog）与《AI drove 35% of megadeal volume》（CFO Dive）",
+      "summary": "二手来源/抓取被拦截，未追溯到官方稿，未入池",
+      "why_it_matters": "—",
+      "url": "",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "待官方稿"
+    },
+    {
+      "id": "cand-20261220-w16",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "kpmg"
+      ],
+      "company_names": [
+        "KPMG"
+      ],
+      "candidate_event_type": "research",
+      "title": "KPMG《2026 Global Healthcare CEO Outlook》",
+      "summary": "印度媒体 12-15 报道（100 名医疗 CEO，83% 把 AI 列为首要投资）；检索显示报告更早发布（约 10 月），库内缺，列为历史漏检候选",
+      "why_it_matters": "行业 CEO 展望分册",
+      "url": "https://www.cxodigitalpulse.com/83-of-healthcare-ceos-prioritise-ai-investments-91-expect-workplace-growth-kpmg-study/",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "历史漏检候选：需官方页日期"
+    },
+    {
+      "id": "cand-20261220-w17",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "kpmg"
+      ],
+      "company_names": [
+        "KPMG"
+      ],
+      "candidate_event_type": "research",
+      "title": "KPMG US 新闻稿《Fewer Than Half of Public Companies Using AI Agents Have Tested Whether They Can Stop Them》（12-14）",
+      "summary": "与库内 12-11《Realizing AI Value: Governance and assurance》为同一报告的第二个发布节点，按合并规则不重复入池",
+      "why_it_matters": "—",
+      "url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "库内 12-11 已有同一报告"
+    },
+    {
+      "id": "cand-20261220-w18",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "kpmg"
+      ],
+      "company_names": [
+        "KPMG"
+      ],
+      "candidate_event_type": "research",
+      "title": "KPMG《KPMG Digital Gateway Powered by Claude》介绍页（datePublished 12-17）",
+      "summary": "为 5-19《KPMG and Anthropic sign global alliance》的二次发布节点；联盟本身库内缺，已按 5-19 真实日期补录，本页不重复入池",
+      "why_it_matters": "—",
+      "url": "https://kpmg.com/xx/en/our-insights/ai-and-technology/kpmg-digital-gateway-powered-by-claude.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_page_lookup",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "已并入 05-19 联盟事件"
+    },
+    {
+      "id": "cand-20261220-w19",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "ey"
+      ],
+      "company_names": [
+        "EY"
+      ],
+      "candidate_event_type": "research",
+      "title": "EY《Trust in Agentic AI survey》安塔拉通讯社二次分发（12-17）",
+      "summary": "官方新闻稿为 12-03，库内已有，不重复入池",
+      "why_it_matters": "—",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "official_page_lookup",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "库内 12-03 已有"
+    },
+    {
+      "id": "cand-20261220-w20",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "accenture"
+      ],
+      "company_names": [
+        "Accenture"
+      ],
+      "candidate_event_type": "partnership",
+      "title": "Anthropic Taps Accenture for Embedded AI Safety Evaluations（Channel Insider）",
+      "summary": "文章 datePublished 为 2026-09-24，系旧文重新索引；库内 09-18 已有",
+      "why_it_matters": "—",
+      "url": "https://www.channelinsider.com/ai/news-anthropic-accenture-embedded-ai-safety/",
+      "source_level": "media",
+      "confidence": "high",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "库内 09-18 已有"
+    },
+    {
+      "id": "cand-20261220-w21",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "accenture"
+      ],
+      "company_names": [
+        "Accenture"
+      ],
+      "candidate_event_type": "investment",
+      "title": "埃森哲收购日本 GSX（约 1081 亿日元）与加拿大 Indigo Consulting",
+      "summary": "网络安全并购，AI 仅作背景，按“非 AI 并购不入池”排除",
+      "why_it_matters": "—",
+      "url": "https://newsroom.accenture.com/news/2026/accenture-to-acquire-global-security-experts-in-japan",
+      "source_level": "official_press_release",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "非 AI 并购"
+    },
+    {
+      "id": "cand-20261220-w22",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "accenture"
+      ],
+      "company_names": [
+        "Accenture"
+      ],
+      "candidate_event_type": "platform",
+      "title": "CRN《Accenture's 22 AI Agents Show Where Managed Services Is Headed》",
+      "summary": "文章日期 2026-12-01，库内无对应事件，列为历史漏检候选",
+      "why_it_matters": "—",
+      "url": "https://www.crn.com/news/ai/2026/accenture-s-22-ai-agents-show-where-managed-services-is-headed",
+      "source_level": "media",
+      "confidence": "medium",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "platform"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "历史漏检候选：需官方稿"
+    },
+    {
+      "id": "cand-20261220-w23",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "accenture"
+      ],
+      "company_names": [
+        "Accenture"
+      ],
+      "candidate_event_type": "research",
+      "title": "《What Does Agentic AI Really Cost?》（Hotel News Resource）与 Adobe《Accenture Song on AI transformation beyond pilots》",
+      "summary": "来源页被拦截，未能确认是否为埃森哲研究与发布日期，未入池",
+      "why_it_matters": "—",
+      "url": "",
+      "source_level": "media",
+      "confidence": "low",
+      "discovery_channel": "google_news_rss",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "待核实"
+    },
+    {
+      "id": "cand-20261220-w24",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "capgemini"
+      ],
+      "company_names": [
+        "Capgemini"
+      ],
+      "candidate_event_type": "research",
+      "title": "凯捷《Liquid advantage: How AI turns water into a strategic asset》《Tara Polar Station》",
+      "summary": "前者链接未解析、未核实日期；后者非 AI 主题（11-27），均未入池",
+      "why_it_matters": "—",
+      "url": "",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "待核实日期"
+    },
+    {
+      "id": "cand-20261220-w25",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "capgemini"
+      ],
+      "company_names": [
+        "Capgemini"
+      ],
+      "candidate_event_type": "research",
+      "title": "凯捷《Top Tech Trends of 2027》（站点索引日 12-18）",
+      "summary": "官方 RSS 日期 12-03，库内已有（72 分），系重新索引",
+      "why_it_matters": "—",
+      "url": "https://www.capgemini.com/insights/research-library/top-tech-trends-of-2027/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "库内 12-03 已有"
+    },
+    {
+      "id": "cand-20261220-w26",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "alvarez_marsal"
+      ],
+      "company_names": [
+        "Alvarez & Marsal"
+      ],
+      "candidate_event_type": "research",
+      "title": "A&M《The 2026 Year in Review and What to Expect in 2027》《Confidence Under Attack: Post-Quantum Cryptography》",
+      "summary": "官网全站 403，日期与正文未能直取，未入池",
+      "why_it_matters": "—",
+      "url": "https://www.alvarezandmarsal.com/insights/2026-year-review-and-what-expect-2027",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "pending",
+      "dimension_tags": [],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "未能直取"
+    },
+    {
+      "id": "cand-20261220-w27",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "oliver_wyman"
+      ],
+      "company_names": [
+        "Oliver Wyman"
+      ],
+      "candidate_event_type": "research",
+      "title": "奥纬活动页《The new monetary order》（12-17，含 AI 对金融服务影响讨论）与《Beyond Telehealth》（12-18）",
+      "summary": "活动页，非可计分的研究/发布，未入池",
+      "why_it_matters": "—",
+      "url": "https://www.oliverwyman.com/en/insights/events/the-new-monetary-order/",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "活动页，不入池"
+    },
+    {
+      "id": "cand-20261220-w28",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "strategy_and"
+      ],
+      "company_names": [
+        "Strategy&"
+      ],
+      "candidate_event_type": "research",
+      "title": "Strategy& Future of Health Forum 2026（德国）活动页",
+      "summary": "活动页无日期，非 AI 专项，未入池",
+      "why_it_matters": "—",
+      "url": "https://www.strategyand.pwc.com/de/en/future-of-health-forum.html",
+      "source_level": "official",
+      "confidence": "low",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "活动页，不入池"
+    },
+    {
+      "id": "cand-20261220-w29",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "lek"
+      ],
+      "company_names": [
+        "L.E.K. Consulting"
+      ],
+      "candidate_event_type": "research",
+      "title": "L.E.K. 较早的 AI 相关文章：《Cyber Resilience Is the New ROI》（11-23）、《European Private Equity in 2026》（11-24）、《Where Is PE Finding Value in Fintech?》（11-30）",
+      "summary": "AI 为次要主题，库内缺；列为历史漏检候选，暂不补录",
+      "why_it_matters": "—",
+      "url": "https://www.lek.com/insights/fintech/where-pe-finding-value-fintech",
+      "source_level": "official",
+      "confidence": "medium",
+      "discovery_channel": "insights_page_browser_fetch",
+      "verification_status": "pending",
+      "dimension_tags": [
+        "thought_leadership"
+      ],
+      "merge_recommendation": "hold",
+      "recheck_resolution": "历史漏检候选（AI 非主题）"
+    },
+    {
+      "id": "cand-20261220-w30",
+      "published_at": null,
+      "discovered_at": "2026-12-20",
+      "scope": "company",
+      "company_ids": [
+        "bain"
+      ],
+      "company_names": [
+        "Bain & Company"
+      ],
+      "candidate_event_type": "research",
+      "title": "贝恩《From Licenses to Consumption: Budgeting for AI Agents》（视频，12-17）、《AI's Impact on Early Careers? It's Complicated》（12-17）",
+      "summary": "均出自 12-16 劳动力调查，已并入库内该调查事件，不单列",
+      "why_it_matters": "—",
+      "url": "https://www.bain.com/insights/from-licenses-to-consumption-budgeting-for-ai-agents-video/",
+      "source_level": "official",
+      "confidence": "medium",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "excluded",
+      "dimension_tags": [],
+      "merge_recommendation": "skip",
+      "recheck_resolution": "已并入 12-16 调查事件"
+    }
+  ]
+}
