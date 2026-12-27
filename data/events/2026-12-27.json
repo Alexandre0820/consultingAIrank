@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "published",
-    "note": "40 events for the 2026-12-27 round: 18 net-new signals published December 21-26 across 9 of 17 firms (year-end lull), plus 22 late finds backfilled with their original dates (November 5 to December 18) and found through official RSS feeds, newsroom listings and insights pages. Re-indexed old pages were dated via article-page metadata and excluded when outside scope; negative signals were not tracked."
+    "note": "42 events for the 2026-12-27 round: 20 net-new signals published December 21-26 across 9 of 17 firms (year-end lull; two borderline items added at the owner's review), plus 22 late finds backfilled with their original dates (November 5 to December 18) and found through official RSS feeds, newsroom listings and insights pages. Re-indexed old pages were dated via article-page metadata and excluded when outside scope; negative signals were not tracked. Same-day corrections: a duplicated Bain record removed and the remaining one re-dated to its official press release (2025-11-18); 9 BCG section-page links replaced with article pages."
   },
   "events": [
     {
@@ -782,6 +782,44 @@
         "industry_coverage"
       ],
       "backfilled_round": "2026-12-27"
+    },
+    {
+      "company_id": "kpmg",
+      "date": "2026-12-23",
+      "type": "research",
+      "title": "KPMG India 发表《India's sovereign deep tech ambition: Building the next strategic frontier》（原载 CNBC TV18）",
+      "title_en": "KPMG India publishes 'India's sovereign deep tech ambition: Building the next strategic frontier'",
+      "summary": "KPMG India 12-23 的署名评论把半导体、AI 与量子并列为经济与地缘竞争的核心，认为印度的机会在于建设关键技术能力、细分人才池和战略供应链，从技术进口型经济转向开发并出口高价值技术；文中称印度拥有庞大且持续增长的需求市场、全球最大的技术人才队伍之一、具成本优势的研发与工程能力，以及数字公共基础设施的成熟经验。",
+      "summary_en": "In a bylined commentary first published on CNBC TV18, KPMG India frames semiconductors, AI and quantum as central to economic and geopolitical competition and says India's opportunity lies in building critical technology capabilities, niche talent pools and strategic supply chains, shifting from a technology import-driven economy to one that develops and exports high-value technologies.",
+      "url": "https://kpmg.com/in/en/blogs/2026/12/indias-sovereign-deep-tech-ambition-building-the-next-strategic-frontier.html",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "site_rss_domain_search",
+      "verification_status": "verified",
+      "event_score": 58,
+      "dimension_tags": [
+        "thought_leadership",
+        "industry_coverage"
+      ]
+    },
+    {
+      "company_id": "bain",
+      "date": "2026-12-22",
+      "type": "research",
+      "title": "Bain 发布年度图表《2026 in Charts: How Data Told the AI Story》",
+      "title_en": "Bain publishes '2026 in Charts: How Data Told the AI Story'",
+      "summary": "Bain 12-22 用图表汇总 2026 年的自有调查：受访高管估计 AI 约占全球能源使用的 11%，而 Bain Intersect 模型的预测只有 0.7%；到 2031 年 AI 基础设施年支出可达 1.5 万亿美元，对应接近 6 万亿美元的 AI 市场；2026 年 10 月智能体 AI 成本治理调查（n=150）中，四分之三的 CFO 称遇到意外或未编列预算的智能体 AI 成本，仅 9% 允许智能体大部分或完全自主运行。",
+      "summary_en": "Bain's year-in-charts compiles its 2026 research: executives estimate AI at about 11% of global energy use versus a 0.7% forecast from Bain's Intersect model; annual AI infrastructure spending could reach $1.5 trillion by 2031, implying an AI market approaching $6 trillion; in the October 2026 Agentic AI Cost Governance Survey (n=150), 3 out of 4 CFOs report unexpected or unbudgeted agentic AI costs and only 9% allow agents to operate mostly or fully autonomously.",
+      "url": "https://www.bain.com/insights/2026-in-charts-how-data-told-the-ai-story-interactive/",
+      "source_level": "official",
+      "confidence": "high",
+      "discovery_channel": "web_fetch_official_page",
+      "verification_status": "verified",
+      "event_score": 62,
+      "dimension_tags": [
+        "thought_leadership",
+        "strategy_signal"
+      ]
     }
   ]
 }

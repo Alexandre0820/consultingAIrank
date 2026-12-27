@@ -6,7 +6,7 @@
     "updated_at": "2026-12-27",
     "timezone": "Asia/Shanghai",
     "status": "MVP 数据集，不代表最终排名",
-    "method_note": "2026-12-27 期：周更（12-21 至 12-27）。对比基线取 2026-12-20（上期截稿后没有 12-20 当天发布、需要补收的稿件）。沿用六通道：RSS 查询矩阵 55 条（17 家逐家 × 公司名/site: 双路 + 9 家合作方官网 + 8 条贸易媒体/新闻稿线 + 4 条专项）共 1876 条；官方 RSS 直连（McKinsey 50 条 + Capgemini 10 条）；官网新闻室/insights 列表页直取 13 个（EY 全球/美国/印度/英国、埃森哲、凯捷、KPMG 美国/英国、PwC 全球、德勤全球/美国/印度、Oliver Wyman、L.E.K.、FTI、罗兰贝格）；约 150 条候选文章页用无头浏览器或抓取工具逐条取 datePublished/元数据与正文。年末各公司发布放缓：本期入池 40 条，分两类：① 12-21 至 12-26 净新增 18 条（17 家中 9 家有可验证信号）——贝恩两篇（媒体消费调查：美国 18–24 岁拒绝接触 AI 生成内容的比例 43%→53%；电信业七项要务四项关乎 AI）、普华永道印度《2026 AI 就绪度与成熟度指数》（86% 在规模化、仅 13% 达最高成熟度）、PwC 中东劳动力调查、PwC 澳大利亚 AI 信任、安永印度应收账款智能体 AI、毕马威菲律宾医疗人力与印度“量子×前沿 AI”、埃森哲爱尔兰消费者调查（96% 用生成式 AI、仅 8% 信任智能体代购）、凯捷×ServiceNow 智能业务运营与“数字主权”、FTI×Visa《AI for Tourism》与 AI 节能白皮书、BCG X Forecast Cascade 与 Inverto 亚太原材料研究、麦肯锡三则（FT 报道内部 Token Optimizer；ANI 稿：57% 客户愿用第三方财务智能体、能源行业全球能力中心）。② 复核补录 22 条（11-05 至 12-18，均有官方日期；计入分数，不进“本周净新增”列表）——EY 6 条（美国 AI Pulse 第六期、电信业 2027 十大风险、印度 Techathon 7.0、数据与模型护城河、零售智能体电商、保险监管分歧）、麦肯锡 5 篇官方 RSS 稿（12-08 至 12-11）、凯捷 4 条（欧委会 AI 办公室联合体、Telia Sweden、银行 AI 成熟度基准、智能体服务台）、毕马威 3 条（91% 专有数据、智能体急停测试、董事会网络风险）、PwC 2 条（中东 AI 基础设施、工程与建筑业展望）、FTI 数据中心工期、奥纬汽车软件 AI。剔除（多为本周被重新索引的旧稿）：贝恩新加坡 AI 创新中心（EDB 页面为 2025-11-18）、EY-Parthenon OneEdge（库内 12-02）、施耐德×BCG（库内 11-19）、EY×NVIDIA（库内 12-01）、EY《智能体 AI 悖论》（库内 12-03）、EY Work Reimagined（库内 12-09）、BCG“AI 烧脑”（3 月）、埃森哲 Future of Work Trends 2026（PDF 属 FY27 Q1）、KPMG AI Threat Management（库内 11-13）、凯捷 12-10 网络安全新闻稿（库内已有同一报告）、普华永道 AI Jobs Barometer（库内 6 月）、年度图表合集与播客/活动/服务页。德勤、科尔尼、Strategy&、Monitor Deloitte、A&M、L.E.K.、罗兰贝格 8 家本期无可核实的新 AI 信号（A&M 官网 403 未能直取；科尔尼页面超时）；负面的按既定规则不梳理。评分口径不变：相对行动力指数（当期榜首=100）；锚点与权重不变。补录范围：2026-11-01 及以后、有官方日期的漏检，更早的只进观察池。上期 12-20 快照不因本期补录而重述。库内累计 517 条，历史 25 期。",
+    "method_note": "2026-12-27 期：周更（12-21 至 12-27）。对比基线取 2026-12-20（上期截稿后没有 12-20 当天发布、需要补收的稿件）。沿用六通道：RSS 查询矩阵 55 条（17 家逐家 × 公司名/site: 双路 + 9 家合作方官网 + 8 条贸易媒体/新闻稿线 + 4 条专项）共 1876 条；官方 RSS 直连（McKinsey 50 条 + Capgemini 10 条）；官网新闻室/insights 列表页直取 13 个（EY 全球/美国/印度/英国、埃森哲、凯捷、KPMG 美国/英国、PwC 全球、德勤全球/美国/印度、Oliver Wyman、L.E.K.、FTI、罗兰贝格）；约 150 条候选文章页用无头浏览器或抓取工具逐条取 datePublished/元数据与正文。年末各公司发布放缓：本期入池 42 条，分两类：① 12-21 至 12-26 净新增 20 条（17 家中 9 家有可验证信号；其中 2 条为复核后按用户意见补入的边界条目）——贝恩三篇（媒体消费调查：美国 18–24 岁拒绝接触 AI 生成内容的比例 43%→53%；电信业七项要务四项关乎 AI；年度图表《2026 in Charts》——复核后补入）、普华永道印度《2026 AI 就绪度与成熟度指数》（86% 在规模化、仅 13% 达最高成熟度）、PwC 中东劳动力调查、PwC 澳大利亚 AI 信任、安永印度应收账款智能体 AI、毕马威菲律宾医疗人力、印度“量子×前沿 AI”与印度深度科技主权评论（复核后补入）、埃森哲爱尔兰消费者调查（96% 用生成式 AI、仅 8% 信任智能体代购）、凯捷×ServiceNow 智能业务运营与“数字主权”、FTI×Visa《AI for Tourism》与 AI 节能白皮书、BCG X Forecast Cascade 与 Inverto 亚太原材料研究、麦肯锡三则（FT 报道内部 Token Optimizer；ANI 稿：57% 客户愿用第三方财务智能体、能源行业全球能力中心）。② 复核补录 22 条（11-05 至 12-18，均有官方日期；计入分数，不进“本周净新增”列表）——EY 6 条（美国 AI Pulse 第六期、电信业 2027 十大风险、印度 Techathon 7.0、数据与模型护城河、零售智能体电商、保险监管分歧）、麦肯锡 5 篇官方 RSS 稿（12-08 至 12-11）、凯捷 4 条（欧委会 AI 办公室联合体、Telia Sweden、银行 AI 成熟度基准、智能体服务台）、毕马威 3 条（91% 专有数据、智能体急停测试、董事会网络风险）、PwC 2 条（中东 AI 基础设施、工程与建筑业展望）、FTI 数据中心工期、奥纬汽车软件 AI。存量修正（复核后，按用户意见）：贝恩“东南亚 CEO AI 转型指南 + 新加坡 AI 创新中心”实为 2025-11-18 的旧事件，库内两条重复记录去重，保留的一条按官方新闻稿更正日期与链接；BCG 9 条栏目页链接回补为文章页（另 2 条未找到原文，保留待查）。剔除（多为本周被重新索引的旧稿）：EY-Parthenon OneEdge（库内 12-02）、施耐德×BCG（库内 11-19）、EY×NVIDIA（库内 12-01）、EY《智能体 AI 悖论》（库内 12-03）、EY Work Reimagined（库内 12-09）、BCG“AI 烧脑”（3 月）、埃森哲 Future of Work Trends 2026（PDF 属 FY27 Q1）、KPMG AI Threat Management（库内 11-13）、凯捷 12-10 网络安全新闻稿（库内已有同一报告）、普华永道 AI Jobs Barometer（库内 6 月）、播客/活动/服务页。德勤、科尔尼、Strategy&、Monitor Deloitte、A&M、L.E.K.、罗兰贝格 8 家本期无可核实的新 AI 信号（A&M 官网 403 未能直取；科尔尼页面超时）；负面的按既定规则不梳理。评分口径不变：相对行动力指数（当期榜首=100）；锚点与权重不变。补录范围：2026-11-01 及以后、有官方日期的漏检，更早的只进观察池。上期 12-20 快照不因本期补录而重述。库内累计 518 条，历史 25 期。",
     "primary_question": "谁正在把 AI 从咨询叙事转化为真实的企业工作流、平台能力、交付资产和可证明客户价值？",
     "scoring_model_file": "SCORING_MODEL.md"
   },
@@ -1758,11 +1758,11 @@
           "title_en": "BCG publishes on how technology, geopolitics, and energy could redraw the global manufacturing map",
           "summary": "BCG 于 2026-11-23 发布全球制造业格局研究：技术、地缘政治与能源三重变量下的重绘。",
           "summary_en": "BCG published research on how technology, geopolitics, and energy could redraw the global manufacturing map on November 23, 2026.",
-          "url": "https://www.bcg.com/publications",
+          "url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
           "source_level": "official",
           "confidence": "high",
           "discovery_channel": "google_news_rss",
-          "verification_status": "partially_verified",
+          "verification_status": "verified",
           "event_score": 70,
           "dimension_tags": [
             "thought_leadership",
@@ -1776,11 +1776,11 @@
           "title_en": "BCG publishes 'CMOs Are Thinking Big with Agentic AI. They Should Be Thinking Even Bigger.'",
           "summary": "BCG 于 2026-11-20 发布 CMO agentic AI 专题：营销职能如何从试点走向 agentic 规模化。",
           "summary_en": "BCG published a CMO-focused agentic AI piece on Nov 20, 2026 on moving marketing from pilots to agentic scale.",
-          "url": "https://www.bcg.com/publications",
+          "url": "https://www.bcg.com/publications/2026/agentic-ai-reshaping-marketing-team",
           "source_level": "official",
           "confidence": "high",
           "discovery_channel": "google_news_rss",
-          "verification_status": "partially_verified",
+          "verification_status": "verified",
           "event_score": 68,
           "dimension_tags": [
             "thought_leadership",
@@ -1794,11 +1794,11 @@
           "title_en": "BCG: How the AI Compute Shortage Will Create Winners and Losers",
           "summary": "BCG 于 2026-11-20 发布 AI 算力短缺研究：算力约束如何重塑企业 AI 战略与竞争格局。",
           "summary_en": "BCG published research on Nov 20, 2026 on how the AI compute shortage reshapes enterprise AI strategy and competitive position.",
-          "url": "https://www.bcg.com/publications",
+          "url": "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
           "source_level": "official",
           "confidence": "high",
           "discovery_channel": "google_news_rss",
-          "verification_status": "partially_verified",
+          "verification_status": "verified",
           "event_score": 68,
           "dimension_tags": [
             "thought_leadership",
@@ -1812,11 +1812,11 @@
           "title_en": "Schneider Electric and BCG join forces to accelerate AI-driven smart manufacturing in India",
           "summary": "Schneider Electric 与 BCG 于 2026-11-19 宣布合作，在印度推进 AI 驱动的智能制造与数字化工厂落地，多家行业媒体独立报道。",
           "summary_en": "Schneider Electric and BCG announced a partnership on Nov 19, 2026 to advance AI-led smart manufacturing in India, independently covered by multiple trade outlets.",
-          "url": "https://www.bcg.com/press",
+          "url": "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/schneider-electric-bcg-join-hands-to-accelerate-ai-led-smart-manufacturing-in-india/135989543",
           "source_level": "media",
           "confidence": "high",
           "discovery_channel": "google_news_rss",
-          "verification_status": "partially_verified",
+          "verification_status": "verified",
           "event_score": 72,
           "dimension_tags": [
             "tech_partnership",
@@ -1848,7 +1848,7 @@
           "title_en": "BCG publishes 'Client Zero: Inside BCG's AI Transformation'",
           "summary": "BCG 于 2026-11-11 发布自身 AI 转型实录：以「Client Zero」方式在内部构建并测试 AI 方案后再交付客户，并强调这是「活的转型」而非成稿剧本。自我转型实录是交付能力的直接证据（对照 EY 同名实践）。",
           "summary_en": "BCG published its own AI transformation story on November 11, 2026: learning by doing as its own 'client zero' — a living transformation, not a finished playbook.",
-          "url": "https://www.bcg.com/publications",
+          "url": "https://www.bcg.com/publications/2026/bcg-ai-transformation-client-zero",
           "source_level": "official",
           "confidence": "high",
           "discovery_channel": "google_news_rss",
@@ -1866,11 +1866,11 @@
           "title_en": "BCG publishes 'For Industrial Companies, Winning with AI Takes More Than Tech'",
           "summary": "BCG 于 2026-11-10 发布工业企业 AI 赢法研究。",
           "summary_en": "BCG published 'For Industrial Companies, Winning with AI Takes More Than Tech' on November 10, 2026.",
-          "url": "https://www.bcg.com/publications",
+          "url": "https://www.bcg.com/publications/2026/how-industrial-companies-win-with-ai",
           "source_level": "official",
           "confidence": "high",
           "discovery_channel": "google_news_rss",
-          "verification_status": "partially_verified",
+          "verification_status": "verified",
           "event_score": 70,
           "dimension_tags": [
             "thought_leadership",
@@ -1884,11 +1884,11 @@
           "title_en": "BCG X AI Science Institute and Nature announce first AI for Discovery Awards winners",
           "summary": "BCG X 的 AI Science Institute 与 Nature 于 2026-11-06（波士顿/伦敦）公布首届 AI for Discovery Awards 得主：四位研究者分别在健康、可持续与制造领域用 AI 推动科学发现。学术出版巨头 + 咨询 AI 研究所的组合，是 BCG X 科研路线的独特信号。",
           "summary_en": "On November 6, 2026 (Boston/London), BCG X's AI Science Institute and Nature announced the first AI for Discovery Awards — four researchers applying AI across health, sustainability, and manufacturing.",
-          "url": "https://www.bcg.com/x",
-          "source_level": "vendor_official",
+          "url": "https://www.bcg.com/news/6november2026-bcg-x-ai-science-institute-and-nature-awards-announce-inaugural-ai-for-discovery-winners",
+          "source_level": "official",
           "confidence": "high",
           "discovery_channel": "newsroom_sweep",
-          "verification_status": "partially_verified",
+          "verification_status": "verified",
           "event_score": 70,
           "dimension_tags": [
             "tech_partnership",
@@ -1902,11 +1902,11 @@
           "title_en": "BCG publishes 'The Insurance CEO's Blueprint for Scaling AI'",
           "summary": "BCG 于 2026-11-05 发布保险行业 CEO 的 AI 规模化蓝图，行业场景覆盖维度信号。",
           "summary_en": "On November 5, 2026, BCG published the Insurance CEO's Blueprint for Scaling AI.",
-          "url": "https://www.bcg.com/publications",
+          "url": "https://www.bcg.com/publications/2026/insurance-ceos-scale-ai-enterprise",
           "source_level": "official",
           "confidence": "high",
           "discovery_channel": "google_news_rss",
-          "verification_status": "partially_verified",
+          "verification_status": "verified",
           "event_score": 70,
           "dimension_tags": [
             "thought_leadership",
@@ -1938,11 +1938,11 @@
           "title_en": "BCG estimates the AI ecosystem needs $2.6 trillion a year by 2030",
           "summary": "BCG 于 2026-11-03 发布估算：AI 生态系统到 2030 年每年需要 2.6 万亿美元投入，被广泛报道。补扫说明：属上期窗口，回填。",
           "summary_en": "BCG estimated on November 3, 2026 that the AI ecosystem needs $2.6 trillion a year by 2030. Backfilled via the RSS matrix.",
-          "url": "https://www.bcg.com/publications",
+          "url": "https://www.bcg.com/news/3november2026-cost-of-falling-behind-on-ai",
           "source_level": "official",
           "confidence": "high",
           "discovery_channel": "dimension_sweep_rss_matrix",
-          "verification_status": "partially_verified",
+          "verification_status": "verified",
           "event_score": 74,
           "dimension_tags": [
             "thought_leadership",
@@ -2452,6 +2452,24 @@
       },
       "events": [
         {
+          "date": "2026-12-22",
+          "type": "research",
+          "title": "Bain 发布年度图表《2026 in Charts: How Data Told the AI Story》",
+          "title_en": "Bain publishes '2026 in Charts: How Data Told the AI Story'",
+          "summary": "Bain 12-22 用图表汇总 2026 年的自有调查：受访高管估计 AI 约占全球能源使用的 11%，而 Bain Intersect 模型的预测只有 0.7%；到 2031 年 AI 基础设施年支出可达 1.5 万亿美元，对应接近 6 万亿美元的 AI 市场；2026 年 10 月智能体 AI 成本治理调查（n=150）中，四分之三的 CFO 称遇到意外或未编列预算的智能体 AI 成本，仅 9% 允许智能体大部分或完全自主运行。",
+          "summary_en": "Bain's year-in-charts compiles its 2026 research: executives estimate AI at about 11% of global energy use versus a 0.7% forecast from Bain's Intersect model; annual AI infrastructure spending could reach $1.5 trillion by 2031, implying an AI market approaching $6 trillion; in the October 2026 Agentic AI Cost Governance Survey (n=150), 3 out of 4 CFOs report unexpected or unbudgeted agentic AI costs and only 9% allow agents to operate mostly or fully autonomously.",
+          "url": "https://www.bain.com/insights/2026-in-charts-how-data-told-the-ai-story-interactive/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "web_fetch_official_page",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "thought_leadership",
+            "strategy_signal"
+          ]
+        },
+        {
           "date": "2026-12-21",
           "type": "research",
           "title": "贝恩《You Can Trust Us: Established Media's Edge in the AI Age》：美国 18–24 岁人群拒绝接触 AI 生成内容的比例从 43% 升至 53%",
@@ -2705,24 +2723,6 @@
           ]
         },
         {
-          "date": "2026-11-16",
-          "type": "service_line",
-          "title": "Bain 发布东南亚 CEO 的 AI 转型指南，并在新加坡上线 AI Innovation Hub",
-          "title_en": "Bain releases Southeast Asia CEOs' guide to AI transformation and launches AI Innovation Hub in Singapore",
-          "summary": "Bain 于 2026-11-16 面向东南亚发布 CEO AI 转型指南，同时在新加坡上线 AI Innovation Hub——区域 AI 服务能力实体化（新加坡经济发展局渠道披露）。",
-          "summary_en": "Bain released a Southeast Asia CEO guide to AI transformation and launched an AI Innovation Hub in Singapore (Nov 16, 2026), disclosed via EDB.",
-          "url": "https://www.bain.com/about-us/news-press-releases/",
-          "source_level": "vendor_official",
-          "confidence": "medium",
-          "discovery_channel": "google_news_rss",
-          "verification_status": "partially_verified",
-          "event_score": 70,
-          "dimension_tags": [
-            "strategy_signal",
-            "organization"
-          ]
-        },
-        {
           "date": "2026-11-15",
           "type": "research",
           "title": "Bain 发布 AI 数据中心繁荣统计洞察",
@@ -2756,24 +2756,6 @@
           "dimension_tags": [
             "thought_leadership",
             "industry_coverage"
-          ]
-        },
-        {
-          "date": "2026-11-04",
-          "type": "research",
-          "title": "Bain 发布东南亚 CEO 的 AI 转型指南，并设立 AI Innovation Center",
-          "title_en": "Bain releases Southeast Asia CEOs' guide to AI transformation and launches an AI Innovation Center",
-          "summary": "Bain 于 2026-11-04 发布东南亚 CEO 的 AI 转型指南，并宣布设立 AI Innovation Center——研究与组织动作双信号，也是 Bain 深化东南亚市场的动作。",
-          "summary_en": "Bain released a Southeast Asia CEOs' guide to AI transformation and launched an AI Innovation Center on November 4, 2026.",
-          "url": "https://www.bain.com/about/media-center/press-room/",
-          "source_level": "official",
-          "confidence": "high",
-          "discovery_channel": "newsroom_sweep",
-          "verification_status": "partially_verified",
-          "event_score": 72,
-          "dimension_tags": [
-            "thought_leadership",
-            "strategy_signal"
           ]
         },
         {
@@ -3053,6 +3035,24 @@
           "source_level": "official",
           "confidence": "high",
           "event_score": 72
+        },
+        {
+          "date": "2025-11-18",
+          "type": "research",
+          "title": "Bain 发布东南亚 CEO 的 AI 转型指南，并在新加坡设立 AI Innovation Hub",
+          "title_en": "Bain releases Southeast Asia CEOs' guide to AI transformation and launches an AI Innovation Hub in Singapore",
+          "summary": "Bain 于 2025-11-18 发布《The Southeast Asia CEO's Guide to AI Transformation》，并宣布在新加坡设立 AI Innovation Hub（新加坡经济发展局支持）——研究与组织动作双信号，也是 Bain 深化东南亚市场的动作。库内原按索引日 2026-11-04 记录，2026-12-27 复核时按官方新闻稿更正。",
+          "summary_en": "Bain released 'The Southeast Asia CEO's Guide to AI Transformation' and launched an AI Innovation Hub in Singapore, supported by the Economic Development Board, on November 18, 2025. Recorded with a 2026 index date until corrected against the official press release on 2026-12-27.",
+          "url": "https://www.bain.com/about/media-center/press-releases/sea/sea-ai-report-2025",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "newsroom_sweep",
+          "verification_status": "verified",
+          "event_score": 72,
+          "dimension_tags": [
+            "thought_leadership",
+            "strategy_signal"
+          ]
         }
       ]
     },
@@ -6820,6 +6820,24 @@
         "brand_strength": 5
       },
       "events": [
+        {
+          "date": "2026-12-23",
+          "type": "research",
+          "title": "KPMG India 发表《India's sovereign deep tech ambition: Building the next strategic frontier》（原载 CNBC TV18）",
+          "title_en": "KPMG India publishes 'India's sovereign deep tech ambition: Building the next strategic frontier'",
+          "summary": "KPMG India 12-23 的署名评论把半导体、AI 与量子并列为经济与地缘竞争的核心，认为印度的机会在于建设关键技术能力、细分人才池和战略供应链，从技术进口型经济转向开发并出口高价值技术；文中称印度拥有庞大且持续增长的需求市场、全球最大的技术人才队伍之一、具成本优势的研发与工程能力，以及数字公共基础设施的成熟经验。",
+          "summary_en": "In a bylined commentary first published on CNBC TV18, KPMG India frames semiconductors, AI and quantum as central to economic and geopolitical competition and says India's opportunity lies in building critical technology capabilities, niche talent pools and strategic supply chains, shifting from a technology import-driven economy to one that develops and exports high-value technologies.",
+          "url": "https://kpmg.com/in/en/blogs/2026/12/indias-sovereign-deep-tech-ambition-building-the-next-strategic-frontier.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 58,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
         {
           "date": "2026-12-21",
           "type": "research",

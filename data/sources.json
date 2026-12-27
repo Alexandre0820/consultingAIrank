@@ -280,7 +280,8 @@
       "可见日期优先于元数据日期：页面显示的发布日期与 datePublished / article:published_time 并存时取可见日期（凯捷、BCG X、EY 印度三例的元数据都晚于或早于可见日期数天）；正文写 today announced 却没有日期的页面不入池",
       "补录范围：只补 2026-11-01 及以后、有官方日期的漏检，更早的进观察池；补录条目在轮次文件里打 backfilled_round=<本期快照日>，rank.js 与首页基线剔除 backfilled_round 晚于 previous_updated_at 的事件",
       "补录前必须做 URL 精确断言 + 特征数字/人名检索：库内标题可能与页面标题不同（EY 2026 Work Reimagined 新闻稿在库内的标题是另一句，按 Work Reimagined 查标题为 0 命中）",
-      "官方新闻室/列表页直取清单（12-27 验证可用）：EY en_gl/en_us/en_in/en_uk 新闻室、KPMG 美国新闻与英国新闻稿页、PwC 全球新闻稿页（curl 403、Playwright 可读）、凯捷新闻稿归档（回溯到 10 月底）、Oliver Wyman /en/insights/、埃森哲新闻室根路径"
+      "官方新闻室/列表页直取清单（12-27 验证可用）：EY en_gl/en_us/en_in/en_uk 新闻室、KPMG 美国新闻与英国新闻稿页、PwC 全球新闻稿页（curl 403、Playwright 可读）、凯捷新闻稿归档（回溯到 10 月底）、Oliver Wyman /en/insights/、埃森哲新闻室根路径",
+      "栏目页链接和索引日期是同一类错误：条目的 URL 必须落到具体文章页或新闻稿，日期必须来自文章页可见日期或官方新闻稿；只拿到栏目页的条目标 partially_verified，后续轮次优先回补（12-27 复核：贝恩东南亚 CEO 指南 + 新加坡 AI 创新中心真实日期为 2025-11-18，库内按索引日重复记了两条；BCG 9 条栏目页链接经 bcg.com/search?q= 站内搜索 + 可见日期比对后回补）"
     ]
   },
   "miss_log": {
@@ -464,7 +465,7 @@
         "date": "2026-12-27",
         "missed": "存量数据质量：约 70 条 10–11 月事件的 URL 只是栏目页；贝恩东南亚 CEO 指南 + 新加坡 AI 创新中心重复记录（11-04、11-16）；凯捷多模型调查库内记为 11-18（官方新闻稿 11-12）",
         "root_cause": "早期轮次把来源链接写成栏目页；查重只按标题",
-        "fixed_by": "待办：回补正式文章 URL 并去重（涉及已发布期次，需确认后执行）"
+        "fixed_by": "12-27 用户复核后：贝恩重复记录已去重（保留条目更正为 2025-11-18 并回补新闻稿链接）、BCG 9 条链接已回补为文章页；其余公司约 59 条栏目页链接与凯捷多模型日期（官方新闻稿 11-12）仍待办"
       }
     ]
   },
@@ -542,7 +543,7 @@
       "官网 insights 列表页可用路径：L.E.K. /insights（分页）、FTI /insights、BCG /publications、Roland Berger publications（日期在正文中、大写月份）；Oliver Wyman /our-perspective.html 与 /insights.html 为 404，Kearney /insights 超时，Strategy&、Monitor 列表页无可核实新稿"
     ],
     "lessons_2026_12_27": [
-      "年末周 55 条查询得 1876 条（when:8d），去重 1684、窗口内 1159；约 150 条核验后入池 40 条（18 净新增、9/17 家 + 22 补录）——年末各公司发布明显放缓",
+      "年末周 55 条查询得 1876 条（when:8d），去重 1684、窗口内 1159；约 150 条核验后入池 42 条（20 净新增、9/17 家 + 22 补录；其中 2 条为当日复核后按用户意见补入的边界条目）——年末各公司发布明显放缓",
       "被重新索引的旧稿占本周候选的大头：EY en_it/en_pt/en_id 等国别站的 datePublished 是本地化日期（12-01、12-03、12-04），要改取 en_gl 页面的可见日期",
       "贸易媒体/新闻稿线的 site: 查询（consultancy.*、prnewswire、businesswire、reuters）噪音大且本周零产出，下期可降为月度或改为定向查询",
       "合作方官网线（openai、anthropic、nvidia、microsoft、google cloud、servicenow、salesforce、databricks、aws）本周只有 NVIDIA 新闻室一条命中，且是库内已有事件（EY×NVIDIA 12-01）；可缩到 nvidianews、anthropic、openai 三家",

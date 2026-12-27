@@ -70,11 +70,11 @@
       "title_en": "Schneider Electric and BCG join forces to accelerate AI-driven smart manufacturing in India",
       "summary": "Schneider Electric 与 BCG 于 2026-11-19 宣布合作，在印度推进 AI 驱动的智能制造与数字化工厂落地，多家行业媒体独立报道。",
       "summary_en": "Schneider Electric and BCG announced a partnership on Nov 19, 2026 to advance AI-led smart manufacturing in India, independently covered by multiple trade outlets.",
-      "url": "https://www.bcg.com/press",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/schneider-electric-bcg-join-hands-to-accelerate-ai-led-smart-manufacturing-in-india/135989543",
       "source_level": "media",
       "confidence": "high",
       "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
+      "verification_status": "verified",
       "event_score": 72,
       "dimension_tags": [
         "tech_partnership",
@@ -89,11 +89,11 @@
       "title_en": "BCG publishes 'CMOs Are Thinking Big with Agentic AI. They Should Be Thinking Even Bigger.'",
       "summary": "BCG 于 2026-11-20 发布 CMO agentic AI 专题：营销职能如何从试点走向 agentic 规模化。",
       "summary_en": "BCG published a CMO-focused agentic AI piece on Nov 20, 2026 on moving marketing from pilots to agentic scale.",
-      "url": "https://www.bcg.com/publications",
+      "url": "https://www.bcg.com/publications/2026/agentic-ai-reshaping-marketing-team",
       "source_level": "official",
       "confidence": "high",
       "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
+      "verification_status": "verified",
       "event_score": 68,
       "dimension_tags": [
         "thought_leadership",
@@ -108,11 +108,11 @@
       "title_en": "BCG: How the AI Compute Shortage Will Create Winners and Losers",
       "summary": "BCG 于 2026-11-20 发布 AI 算力短缺研究：算力约束如何重塑企业 AI 战略与竞争格局。",
       "summary_en": "BCG published research on Nov 20, 2026 on how the AI compute shortage reshapes enterprise AI strategy and competitive position.",
-      "url": "https://www.bcg.com/publications",
+      "url": "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
       "source_level": "official",
       "confidence": "high",
       "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
+      "verification_status": "verified",
       "event_score": 68,
       "dimension_tags": [
         "thought_leadership",
@@ -611,25 +611,6 @@
       "dimension_tags": [
         "thought_leadership",
         "client_value_proof"
-      ]
-    },
-    {
-      "company_id": "bain",
-      "date": "2026-11-16",
-      "type": "service_line",
-      "title": "Bain 发布东南亚 CEO 的 AI 转型指南，并在新加坡上线 AI Innovation Hub",
-      "title_en": "Bain releases Southeast Asia CEOs' guide to AI transformation and launches AI Innovation Hub in Singapore",
-      "summary": "Bain 于 2026-11-16 面向东南亚发布 CEO AI 转型指南，同时在新加坡上线 AI Innovation Hub——区域 AI 服务能力实体化（新加坡经济发展局渠道披露）。",
-      "summary_en": "Bain released a Southeast Asia CEO guide to AI transformation and launched an AI Innovation Hub in Singapore (Nov 16, 2026), disclosed via EDB.",
-      "url": "https://www.bain.com/about-us/news-press-releases/",
-      "source_level": "vendor_official",
-      "confidence": "medium",
-      "discovery_channel": "google_news_rss",
-      "verification_status": "partially_verified",
-      "event_score": 70,
-      "dimension_tags": [
-        "strategy_signal",
-        "organization"
       ]
     },
     {
