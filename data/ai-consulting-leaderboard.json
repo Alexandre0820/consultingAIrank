@@ -2,11 +2,11 @@
   "meta": {
     "title": "AI咨询行动榜 / AI Consulting Signal Index",
     "version": "standalone-mvp-0.2",
-    "previous_updated_at": "2026-12-13",
-    "updated_at": "2026-12-20",
+    "previous_updated_at": "2026-12-20",
+    "updated_at": "2026-12-27",
     "timezone": "Asia/Shanghai",
     "status": "MVP 数据集，不代表最终排名",
-    "method_note": "2026-12-20 期：周更（12-14 至 12-20，7 天）。对比基线取 2026-12-13：上期在 12-14 上午截稿，美国 12-14 当天发布的稿件上期未收，故本期窗口含 12-14 当天。沿用 v1.2 六通道：RSS 查询矩阵 60 条（17 家逐家 × 公司名/site: 双路 + 并购/人才/主题/合作方专项）共 2404 条；官方 RSS 直连（McKinsey 50 条 + Capgemini 10 条，pubDate 即权威日期）；官网域内检索；约 230 条候选文章页用无头浏览器逐条取 datePublished/元数据（剔除被重新索引的 9–11 月旧文）；L.E.K.、FTI、BCG、罗兰贝格官网 insights 页直取；贸易媒体与新闻稿线。本期入池 76 条（17 家中 14 家有可验证信号），分两类：① 12-14 至 12-18 净新增 72 条（其中 15 条为美国 12-14 当天、上期截稿后发布）；② 复核补录 4 条（计入分数，不进“本周净新增”列表）——毕马威×Anthropic 全球联盟（5-19，历史漏检）、L.E.K. 并购后整合 AI（11-12）、凯捷《AI 时代的卓越运营》（12-08）、毕马威法国 Groupe Hueber 案例（12-11）。重点：埃森哲 2027 财年一季度（营收 194.4 亿美元、本币 +5%，新签约 214.5 亿美元，32 笔 1 亿美元以上订单主要为 AI 与数据）与《2026 网络安全状况》（95% 部署先进 AI、仅 10% 具备完善安防）；毕马威×Anthropic 全球联盟（Claude 覆盖 27.6 万人）、《网络与技术风险调查》（仅 8% 为量子威胁做好准备）、FICCI–毕马威建筑业 AI 报告、三振毕马威信息安全披露 AI 平台；德勤印度 NVIDIA 驱动的数据中心数字孪生（含逾 1 亿卢比投入）、德勤×AMD 战略关系、收购 Thinktiv；安永×Workiva 联盟、ServiceNow EmployeeWorks 全球部署（预计三年省 5000 万美元）、爱尔兰 CEO 调查；普华永道《全球财富管理革命》（35% 投资者决策前先问 AI）；凯捷研究院《2027 工程与研发脉搏》（65% 预期高生产率收益、仅 9% 测得财务影响）；贝恩劳动力调查（仅 9% 全面重塑工作）；L.E.K. CFO 调查；麦肯锡 LLM 财务指标缺陷研究等 10 篇；BCG 存储芯片短缺、GCC AI Pulse。剔除：埃森哲收购日本 GSX 与加拿大 Indigo（非 AI 并购）、韩国媒体付费专题（安永韩荣/三一普华永道）、EY《Trust in Agentic AI》安塔拉通讯社二次分发（库内 12-03 已有）、KPMG 智能体控制新闻稿（库内 12-11 已有同一报告）、KPMG Digital Gateway 介绍页（5-19 联盟的二次发布节点）、Anthropic×埃森哲（9-18 已有）、凯捷 Top Tech Trends（12-03 已有）、McKinsey 两封邮件通讯、播客与活动页、约 25 条无日期的德勤案例/服务页（进观察池）、约 40 条被重新索引的旧文；负面的按既定规则不梳理。科尔尼、Strategy&、Monitor Deloitte 本期无可核实的新 AI 信号。评分口径不变：相对行动力指数（当期榜首=100）；锚点与权重不变。上期 12-14 快照不因本期补录而重述（已对外发布的期次保持不变，补录按真实日期记入本期）。库内累计 477 条，历史 24 期。",
+    "method_note": "2026-12-27 期：周更（12-21 至 12-27）。对比基线取 2026-12-20（上期截稿后没有 12-20 当天发布、需要补收的稿件）。沿用六通道：RSS 查询矩阵 55 条（17 家逐家 × 公司名/site: 双路 + 9 家合作方官网 + 8 条贸易媒体/新闻稿线 + 4 条专项）共 1876 条；官方 RSS 直连（McKinsey 50 条 + Capgemini 10 条）；官网新闻室/insights 列表页直取 13 个（EY 全球/美国/印度/英国、埃森哲、凯捷、KPMG 美国/英国、PwC 全球、德勤全球/美国/印度、Oliver Wyman、L.E.K.、FTI、罗兰贝格）；约 150 条候选文章页用无头浏览器或抓取工具逐条取 datePublished/元数据与正文。年末各公司发布放缓：本期入池 40 条，分两类：① 12-21 至 12-26 净新增 18 条（17 家中 9 家有可验证信号）——贝恩两篇（媒体消费调查：美国 18–24 岁拒绝接触 AI 生成内容的比例 43%→53%；电信业七项要务四项关乎 AI）、普华永道印度《2026 AI 就绪度与成熟度指数》（86% 在规模化、仅 13% 达最高成熟度）、PwC 中东劳动力调查、PwC 澳大利亚 AI 信任、安永印度应收账款智能体 AI、毕马威菲律宾医疗人力与印度“量子×前沿 AI”、埃森哲爱尔兰消费者调查（96% 用生成式 AI、仅 8% 信任智能体代购）、凯捷×ServiceNow 智能业务运营与“数字主权”、FTI×Visa《AI for Tourism》与 AI 节能白皮书、BCG X Forecast Cascade 与 Inverto 亚太原材料研究、麦肯锡三则（FT 报道内部 Token Optimizer；ANI 稿：57% 客户愿用第三方财务智能体、能源行业全球能力中心）。② 复核补录 22 条（11-05 至 12-18，均有官方日期；计入分数，不进“本周净新增”列表）——EY 6 条（美国 AI Pulse 第六期、电信业 2027 十大风险、印度 Techathon 7.0、数据与模型护城河、零售智能体电商、保险监管分歧）、麦肯锡 5 篇官方 RSS 稿（12-08 至 12-11）、凯捷 4 条（欧委会 AI 办公室联合体、Telia Sweden、银行 AI 成熟度基准、智能体服务台）、毕马威 3 条（91% 专有数据、智能体急停测试、董事会网络风险）、PwC 2 条（中东 AI 基础设施、工程与建筑业展望）、FTI 数据中心工期、奥纬汽车软件 AI。剔除（多为本周被重新索引的旧稿）：贝恩新加坡 AI 创新中心（EDB 页面为 2025-11-18）、EY-Parthenon OneEdge（库内 12-02）、施耐德×BCG（库内 11-19）、EY×NVIDIA（库内 12-01）、EY《智能体 AI 悖论》（库内 12-03）、EY Work Reimagined（库内 12-09）、BCG“AI 烧脑”（3 月）、埃森哲 Future of Work Trends 2026（PDF 属 FY27 Q1）、KPMG AI Threat Management（库内 11-13）、凯捷 12-10 网络安全新闻稿（库内已有同一报告）、普华永道 AI Jobs Barometer（库内 6 月）、年度图表合集与播客/活动/服务页。德勤、科尔尼、Strategy&、Monitor Deloitte、A&M、L.E.K.、罗兰贝格 8 家本期无可核实的新 AI 信号（A&M 官网 403 未能直取；科尔尼页面超时）；负面的按既定规则不梳理。评分口径不变：相对行动力指数（当期榜首=100）；锚点与权重不变。补录范围：2026-11-01 及以后、有官方日期的漏检，更早的只进观察池。上期 12-20 快照不因本期补录而重述。库内累计 517 条，历史 25 期。",
     "primary_question": "谁正在把 AI 从咨询叙事转化为真实的企业工作流、平台能力、交付资产和可证明客户价值？",
     "scoring_model_file": "SCORING_MODEL.md"
   },
@@ -196,6 +196,60 @@
         "brand_strength": 5
       },
       "events": [
+        {
+          "date": "2026-12-26",
+          "type": "research",
+          "title": "麦肯锡：57% 的客户会考虑第三方 AI 财务智能体，智能体电商将形成\"双前门\"",
+          "title_en": "McKinsey research on AI agents in consumer purchasing: 57% of customers would consider a third-party financial agent, and agentic commerce creates a 'dual front door'",
+          "summary": "据 ANI 2026-12-26 发布的稿件，麦肯锡新研究指出：57% 的客户表示如果银行不提供，会考虑使用第三方生成式 AI 财务智能体；生成式 AI 工具将更广泛地用于\"完成购买\"这一步，形成零售商自有 AI 工具与生成式 AI 平台并行的\"双前门\"。",
+          "summary_en": "ANI reports published on December 26, 2026 describe new McKinsey research on AI agents in the consumer decision journey: 57% of customers say they would consider using a third-party generative AI financial agent if their bank does not offer one, and McKinsey expects generative AI tools to be used more widely in completing purchases, creating a \"dual front door\" through retailers' own AI tools and gen AI platforms.",
+          "url": "https://www.livemint.com/technology/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey-11798278940484.html",
+          "source_level": "medium",
+          "confidence": "medium",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "partially_verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "type": "research",
+          "title": "麦肯锡 2026 年 12 月能源文集：油气公司的全球能力中心转向高价值工程与 AI 驱动的工作",
+          "title_en": "McKinsey's December 2026 energy compendium says oil and gas global capability centres are moving into high-value engineering and AI-driven work",
+          "summary": "据 ANI 2026-12-26 报道，麦肯锡 2026 年 12 月能源文集《Your road map for growth: For energy executives》指出：油气公司在印度、阿根廷、菲律宾的全球能力中心正从后台职能转向高价值工程、远程运营和 AI 驱动的工作（如地下建模、维护优化）。",
+          "summary_en": "ANI reported on December 26, 2026 on McKinsey's December 2026 energy compendium 'Your road map for growth: For energy executives': global capability centres of oil and gas companies in India, Argentina and the Philippines are moving beyond back-office functions into high-value engineering, remote operations and AI-driven work such as subsurface modelling and maintenance optimisation.",
+          "url": "https://www.indiagazette.com/news/279526173/oil-and-gas-gccs-in-india-moving-beyond-back-office-work-to-high-value-engineering-and-ai-report",
+          "source_level": "medium",
+          "confidence": "medium",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "partially_verified",
+          "event_score": 60,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "type": "organization",
+          "title": "麦肯锡：顾问 token 用量八个月增长约 30 倍，内部开发 Token Optimizer（FT 报道）",
+          "title_en": "FT reports McKinsey consultants' token use jumped about 30-fold in eight months, prompting an internal token optimizer",
+          "summary": "据金融时报 2026-12-23 报道，麦肯锡顾问的 token 用量从 1 月到 9 月增长约 30 倍、AI 支出约增 6 倍；公司开发了 Token Optimizer 并呼吁更审慎地使用 AI 工具，但未限制使用。",
+          "summary_en": "The Financial Times reported on December 23, 2026 that McKinsey consultants' token use rose about 30-fold between January and September 2026 and AI spending about sixfold, prompting the firm to build a token optimizer and urge more deliberate use of AI tools without capping access.",
+          "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+          "source_level": "medium",
+          "confidence": "medium",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "partially_verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "organization",
+            "delivery_production"
+          ]
+        },
         {
           "date": "2026-12-17",
           "type": "research",
@@ -448,6 +502,24 @@
           ]
         },
         {
+          "date": "2026-12-11",
+          "type": "research",
+          "title": "麦肯锡发布《The more AI can do, the more purpose matters》",
+          "title_en": "McKinsey publishes 'The more AI can do, the more purpose matters'",
+          "summary": "据麦肯锡官方 RSS，麦肯锡于 2026-12-11 发布《The more AI can do, the more purpose matters》：AI 拓展了可能性，但由人决定哪些值得追求；当人的工作更多是判断时，使命感帮助员工做出与组织目标一致的选择。",
+          "summary_en": "McKinsey published 'The more AI can do, the more purpose matters' on December 11, 2026: AI expands possibilities, but people determine which ones are worth pursuing, and as human work becomes more about judgment, purpose helps employees make choices aligned with the organization's goals. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
           "date": "2026-12-10",
           "type": "research",
           "title": "麦肯锡 MGI：AI 的商业价值与颠覆",
@@ -464,6 +536,80 @@
             "proprietary_assets",
             "thought_leadership"
           ]
+        },
+        {
+          "date": "2026-12-10",
+          "type": "research",
+          "title": "麦肯锡发布《The future of marketing: Unlocking enterprise growth with AI》",
+          "title_en": "McKinsey publishes 'The future of marketing: Unlocking enterprise growth with AI'",
+          "summary": "据麦肯锡官方 RSS，麦肯锡于 2026-12-10 发布《The future of marketing: Unlocking enterprise growth with AI》：CEO 期望营销带来可衡量的增长，CMO 可把智能体 AI 变成真正的增长引擎，但成功需要重新设计组织，而不只是采用工具。",
+          "summary_en": "McKinsey published 'The future of marketing: Unlocking enterprise growth with AI' on December 10, 2026: CEOs expect measurable growth from marketing, and CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "thought_leadership",
+            "strategy_signal"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
+          "date": "2026-12-10",
+          "type": "research",
+          "title": "麦肯锡发布《Why OpenAI's chief economist is bullish on humans》",
+          "title_en": "McKinsey publishes 'Why OpenAI's chief economist is bullish on humans'",
+          "summary": "据麦肯锡官方 RSS，麦肯锡于 2026-12-10 发布《Why OpenAI's chief economist is bullish on humans》：Ronnie Chatterji 解释为何一些 AI 项目成功、另一些失败，以及人的判断为何是把 AI 投入转化为增长的关键。",
+          "summary_en": "McKinsey published 'Why OpenAI's chief economist is bullish on humans' on December 10, 2026: Ronnie Chatterji explains why some AI projects succeed and others fail, and why human judgment is vital to converting AI investment into growth. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
+          "date": "2026-12-09",
+          "type": "research",
+          "title": "麦肯锡发布《The next phase of AI infrastructure》",
+          "title_en": "McKinsey publishes 'The next phase of AI infrastructure'",
+          "summary": "据麦肯锡官方 RSS，麦肯锡于 2026-12-09 发布《The next phase of AI infrastructure》：Vertiv CEO Giordano Albertazzi 谈集成、效率、规模与速度将如何定义未来十年的数据中心。",
+          "summary_en": "McKinsey published 'The next phase of AI infrastructure' on December 9, 2026: Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
+          "date": "2026-12-08",
+          "type": "research",
+          "title": "麦肯锡发布《Where physical and digital AI meet: A talk with Trimble CEO Rob Painter》",
+          "title_en": "McKinsey publishes 'Where physical and digital AI meet: A talk with Trimble CEO Rob Painter'",
+          "summary": "据麦肯锡官方 RSS，麦肯锡于 2026-12-08 发布与 Trimble CEO Rob Painter 的访谈：回顾公司从 GPS 先驱到建筑科技领导者的演进，以及 AI 如何改变建成环境的设计与建造方式。（本期复核补录，保留原始日期。）",
+          "summary_en": "McKinsey published 'Where physical and digital AI meet: A talk with Trimble CEO Rob Painter' on December 8, 2026: the leader reflects on his company's evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-12-07",
@@ -1282,6 +1428,42 @@
         "brand_strength": 5
       },
       "events": [
+        {
+          "date": "2026-12-21",
+          "type": "platform",
+          "title": "BCG X 发布《Scaling Planning Analysis Without Repeated LLM Reasoning》，介绍 End-to-End Plan 的 Forecast Cascade 模块",
+          "title_en": "BCG X publishes 'Scaling Planning Analysis Without Repeated LLM Reasoning' on Forecast Cascade, a core module of End-to-End Plan by BCG X",
+          "summary": "2026-12-21，BCG X 发布博客（作者 Fizi Yadav、Dustin Burke、Silvio Palumbo），介绍 End-to-End Plan by BCG X 的核心模块 Forecast Cascade：规划者用生成式 AI 通过对话建立分析，软件随后保留计算逻辑并在数据变化时自动重跑，形成可复用的简报，减少重复的大模型推理。",
+          "summary_en": "On December 21, 2026 BCG X published a blog post by Fizi Yadav, Dustin Burke and Silvio Palumbo on Forecast Cascade, a core module of End-to-End Plan by BCG X: planners develop an analysis through conversation with generative AI, and the software then preserves the calculations and reruns them as data changes, creating reusable briefs that cut repeated language-model inference in integrated planning.",
+          "url": "https://www.bcg.com/x/the-multiplier/cut-llm-costs-ai-planning-analysis",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "proprietary_assets",
+            "delivery_production"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "type": "research",
+          "title": "BCG 旗下 Inverto 发布 2026 原材料研究亚太结果：五分之一的亚太公司在整个原材料采购流程中使用 AI",
+          "title_en": "Inverto (BCG) releases Asia Pacific results of its 2026 Raw Materials Study: one in five companies uses AI across the entire raw-material buying process",
+          "summary": "2026-12-21，BCG 旗下采购与供应链咨询公司 Inverto 发布《2026 原材料研究》亚太结果（调查 354 名董事总经理、董事会成员和采购决策者，其中亚太 76 名）：91% 的亚太公司表示地缘政治对供应链有中等或强烈影响，94% 预计原材料成本上升，五分之一的公司在整个原材料采购流程中使用 AI，为欧洲的五倍。",
+          "summary_en": "On December 21, 2026 Inverto, the procurement and supply chain consultancy that is part of Boston Consulting Group, released Asia Pacific results of its 2026 Raw Materials Study (354 managing directors, board members and procurement decision makers, 76 of them in APAC): 91% of APAC companies report a moderate or strong impact from geopolitics on their supply chains, 94% expect rising raw material costs, and one in five uses AI across its entire raw material buying process, five times the rate in Europe.",
+          "url": "https://www.plataformamedia.com/en/2026/12/21/media-outreach-508818/",
+          "source_level": "official_press_release",
+          "confidence": "high",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "industry_coverage",
+            "thought_leadership"
+          ]
+        },
         {
           "date": "2026-12-18",
           "type": "research",
@@ -2269,6 +2451,42 @@
         "brand_strength": 5
       },
       "events": [
+        {
+          "date": "2026-12-21",
+          "type": "research",
+          "title": "贝恩《You Can Trust Us: Established Media's Edge in the AI Age》：美国 18–24 岁人群拒绝接触 AI 生成内容的比例从 43% 升至 53%",
+          "title_en": "Bain publishes 'You Can Trust Us: Established Media's Edge in the AI Age': refusal to engage with AI-generated content rose from 43% to 53% among 18- to 24-year-olds",
+          "summary": "贝恩于 2026-12-21 发布《You Can Trust Us: Established Media's Edge in the AI Age》（作者 Nicole Magoon、Laurent Colombani、Daniel Hong），基于 2026 年 6 月贝恩媒体消费调查（美国、英国各 1,000 人）：美国 18–24 岁人群对 AI 生成内容\"完全拒绝接触\"的比例从 43% 升至 53%，约一半美英消费者对完全由 AI 生成的内容兴趣更低，50% 的美国消费者会在创作核心环节使用 AI 时\"惩罚\"创作者。",
+          "summary_en": "Bain published 'You Can Trust Us: Established Media's Edge in the AI Age' on December 21, 2026 (Nicole Magoon, Laurent Colombani, Daniel Hong), drawing on the Bain Media Consumption Survey of June 2026 (US n=1,000, UK n=1,000): outright refusal to engage with AI-generated content rose from 43% to 53% among US 18- to 24-year-olds year over year, about half of US and UK consumers are less interested in content that was fully generated by AI, and 50% of US consumers penalize creators for using AI on tasks seen as core to creation.",
+          "url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "web_fetch_official_page",
+          "verification_status": "verified",
+          "event_score": 72,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "type": "research",
+          "title": "贝恩《For Telcos, Being Good at Tech Is No Longer Enough》：七项要务中四项关乎 AI",
+          "title_en": "Bain publishes 'For Telcos, Being Good at Tech Is No Longer Enough': four of seven priorities concern AI, from agentic architecture to token economics",
+          "summary": "贝恩于 2026-12-21 发布《For Telcos, Being Good at Tech Is No Longer Enough》：技术投入最聚焦的电信运营商持续跑赢同行；文章提出的七项要务中有四项直接关乎 AI，包括智能体 AI 架构、自治网络、软件开发与 IT 运维中的 AI、AI token 经济性，并建议为 AI 支出指定唯一负责人、按资本支出管理。",
+          "summary_en": "Bain published 'For Telcos, Being Good at Tech Is No Longer Enough' on December 21, 2026: the most technology-focused telcos consistently outperform peers, and four of the seven priorities it identifies concern AI directly, including agentic AI architecture, autonomous networks, AI in software development and IT operations, and AI token economics, with leaders giving AI spending a single named owner and treating it like capital spending.",
+          "url": "https://www.bain.com/insights/for-telcos-being-good-at-tech-is-no-longer-enough/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "web_fetch_official_page",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "industry_coverage",
+            "thought_leadership"
+          ]
+        },
         {
           "date": "2026-12-17",
           "type": "research",
@@ -3464,6 +3682,25 @@
             "industry_coverage",
             "thought_leadership"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "type": "research",
+          "title": "奥纬发布《The next automotive tech opportunity is hiding in plain view》：AI 驱动的汽车软件投资逻辑",
+          "title_en": "Oliver Wyman publishes 'The next automotive tech opportunity is hiding in plain view', the investment case for AI-inspired automotive software",
+          "summary": "奥纬于 2026-12-17 发布《The next automotive tech opportunity is hiding in plain view》：AI 正把汽车零售与服务中分散的系统连接起来，最值得关注的投资机会是嵌入购车、金融、保险、售后等关键工作流的平台；四分之三的高管预计 AI 将重塑业务，56% 预计生成式 AI 将在未来几年产生影响。",
+          "summary_en": "Oliver Wyman published 'The next automotive tech opportunity is hiding in plain view' on December 17, 2026: AI is connecting fragmented systems across retail and service, and the biggest opportunities may lie with platforms embedded in mission-critical workflows behind buying, financing, insuring and servicing vehicles; three-quarters of executives expect AI to reshape business and 56% expect generative AI impact within the next few years. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.oliverwyman.com/en/insights/ai-automotive-technology-investment/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-11-27",
@@ -4836,6 +5073,60 @@
       },
       "events": [
         {
+          "date": "2026-12-24",
+          "type": "research",
+          "title": "普华永道中东《劳动力希望与担忧调查》：中东劳动者在 AI 采用与技能发展上领先全球同行",
+          "title_en": "PwC Middle East Workforce Hopes and Fears Survey: regional workers outpace global peers in AI adoption and skills development",
+          "summary": "据 Consultancy Middle East 2026-12-24 报道，普华永道最新一期《中东劳动力希望与担忧调查》（访问沙特、阿联酋、卡塔尔、埃及近 1,400 名劳动者，并与全球 49,000 多名劳动者对比）显示：中东劳动者在 AI 采用与技能发展上领先全球同行，普华永道将其归因于该地区多年来对数字基础设施、国家 AI 战略和人力资本的投入。",
+          "summary_en": "Consultancy Middle East reported on December 24, 2026 on PwC's latest Middle East Workforce Hopes and Fears Survey, which draws on responses from nearly 1,400 workers across Saudi Arabia, the UAE, Qatar and Egypt and benchmarks them against more than 49,000 workers globally: Middle East workers are outpacing global peers in AI adoption and skills development, which PwC attributes to years of regional investment in digital infrastructure, national AI strategies and human capital.",
+          "url": "https://www.consultancy-me.com/news/15175/middle-east-workforce-outpaces-global-peers-in-ai-adoption-and-skills-development",
+          "source_level": "medium",
+          "confidence": "medium",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "partially_verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "type": "research",
+          "title": "普华永道印度《2026 AI 就绪度与成熟度指数》：86% 的企业在规模化应用 AI，仅 13% 达到最高成熟度",
+          "title_en": "PwC India's AI Readiness and Maturity Index 2026: 86% of enterprises are scaling AI, but only 13% have achieved advanced maturity",
+          "summary": "2026-12-22，普华永道印度在孟买发布《2026 AI 就绪度与成熟度指数》（调查五大行业组的 230 家企业）：86% 的企业在规模化应用 AI、76% 已开始看到回报，但只有 13% 达到最高成熟度、仅 40% 能把过半试点推向生产；印度整体 AI 成熟度得分为 67.9/100，全球能力中心（74.8）领先本土企业（64.9）。",
+          "summary_en": "PwC India released its AI Readiness and Maturity Index 2026 in Mumbai on December 22, 2026, based on a survey of 230 enterprises across five major industry groups: 86% are scaling AI and 76% have started realising returns, but only 13% have reached the highest maturity level and only 40% move more than half of their pilots into production; India's overall AI maturity score is 67.9 out of 100, with global capability centres at 74.8 ahead of domestic enterprises at 64.9.",
+          "url": "https://www.pwc.in/press-releases/2026/86--of-indian-enterprises-surveyed-are-scaling-ai--but-only-13--.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 72,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "type": "governance",
+          "title": "普华永道澳大利亚：近期网络事件让 AI 信任成为焦点",
+          "title_en": "PwC Australia says recent cyber incidents sharpen the focus on AI trust as digital risks evolve",
+          "summary": "2026-12-21，普华永道澳大利亚表示，近期网络安全事件让\"AI 信任\"成为焦点：AI 在提高威胁速度与复杂度的同时，也提供新的防御手段。其《2027 全球数字信任洞察》显示，48% 的澳大利亚组织认为 AI 技术的可靠性与成熟度是放开智能体权限的主要障碍，47% 担忧问责、可解释性与责任归属。",
+          "summary_en": "On December 21, 2026 PwC Australia said building trust in AI will be critical as AI increases the sophistication and speed of cyber threats, citing PwC's 2027 Global Digital Trust Insights: 48% of Australian organisations see the reliability and maturity of AI technology as a leading barrier to giving AI agents greater autonomy and 47% cite concerns about accountability, explainability and liability.",
+          "url": "https://www.pwc.com.au/media/2026/recent-cyber-incidents-in-australia-sharpen-focus-on-AI-trust-as-digital-risks-evolve.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 58,
+          "dimension_tags": [
+            "governance_risk",
+            "thought_leadership"
+          ]
+        },
+        {
           "date": "2026-12-17",
           "type": "research",
           "title": "普华永道《资产管理基础设施》调查：67% 的资产管理机构优先投资 AI 基础设施，仅 37% 优先更换核心系统",
@@ -4978,6 +5269,25 @@
             "thought_leadership",
             "industry_coverage"
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "type": "research",
+          "title": "普华永道发布《Building the Middle East's AI infrastructure advantage》",
+          "title_en": "PwC publishes 'Building the Middle East's AI infrastructure advantage', regional insights from its Global Data Centre Outlook 2026-50",
+          "summary": "普华永道于 2026-12-14 发布《Building the Middle East's AI infrastructure advantage》（《全球数据中心展望 2026–50》的区域洞察）：中东正成为全球 AI 基础设施枢纽，预计到 2050 年累计吸引 1.1 万亿美元数据中心投资；全球数据中心资本支出在基准情景下到 2050 年累计达 31.6 万亿美元。",
+          "summary_en": "PwC published 'Building the Middle East's AI infrastructure advantage' on December 14, 2026, with regional insights from PwC's Global Data Centre Outlook 2026-50: the Middle East is emerging as a global AI infrastructure hub with US$1.1tn in cumulative data centre investment projected through 2050, within global data centre capex of US$31.6tn cumulatively through 2050 under the central scenario. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.pwc.com/m1/en/publications/building-the-middle-easts-ai-infrastructure-advantage.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-12-10",
@@ -5284,6 +5594,25 @@
             "thought_leadership",
             "strategy_signal"
           ]
+        },
+        {
+          "date": "2026-11-06",
+          "type": "research",
+          "title": "普华永道《2026 全球工程与建筑业展望》：AI 基础设施带动的数据中心建设到 2050 年将为建筑业带来 3.2 万亿美元",
+          "title_en": "PwC's 2026 Global Engineering and Construction Sector Outlook: US$3.2 trillion to flow to construction from the data centre roll-out linked to AI infrastructure",
+          "summary": "普华永道于 2026-11-06 在伦敦发布《2026 全球工程与建筑业展望》（调查全球 377 名工程与建筑高管）：与 AI 基础设施 rollout 相关的数据中心建设预计到 2050 年为建筑业带来 3.2 万亿美元；预计从数据中心业务获得收入的高管比例五年内上升约 20%，海合会地区年均支出增幅预计最大（75%）。",
+          "summary_en": "PwC launched its 2026 Global Engineering and Construction Sector Outlook in London on November 6, 2026 (survey of 377 engineering and construction executives worldwide): data centre construction linked to the AI infrastructure roll-out is expected to see US$3.2 trillion flow to the construction sector through to 2050, the share of executives expecting to earn revenue from data centre work rises by about 20% over five years, and the GCC region sees the biggest projected rise in annual average spending (75%). Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/global-engineering-construction-outlook.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_newsroom_listing",
+          "verification_status": "verified",
+          "event_score": 60,
+          "dimension_tags": [
+            "industry_coverage",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-11-03",
@@ -5688,6 +6017,24 @@
       },
       "events": [
         {
+          "date": "2026-12-22",
+          "type": "research",
+          "title": "安永印度发布《AI in accounts receivable》：全球能力中心用智能体 AI 做出现金决策",
+          "title_en": "EY India publishes 'AI in accounts receivable: Turning insights into smarter cash decisions' on agentic AI for global capability centres",
+          "summary": "2026-12-22，安永印度发布《AI in accounts receivable: Turning insights into smarter cash decisions》（作者为业务咨询合伙人 Manikandan Balasubramanian）：全球能力中心可借助 AI 提前识别付款风险、分析成因并在现金流延迟前采取行动，由智能体 AI 决定催收、争议与入账环节的下一步，并以打通的数据、明确的流程归属和治理实现\"受控的自治\"。",
+          "summary_en": "EY India published 'AI in accounts receivable: Turning insights into smarter cash decisions' on December 22, 2026 (Manikandan Balasubramanian, Partner, Business Consulting): global capability centres can use AI to identify predictive payment risk, understand its cause and act before cash flow is delayed, with agentic AI determining the next action across collections, disputes and cash application, supported by connected data, clear process ownership and governance for controlled autonomy.",
+          "url": "https://www.ey.com/en_in/insights/ai/ai-in-accounts-receivable-turning-insights-into-smarter-cash-decisions",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "delivery_production",
+            "thought_leadership"
+          ]
+        },
+        {
           "date": "2026-12-18",
           "type": "research",
           "title": "安永印度：失控的 AI 智能体——为何护栏正变得至关重要",
@@ -5850,6 +6197,44 @@
           ]
         },
         {
+          "date": "2026-12-09",
+          "type": "research",
+          "title": "安永发布《Top 10 Risks in Telecommunications 2027》：AI 驱动的网络威胁位居风险榜首",
+          "title_en": "EY releases 'Top 10 Risks in Telecommunications 2027': AI-driven cyber threats top the risk radar",
+          "summary": "安永于 2026-12-09 在伦敦发布《Top 10 Risks in Telecommunications 2027》：隐私、安全与信任继续位居第一，人才、技能与文化升至第二（58% 的电信企业 CEO 优先考虑让员工转向更高价值的工作），衡量 AI 回报首次进入榜单列第五（87% 的电信企业 CEO 呼吁用更有意义的指标跟踪 AI 的成本、效率与价值），58% 预计低轨卫星将冲击而非补充地面网络。",
+          "summary_en": "EY released its report 'Top 10 Risks in Telecommunications 2027' in London on December 9, 2026: privacy, security and trust retains the No. 1 position, talent, skills and culture management rises to second place with 58% prioritizing refocusing the workforce on higher-value activities, measuring AI returns enters the ranking at No. 5 with 87% of telco CEOs calling for more meaningful metrics to track AI costs, efficiency and value, and 58% of telco CEOs expect LEO satellite to disrupt rather than complement terrestrial connectivity. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ai-driven-cyber-threats-top-2027-telecoms-risk-radar-as-operators-rethink-talent-and-technology-returns",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_newsroom_listing",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "governance_risk",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
+          "date": "2026-12-09",
+          "type": "organization",
+          "title": "安永印度启动第七届 Techathon（'AI for a Billion Voices'），让学生用语音优先的 AI 解决印度多语言需求",
+          "title_en": "EY India launches the seventh edition of Techathon, 'AI for a Billion Voices', challenging students to build voice-first AI solutions for India",
+          "summary": "安永印度于 2026-12-09 在班加罗尔启动第七届校园创新挑战赛 Techathon 7.0，主题\"AI for a Billion Voices\"：参赛大学生需开发适配印度多种语言、口音和混合对话的实用 AI 方案；前六届累计吸引超过 50 万名学生，2027-01-15 前报名，三个赛道各约 50 支队伍入围。",
+          "summary_en": "EY announced the launch of the seventh edition of its flagship campus innovation challenge, Techathon 7.0, in Bengaluru on December 9, 2026, themed 'AI for a Billion Voices': college students will develop practical AI solutions that work across India's diverse languages, accents and code-mixed conversations; the past six editions engaged more than 500,000 students, registration closes on 15 January 2027 and up to 150 teams will be shortlisted across three challenge categories. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.ey.com/en_in/newsroom/2026/12/ey-launches-techathon-7-challenging-students-to-build-voice-first-ai-solutions-for-india",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_newsroom_listing",
+          "verification_status": "verified",
+          "event_score": 60,
+          "dimension_tags": [
+            "organization",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
           "date": "2026-12-08",
           "type": "research",
           "title": "安永澳洲调查：企业把重大决策交给 AI 智能体，但三分之一无法立即叫停",
@@ -5866,6 +6251,44 @@
             "governance_risk",
             "proprietary_assets"
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "type": "research",
+          "title": "安永美国第六期 AI Pulse 调查：C-suite 优先考虑 AI 信任与数据控制，而非部署速度",
+          "title_en": "EY US AI Pulse Survey, sixth wave: C-suites prioritize AI trust and data control over deployment speed",
+          "summary": "安永美国于 2026-12-08 发布第六期 AI Pulse 调查（访问 10 个行业的 504 名副总裁及以上美国决策者）：在选择 AI 模型策略时，高管更看重安全与合规（69% 对速度 31%）、数据控制（64% 对部署速度 36%；62% 对总拥有成本 38%）、可审计性（60% 对低维护成本 40%）和供应商独立性（59%），宁愿接受更高的维护成本和更慢的上线。",
+          "summary_en": "EY US released the sixth wave of its AI Pulse Survey on December 8, 2026 (504 US-based decision-makers, senior vice presidents and above, across 10 major industries): when deciding their AI model strategy, senior leaders prioritize security and compliance (69%) over time-to-market (31%), data control (64%) over deployment speed (36%) and (62%) over total cost of ownership (38%), auditability (60%) over low-maintenance overhead (40%) and vendor independence (59%), willingly accepting higher maintenance overhead and setup delays. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.ey.com/en_us/newsroom/2026/12/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_newsroom_listing",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "governance_risk",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "research",
+          "title": "安永发布《The data and model moat: why AI advantage is moving beyond model access》",
+          "title_en": "EY publishes 'The data and model moat: why AI advantage is moving beyond model access'",
+          "summary": "安永于 2026-12-04 发布技术领导者指南《The data and model moat: why AI advantage is moving beyond model access》（基于对 1,500 名技术高管的调研）：随着模型获取日益普遍，模型本身不再是差异化因素，企业需依靠受治理的专有数据、可信的外部数据和灵活的模型策略建立持久优势。",
+          "summary_en": "EY published the enterprise solution guide 'The data and model moat: why AI advantage is moving beyond model access' on December 4, 2026, drawing on research with 1,500 technology executives: as access to models becomes widespread the models themselves become less of a differentiator, and organizations can build lasting AI advantage through governed proprietary data, trusted external data and flexible model strategies. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.ey.com/en_gl/technical/enterprise-solution-guides-technology-leaders/the-data-and-model-moat-why-ai-advantage-is-moving-beyond-model-access",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 68,
+          "dimension_tags": [
+            "thought_leadership",
+            "strategy_signal"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-12-03",
@@ -5979,6 +6402,25 @@
           ]
         },
         {
+          "date": "2026-12-01",
+          "type": "research",
+          "title": "安永发布《Why retailers should prepare for agentic commerce before betting on it》",
+          "title_en": "EY publishes 'Why retailers should prepare for agentic commerce before betting on it'",
+          "summary": "安永于 2026-12-01 发布《Why retailers should prepare for agentic commerce before betting on it》：EY CEO 展望调查中 76% 的零售业受访者表示正在为消费者把购买交给 AI 智能体的智能体电商浪潮做准备，80% 计划 2026 年增加 AI 投资；但完全自主的购买尚未到来，零售商应先打好基础、把大额押注留给明确的市场信号。",
+          "summary_en": "EY published 'Why retailers should prepare for agentic commerce before betting on it' on December 1, 2026: 76% of retail respondents to the EY CEO Outlook survey agreed they were preparing for a wave of agentic commerce where consumers delegate buying to AI agents and 80% planned to increase their AI investments in 2026, yet few consumers or retailers are willing to grant AI full autonomy in buying, so retailers should build foundations today and save big bets for clear market triggers. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.ey.com/en_gl/insights/retail/why-retailers-should-prepare-for-agentic-commerce-before-betting",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
           "date": "2026-11-19",
           "type": "organization",
           "title": "EY US 设立 Assurance Forward Deployed Engineers：把 AI 工程师嵌进审计一线",
@@ -6085,6 +6527,25 @@
             "thought_leadership",
             "industry_coverage"
           ]
+        },
+        {
+          "date": "2026-11-11",
+          "type": "research",
+          "title": "安永发布《How can insurers scale AI when regulations diverge》",
+          "title_en": "EY publishes 'How can insurers scale AI when regulations diverge'",
+          "summary": "安永于 2026-11-11 发布《How can insurers scale AI when regulations diverge》（作者 Eugène Goyne、Jonathan Zhao）：AI 正影响保险的定价、渠道、建议与理赔，而各市场的监管与督导要求不同，使这些决策的落地方式各异；基于 EY IIF 全球保险风险管理调查的分析显示，公司正在调整治理与风险框架，从试点走向核心运营。",
+          "summary_en": "EY published 'How can insurers scale AI when regulations diverge' on November 11, 2026 (Eugène Goyne, Jonathan Zhao): AI is increasingly influencing pricing, distribution, advice and claims outcomes, and regulatory and supervisory differences change how those decisions are applied across markets; analysis in the EY IIF global insurance risk management survey shows firms adapting governance and risk frameworks as the shift moves from pilots to core operations. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.ey.com/en_gl/insights/insurance/how-can-insurers-scale-ai-when-regulations-diverge",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "governance_risk",
+            "industry_coverage"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-11-03",
@@ -6360,6 +6821,42 @@
       },
       "events": [
         {
+          "date": "2026-12-21",
+          "type": "research",
+          "title": "毕马威发布《Advancing Healthcare Workforce Productivity Through AI-Enabled Solutions》",
+          "title_en": "KPMG publishes 'Advancing Healthcare Workforce Productivity Through AI-Enabled Solutions'",
+          "summary": "2026-12-21，毕马威菲律宾发布《Advancing Healthcare Workforce Productivity Through AI-Enabled Solutions》（承接毕马威《Closing the Healthcare Workforce Gap》报告）：临床人员短缺、行政负担和职业倦怠使\"人力\"成为医疗绩效的决定性瓶颈；智能体 AI、自动化与智能工作流可释放临床产能、减轻行政负担，但前提是全员范围的人力转型，而非零散的数字化项目。",
+          "summary_en": "On December 21, 2026 KPMG in the Philippines published 'Advancing Healthcare Workforce Productivity Through AI-Enabled Solutions', building on KPMG's Closing the Healthcare Workforce Gap report: with clinician shortages, administrative burden and burnout making workforce the defining constraint on healthcare performance, agentic AI, automation and intelligent workflows can release clinical capacity and reduce administrative workload, but only through enterprise-wide workforce transformation rather than isolated digital initiatives.",
+          "url": "https://kpmg.com/ph/en/insights/2026/12/advancing-healthcare-workforce-productivity-through-ai-enabled-solutions.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "industry_coverage",
+            "thought_leadership"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "type": "research",
+          "title": "毕马威印度发布报告《Quantum meets frontier AI: Building cryptographic resilience cannot wait》",
+          "title_en": "KPMG in India publishes 'Quantum meets frontier AI: Building cryptographic resilience cannot wait'",
+          "summary": "2026-12-21，毕马威印度发布报告《Quantum meets frontier AI: Building cryptographic resilience cannot wait》：前沿 AI 的进展可能压缩组织完成密码现代化、应对后量子风险的时间窗口；建议盘点密码使用位置、优先保护需长期保密的系统与数据、为迁移的每个阶段明确责任人，并参照 CERT-In 指引及 SEBI、RBI 的时间表。",
+          "summary_en": "On December 21, 2026 KPMG in India published the report 'Quantum meets frontier AI: Building cryptographic resilience cannot wait', arguing that advances in frontier AI may shorten the time organisations have to modernise cryptography and prepare for post-quantum risks, and urging them to inventory where cryptography is used, prioritise systems and data that must stay confidential for years, and assign clear ownership for each phase of migration, in line with CERT-In guidance and SEBI and RBI milestones.",
+          "url": "https://kpmg.com/in/en/insights/2026/12/quantum-meets-frontier-ai-building-cryptographic-resilience-cannot-wait.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "governance_risk",
+            "thought_leadership"
+          ]
+        },
+        {
           "date": "2026-12-18",
           "type": "client_proof",
           "title": "毕马威英国与 Milton Keynes College Group 合建数据与 AI 伦理课程",
@@ -6412,6 +6909,25 @@
             "capital_ma",
             "thought_leadership"
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "type": "research",
+          "title": "毕马威美国发布《AI has changed the game for cybersecurity》：董事会应了解的 AI 网络风险",
+          "title_en": "KPMG US publishes 'AI has changed the game for cybersecurity': what boards should understand about AI's impact on cyber risks",
+          "summary": "毕马威美国于 2026-12-18 发布董事会文章《AI has changed the game for cybersecurity》（原刊于 NACD Directorship Magazine）：AI 既带来新的漏洞和更复杂的攻击，也提供更强的防御工具；提出董事会需关注的四项挑战——按可利用性排列漏洞优先级、用 AI 与自动化加强防御、把安全嵌入 AI 开发、管理加剧的第三方风险。",
+          "summary_en": "KPMG US published the board article 'AI has changed the game for cybersecurity' on December 18, 2026 (originally in NACD Directorship Magazine): AI is transforming the cybersecurity landscape, creating new vulnerabilities and enabling more sophisticated attacks while also providing powerful defensive tools, and it highlights four oversight challenges: prioritizing vulnerabilities based on exploitability, using AI and automation to strengthen cyber defenses, embedding security into AI development, and managing heightened third-party risks. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://kpmg.com/us/en/board-leadership/articles/2027/ai-cybersecurity-transformation.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 60,
+          "dimension_tags": [
+            "governance_risk",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-12-17",
@@ -6539,6 +7055,25 @@
             "industry_coverage",
             "thought_leadership"
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "type": "research",
+          "title": "毕马威美国《Realizing AI Value: Governance and Assurance》：使用 AI 智能体的上市公司中，不到一半测试过能否叫停",
+          "title_en": "KPMG US 'Realizing AI Value: Governance and Assurance': fewer than half of public companies using AI agents have tested whether they can stop them",
+          "summary": "毕马威美国于 2026-12-14 发布报告《Realizing AI Value: Governance and Assurance》（访问 300 名年收入超 10 亿美元的美国上市公司的 AI 决策者）：48% 已在使用智能体或自治 AI；60% 有信心能叫停越界的智能体，但只有 45% 做过测试，仅三分之一完整记录智能体的活动。",
+          "summary_en": "KPMG US released the report 'Realizing AI Value: Governance and Assurance' on December 14, 2026, based on a survey of 300 AI decision-makers at US public companies with more than $1 billion in annual revenue: 48% use agentic or autonomous AI, 60% are confident they could stop an agent acting outside its boundaries but only 45% have put that to the test, and just one-third keep complete records of agent activity. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_newsroom_listing",
+          "verification_status": "verified",
+          "event_score": 70,
+          "dimension_tags": [
+            "governance_risk",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-12-11",
@@ -6718,6 +7253,25 @@
             "thought_leadership",
             "industry_coverage"
           ]
+        },
+        {
+          "date": "2026-11-19",
+          "type": "research",
+          "title": "毕马威调查（150 名科技交易人士）：91% 认为专有数据比领先 AI 模型的使用权对软件价值更重要",
+          "title_en": "KPMG survey of 150 technology dealmakers: 91% say proprietary data matters more to software value than access to a leading AI model",
+          "summary": "毕马威美国于 2026-11-19 发布针对 150 名科技交易人士的调查：91% 认为专有数据和客户情境对软件价值的重要性超过领先 AI 模型的使用权，81% 已因 AI 相关的防御性或颠覆担忧对某项软件资产采取行动（48% 下调估值或出售，40% 上调估值或加投），66% 愿为 AI 原生或拥有专有数据的软件公司支付 10% 以上溢价。",
+          "summary_en": "KPMG released research on November 19, 2026 from a new survey of 150 technology dealmakers: 91% say proprietary data and customer context matter more to software value than access to a leading AI model, 81% have already taken action on a software asset because of AI-related defensibility or disruption concerns (48% lowered a valuation or sold, 40% raised a valuation or invested more), and 66% are willing to pay a premium of more than 10% for an AI-native or proprietary-data software company. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://kpmg.com/us/en/media/news/kpmg-survey-proprietary-data-matters-more-to-software-value-than-access-to-a-leading-ai-model.html",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_newsroom_listing",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "capital_ma",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-11-19",
@@ -7101,6 +7655,24 @@
         "brand_strength": 5
       },
       "events": [
+        {
+          "date": "2026-12-23",
+          "type": "research",
+          "title": "埃森哲爱尔兰消费者调查：96% 在个人生活中使用生成式 AI，但仅 8% 会完全信任 AI 智能体代为购买",
+          "title_en": "Accenture survey of 1,000 Irish consumers: 96% use generative AI in their personal lives, but only 8% would fully trust an AI agent to make a purchase",
+          "summary": "据 2026-12-23 爱尔兰媒体报道，埃森哲对爱尔兰 1,000 名 18 岁以上消费者的调查（2026 年 8 月进行）显示：96% 在个人生活中使用生成式 AI，约 80% 已用或愿用它比价，77% 用它在购买前寻找专业建议，51% 愿用它寻找宽带、移动或能源的更优套餐，但只有 8% 会完全信任 AI 智能体在无人监督的情况下替自己完成购买。",
+          "summary_en": "Irish media reported on December 23, 2026 on an Accenture survey of 1,000 consumers aged 18 and over in the Republic of Ireland conducted in August 2026: 96% use generative AI in their personal lives, about 80% use or would use it to compare prices and deals, 77% to find expert advice before a purchase, and 51% to find a better deal on broadband, mobile or energy, yet only 8% would fully trust an AI agent to make a purchase without their oversight.",
+          "url": "https://www.independent.ie/business/irish-business/more-than-six-in-10-irish-bill-payers-would-use-ai-to-switch-broadband-and-energy-providers/a/166667307.html",
+          "source_level": "medium",
+          "confidence": "high",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "verified",
+          "event_score": 64,
+          "dimension_tags": [
+            "thought_leadership",
+            "industry_coverage"
+          ]
+        },
         {
           "date": "2026-12-17",
           "type": "client_proof",
@@ -7818,6 +8390,42 @@
       },
       "events": [
         {
+          "date": "2026-12-24",
+          "type": "research",
+          "title": "凯捷发布《Digital sovereignty by design: Building the autonomous enterprise》及《The path to digital sovereignty》",
+          "title_en": "Capgemini publishes 'Digital sovereignty by design: Building the autonomous enterprise' and 'The path to digital sovereignty' on AI and sovereignty",
+          "summary": "2026-12-24，凯捷发布《Digital sovereignty by design: Building the autonomous enterprise》及配套文章《The path to digital sovereignty》：前者阐述凯捷 CEO Aiman Ezzat 与 SAP CEO Christian Klein 的共同观点——当 AI 让日常运营更自治时，\"数字主权\"（独立掌控数字基础设施、数据、软件与硬件的能力）是让 AI 有效、安全、规模化运行的前提。",
+          "summary_en": "On December 24, 2026 Capgemini published 'Digital sovereignty by design: Building the autonomous enterprise', setting out a shared vision from Capgemini CEO Aiman Ezzat and SAP CEO Christian Klein, alongside the companion piece 'The path to digital sovereignty': as AI enables greater autonomy in day-to-day operations, digital sovereignty, the ability to independently control digital infrastructure, data, software and hardware, is key to ensuring AI operates effectively, securely and at scale.",
+          "url": "https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 60,
+          "dimension_tags": [
+            "thought_leadership",
+            "governance_risk"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "type": "research",
+          "title": "凯捷发布《From process to experience: Building intelligent business operations with Capgemini and ServiceNow》",
+          "title_en": "Capgemini publishes 'From process to experience: Building intelligent business operations with Capgemini and ServiceNow'",
+          "summary": "2026-12-21，凯捷发布报告《From process to experience: Building intelligent business operations with Capgemini and ServiceNow》：\"智能业务运营\"把战略、设计与运营拉近距离，让组织围绕端到端成果协调工作，AI 辅助决策与执行，全球商业服务（GBS）则提供跨职能视角来编排前后台运营。",
+          "summary_en": "On December 21, 2026 Capgemini published the report 'From process to experience: Building intelligent business operations with Capgemini and ServiceNow': intelligent business operations bring strategy, design and operations closer together so organisations can coordinate work around end-to-end outcomes, with AI supporting how decisions are made and work is carried out and Global Business Services providing the cross-functional perspective to orchestrate operations across the front and back office.",
+          "url": "https://www.capgemini.com/gb-en/insights/research-library/from-process-to-experience-building-intelligent-business-operations-with-capgemini-and-servicenow/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "thought_leadership",
+            "delivery_production"
+          ]
+        },
+        {
           "date": "2026-12-18",
           "type": "platform",
           "title": "凯捷：用 ServiceNow EmployeeWorks 让 HR 团队借助 AI 更有人情味",
@@ -7834,6 +8442,25 @@
             "delivery_production",
             "proprietary_assets"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "type": "platform",
+          "title": "凯捷发布《What agentic AI could change about employee and customer support》，介绍 AI-Powered Service Desk",
+          "title_en": "Capgemini publishes 'What agentic AI could change about employee and customer support' on its AI-Powered Service Desk",
+          "summary": "凯捷于 2026-12-17 发布文章《What agentic AI could change about employee and customer support》（作者 James McMahon）：智能体 AI 可在 IT 服务台和客户服务中心直接处理常规请求、调用知识并在需要判断时请人介入；文章介绍了凯捷以员工而非工单为中心的 AI-Powered Service Desk 及其知识管理中心（KMC）框架。",
+          "summary_en": "Capgemini published 'What agentic AI could change about employee and customer support' on December 17, 2026 (James McMahon): agentic AI lets workplace IT and customer service desks act on routine requests, draw on knowledge and involve people when judgment is needed, and the article presents Capgemini's AI-Powered Service Desk, designed around the employee rather than the ticket, and its Knowledge Management Center framework. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.capgemini.com/insights/expert-perspectives/what-agentic-ai-could-change-about-employee-and-customer-support/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_rss_feed",
+          "verification_status": "verified",
+          "event_score": 62,
+          "dimension_tags": [
+            "proprietary_assets",
+            "delivery_production"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-12-16",
@@ -8017,6 +8644,25 @@
           ]
         },
         {
+          "date": "2026-12-01",
+          "type": "research",
+          "title": "凯捷发布《AI is everywhere in banking. Maturity is not.》：对 27 家欧美银行的 AI 成熟度基准",
+          "title_en": "Capgemini publishes 'AI is everywhere in banking. Maturity is not.', a benchmark of 27 European and US banks",
+          "summary": "凯捷于 2026-12-01 发布《AI is everywhere in banking. Maturity is not.》：基于年报、监管文件等公开披露，从战略、基础、治理、人员和业务价值五个维度 46 项指标评估 27 家欧洲和美国银行；多数银行集中在\"已建立\"档，战略得分最强、治理最弱，没有一家达到量表顶端。",
+          "summary_en": "Capgemini published 'AI is everywhere in banking. Maturity is not.' on December 1, 2026: it evaluated 27 European and US banks on public disclosures across five dimensions (Strategy, Foundations, Governance, Workforce and Business Value) and 46 indicators, finding most banks bunched in the Established band, strategy the strongest dimension, governance the weakest, and none at the top of the scale. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.capgemini.com/nl-nl/ai-is-everywhere-in-banking-maturity-is-not/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "proprietary_assets",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
           "date": "2026-11-30",
           "type": "research",
           "title": "凯捷发布与 AWS 合作的《TechnoVision playbook for financial services》",
@@ -8158,6 +8804,44 @@
           "dimension_tags": [
             "thought_leadership"
           ]
+        },
+        {
+          "date": "2026-11-09",
+          "type": "client_proof",
+          "title": "Telia Sweden 选择凯捷支持其由 AI 驱动的业务与技术转型下一阶段",
+          "title_en": "Capgemini expands partnership with Telia Sweden to accelerate AI-powered business transformation",
+          "summary": "凯捷于 2026-11-09 宣布被 Telia Sweden 选中，支持其由 AI 驱动的业务与技术转型下一阶段：在 40 多年合作基础上，帮助 Telia 简化和整合技术生态、加速 AI 规模化应用，核心是凯捷\"AI 优先\"的交付模式，把人类专长与软件工程、IT 运维和业务转型中的智能自动化结合起来。",
+          "summary_en": "Capgemini announced on November 9, 2026 that it has been selected by Telia Sweden to support the next phase of its AI-driven business and technology transformation: building on a relationship spanning more than 40 years, Capgemini will help Telia Sweden simplify and consolidate its technology ecosystem and accelerate the adoption of AI at scale, with Capgemini's AI-first delivery model combining human expertise with intelligent automation across software engineering, IT operations and business transformation. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.capgemini.com/news/press-releases/capgemini-expands-partnership-with-telia-sweden-to-accelerate-ai-powered-business-transformation/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_newsroom_listing",
+          "verification_status": "verified",
+          "event_score": 72,
+          "dimension_tags": [
+            "client_value_proof",
+            "delivery_production"
+          ],
+          "backfilled_round": "2026-12-27"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "partnership",
+          "title": "凯捷领衔的联合体获欧盟委员会 AI 办公室选中，承担先进 AI 模型的网络安全风险评估",
+          "title_en": "Capgemini selected to lead a consortium by the European Commission's AI Office for cyber threat modeling and risk assessment of advanced AI models",
+          "summary": "凯捷于 2026-11-05 宣布：由凯捷领衔的联合体获欧盟委员会 AI 办公室（隶属 DG CNECT）选中，在《欧盟 AI 法案》框架下支持先进 AI 系统的网络威胁建模与风险评估，重点是通用人工智能（GPAI）模型的网络攻击风险，包括建模新兴风险、开发评估工具和设计技术合规方法。",
+          "summary_en": "Capgemini announced on November 5, 2026 that it has been selected, as leader of a consortium, by the European Commission's AI Office (within DG CNECT) to support cyber threat modeling and risk assessment related to advanced AI systems in the context of the EU AI Act, focusing on cyber offence risks associated with General-Purpose AI models, including modelling emerging risks, developing evaluation tools and designing technical compliance methodologies. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.capgemini.com/news/press-releases/capgemini-selected-to-lead-european-commission-consortium-for-ai-safety-and-cyber-risk-assessment-of-advanced-ai-models/",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "official_newsroom_listing",
+          "verification_status": "verified",
+          "event_score": 72,
+          "dimension_tags": [
+            "tech_partnership",
+            "governance_risk"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-11-04",
@@ -8388,6 +9072,42 @@
       },
       "events": [
         {
+          "date": "2026-12-23",
+          "type": "research",
+          "title": "FTI Consulting 发布白皮书《Harnessing AI To Reduce Energy Consumption Across Key Sectors》",
+          "title_en": "FTI Consulting publishes white paper 'Harnessing AI To Reduce Energy Consumption Across Key Sectors'",
+          "summary": "2026-12-23，FTI Consulting 发布白皮书《Harnessing AI To Reduce Energy Consumption Across Key Sectors》：通过行业活动分析、定量证据和来自五个区域的案例，评估 AI（更好的预测、优化与自动化）在制造、交通、医疗、银行等 11 个行业降低能耗的潜力，结论是当前已有可观的节能空间。",
+          "summary_en": "On December 23, 2026 FTI Consulting published a white paper evaluating how artificial intelligence can reduce energy consumption across major sectors of the global economy through improved forecasting, optimization and automation: using sector-level activity analysis, quantitative evidence and case studies from five world regions across eleven sectors including manufacturing, transportation, healthcare and banking, it finds substantial AI-enabled energy savings available today.",
+          "url": "https://www.fticonsulting.com/insights/white-papers/harnessing-ai-reduce-energy-consumption-key-sectors",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "site_rss_domain_search",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "industry_coverage",
+            "thought_leadership"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "type": "research",
+          "title": "Visa 与 FTI Consulting 联合发布《AI for Tourism: Supporting India's Inbound Travel Economy》",
+          "title_en": "Visa and FTI Consulting release 'AI for Tourism: Supporting India's Inbound Travel Economy' with India's Ministry of Tourism",
+          "summary": "2026-12-21，由 Visa 与 FTI Consulting 编写的《AI for Tourism: Supporting India's Inbound Travel Economy》由印度旅游部部长 Bhuvnesh Kumar 在新德里发布：报告探讨建立\"国家旅游数据交换\"以提升数字化可发现性、用 AI 改善游客体验与目的地管理、完善面向国际游客的数字支付基础设施，并以可衡量的服务标准简化电子签流程。",
+          "summary_en": "'AI for Tourism: Supporting India's Inbound Travel Economy', prepared by Visa and FTI Consulting, was released by India's Tourism Secretary Bhuvnesh Kumar in New Delhi on December 21, 2026: the report explores a National Tourism Data Exchange to improve digital discoverability, the application of AI to visitor experiences and destination management, stronger digital payment infrastructure for international travellers, and e-visa streamlining through measurable service benchmarks.",
+          "url": "https://www.traveltrendstoday.in/mot-releases-report-on-leveraging-ai-to-boost-indias-inbound-tourism-growth",
+          "source_level": "medium",
+          "confidence": "high",
+          "discovery_channel": "google_news_rss",
+          "verification_status": "verified",
+          "event_score": 66,
+          "dimension_tags": [
+            "client_value_proof",
+            "industry_coverage"
+          ]
+        },
+        {
           "date": "2026-12-17",
           "type": "research",
           "title": "FTI 咨询：AI 已提上日程，CFO 被要求交付回报",
@@ -8422,6 +9142,25 @@
             "governance_risk",
             "thought_leadership"
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "type": "research",
+          "title": "FTI Consulting 与 Jones Day 联合发布《The Critical Path to Capacity: Managing Delay in Data Centre Projects》",
+          "title_en": "FTI Consulting and Jones Day publish 'The Critical Path to Capacity: Managing Delay in Data Centre Projects'",
+          "summary": "FTI Consulting 与 Jones Day 于 2026-12-16 联合发布《The Critical Path to Capacity: Managing Delay in Data Centre Projects》：AI 行业的需求使数据中心项目被压缩到极短的工期，分阶段交付、长周期设备、电网接入约束和租户设计变更可能共同造成工期压力；报告就设计协调、项目文件和现实进度安排提出应对建议。",
+          "summary_en": "FTI Consulting and Jones Day jointly published 'The Critical Path to Capacity: Managing Delay in Data Centre Projects' on December 16, 2026: driven by demand from the AI sector, data centres are increasingly delivered to hyper-compressed programmes, and phased handovers, long-lead equipment, grid connection constraints, planning scrutiny and tenant-driven design changes can create acute programme pressure, with recommendations on design coordination, project documentation and realistic programmes. Added on recheck in the 12-27 round with its original date.",
+          "url": "https://www.fticonsulting.com/insights/articles/critical-path-capacity-managing-delay-data-centre-projects",
+          "source_level": "official",
+          "confidence": "high",
+          "discovery_channel": "insights_page_browser_fetch",
+          "verification_status": "verified",
+          "event_score": 58,
+          "dimension_tags": [
+            "industry_coverage",
+            "thought_leadership"
+          ],
+          "backfilled_round": "2026-12-27"
         },
         {
           "date": "2026-12-01",
