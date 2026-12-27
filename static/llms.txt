@@ -1,6 +1,6 @@
 # AI咨询行动榜 / AI Consulting Signal Index
 
-> 追踪 17 家传统咨询 / 专业服务公司（MBB、Big Four、科技咨询、精品战略公司等）的公开 AI 动作：合作、平台、服务线、并购、组织、客户价值与治理。每条信号附原始来源链接与置信度。分数为研究预览口径的相对行动力指数（当期榜首 = 100），截至 2026-12-20 快照，不代表权威排名。
+> 追踪 17 家传统咨询 / 专业服务公司（MBB、Big Four、科技咨询、精品战略公司等）的公开 AI 动作：合作、平台、服务线、并购、组织、客户价值与治理。每条信号附原始来源链接与置信度。分数为研究预览口径的相对行动力指数（当期榜首 = 100），截至 2026-12-27 快照，不代表权威排名。
 
 ## 主榜与方法
 
@@ -11,23 +11,23 @@
 
 ## 公司追踪页
 
-- [McKinsey（麦肯锡）](/static/companies/mckinsey.html): 排名 #1/17，指数 100.0，59 条公开信号。最近动作：麦肯锡：用 agentic 现代化打破技术债螺旋，实现 AI 规模化
-- [Deloitte（德勤）](/static/companies/deloitte.html): 排名 #2/17，指数 96.7，50 条公开信号。最近动作：德勤印度推出 NVIDIA 驱动的数据中心数字孪生，服务 AI 工厂的规划、运营与扩展
-- [BCG（波士顿咨询）](/static/companies/bcg.html): 排名 #3/17，指数 96.3，53 条公开信号。最近动作：BCG 亚洲职场 AI 调查：85% 员工用过 AI，但仅约四分之一深度使用
-- [Accenture（埃森哲）](/static/companies/accenture.html): 排名 #4/17，指数 92.3，37 条公开信号。最近动作：埃森哲 2027 财年一季度：营收 194.4 亿美元（本币 +5%），新签约 214.5 亿美元，32 笔 1 亿美元以上订单
-- [PwC（普华永道）](/static/companies/pwc.html): 排名 #5/17，指数 88.9，42 条公开信号。最近动作：普华永道《资产管理基础设施》调查：67% 的资产管理机构优先投资 AI 基础设施，仅 37% 优先更换核心系统
-- [KPMG（毕马威）](/static/companies/kpmg.html): 排名 #6/17，指数 88.2，39 条公开信号。最近动作：毕马威英国与 Milton Keynes College Group 合建数据与 AI 伦理课程
-- [EY（安永）](/static/companies/ey.html): 排名 #7/17，指数 86.4，36 条公开信号。最近动作：安永印度：失控的 AI 智能体——为何护栏正变得至关重要
-- [Bain（贝恩）](/static/companies/bain.html): 排名 #8/17，指数 83.3，32 条公开信号。最近动作：贝恩：AI 最清晰的信号来自 neocloud 而非超大规模云厂商
-- [Capgemini（凯捷）](/static/companies/capgemini.html): 排名 #9/17，指数 80.3，30 条公开信号。最近动作：凯捷：用 ServiceNow EmployeeWorks 让 HR 团队借助 AI 更有人情味
-- [L.E.K. Consulting（艾意凯）](/static/companies/lek.html): 排名 #10/17，指数 71.1，23 条公开信号。最近动作：L.E.K.《2026 CFO 办公室调查》：财务部门的 AI 从“为什么”转向“怎么做”
-- [Oliver Wyman（奥纬咨询）](/static/companies/oliver_wyman.html): 排名 #11/17，指数 66.1，18 条公开信号。最近动作：奥纬咨询：塑造 2027 年全球资产管理的十大趋势
-- [FTI Consulting（FTI Consulting）](/static/companies/fti.html): 排名 #12/17，指数 61.1，17 条公开信号。最近动作：FTI 咨询：AI 已提上日程，CFO 被要求交付回报
-- [Kearney（科尔尼）](/static/companies/kearney.html): 排名 #13/17，指数 60.0，16 条公开信号。最近动作：Kearney：AI 每年可为印度制造业从现有工厂释放 200–400 亿美元 EBITDA
-- [Roland Berger（罗兰贝格）](/static/companies/roland_berger.html): 排名 #14/17，指数 52.1，12 条公开信号。最近动作：罗兰贝格：德语区 IT 服务市场——有吸引力的并购标的
-- [Alvarez & Marsal（A&M）](/static/companies/alvarez_marsal.html): 排名 #15/17，指数 38.5，7 条公开信号。最近动作：A&M 发布《衡量 AI 价值的实用框架》
-- [Monitor Deloitte（Monitor Deloitte）](/static/companies/monitor_deloitte.html): 排名 #16/17，指数 24.1，3 条公开信号。最近动作：Monitor Deloitte 发布《2027 技术、媒体与电信预测》：AI 增长重塑竞争经济学
-- [Strategy&（Strategy&）](/static/companies/strategy_and.html): 排名 #17/17，指数 24.0，3 条公开信号。最近动作：Strategy& 发布中东 AI 研究：卡塔尔 AI 市场到 2030 年将超 20 亿美元
+- [McKinsey（麦肯锡）](/static/companies/mckinsey.html): 排名 #1/17，指数 100.0，67 条公开信号。最近动作：麦肯锡：57% 的客户会考虑第三方 AI 财务智能体，智能体电商将形成"双前门"
+- [BCG（波士顿咨询）](/static/companies/bcg.html): 排名 #2/17，指数 94.4，55 条公开信号。最近动作：BCG X 发布《Scaling Planning Analysis Without Repeated LLM Reasoning》，介绍 End-to-End Plan 的 Forecast Cascade 模块
+- [Deloitte（德勤）](/static/companies/deloitte.html): 排名 #3/17，指数 93.9，50 条公开信号。最近动作：德勤印度推出 NVIDIA 驱动的数据中心数字孪生，服务 AI 工厂的规划、运营与扩展
+- [Accenture（埃森哲）](/static/companies/accenture.html): 排名 #4/17，指数 90.5，38 条公开信号。最近动作：埃森哲爱尔兰消费者调查：96% 在个人生活中使用生成式 AI，但仅 8% 会完全信任 AI 智能体代为购买
+- [PwC（普华永道）](/static/companies/pwc.html): 排名 #5/17，指数 89.7，47 条公开信号。最近动作：普华永道中东《劳动力希望与担忧调查》：中东劳动者在 AI 采用与技能发展上领先全球同行
+- [KPMG（毕马威）](/static/companies/kpmg.html): 排名 #6/17，指数 89.0，44 条公开信号。最近动作：毕马威发布《Advancing Healthcare Workforce Productivity Through AI-Enabled Solutions》
+- [EY（安永）](/static/companies/ey.html): 排名 #7/17，指数 88.7，43 条公开信号。最近动作：安永印度发布《AI in accounts receivable》：全球能力中心用智能体 AI 做出现金决策
+- [Capgemini（凯捷）](/static/companies/capgemini.html): 排名 #8/17，指数 82.8，36 条公开信号。最近动作：凯捷发布《Digital sovereignty by design: Building the autonomous enterprise》及《The path to digital sovereignty》
+- [Bain（贝恩）](/static/companies/bain.html): 排名 #9/17，指数 82.8，34 条公开信号。最近动作：贝恩《You Can Trust Us: Established Media's Edge in the AI Age》：美国 18–24 岁人群拒绝接触 AI 生成内容的比例从 43% 升至 53%
+- [L.E.K. Consulting（艾意凯）](/static/companies/lek.html): 排名 #10/17，指数 69.3，23 条公开信号。最近动作：L.E.K.《2026 CFO 办公室调查》：财务部门的 AI 从“为什么”转向“怎么做”
+- [Oliver Wyman（奥纬咨询）](/static/companies/oliver_wyman.html): 排名 #11/17，指数 65.4，19 条公开信号。最近动作：奥纬咨询：塑造 2027 年全球资产管理的十大趋势
+- [FTI Consulting（FTI Consulting）](/static/companies/fti.html): 排名 #12/17，指数 63.4，20 条公开信号。最近动作：FTI Consulting 发布白皮书《Harnessing AI To Reduce Energy Consumption Across Key Sectors》
+- [Kearney（科尔尼）](/static/companies/kearney.html): 排名 #13/17，指数 58.4，16 条公开信号。最近动作：Kearney：AI 每年可为印度制造业从现有工厂释放 200–400 亿美元 EBITDA
+- [Roland Berger（罗兰贝格）](/static/companies/roland_berger.html): 排名 #14/17，指数 51.0，12 条公开信号。最近动作：罗兰贝格：德语区 IT 服务市场——有吸引力的并购标的
+- [Alvarez & Marsal（A&M）](/static/companies/alvarez_marsal.html): 排名 #15/17，指数 37.7，7 条公开信号。最近动作：A&M 发布《衡量 AI 价值的实用框架》
+- [Monitor Deloitte（Monitor Deloitte）](/static/companies/monitor_deloitte.html): 排名 #16/17，指数 23.6，3 条公开信号。最近动作：Monitor Deloitte 发布《2027 技术、媒体与电信预测》：AI 增长重塑竞争经济学
+- [Strategy&（Strategy&）](/static/companies/strategy_and.html): 排名 #17/17，指数 23.4，3 条公开信号。最近动作：Strategy& 发布中东 AI 研究：卡塔尔 AI 市场到 2030 年将超 20 亿美元
 
 ## 使用说明
 
