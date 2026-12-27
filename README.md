@@ -95,6 +95,8 @@ node scripts/build-company-pages.js  # 公司追踪页 static/companies/ + stati
 
 `data/config.json` 的 `meta.previous_updated_at` 是"本周净新增"与升降标记的对比基线，通常等于上一期快照日；如果上期截稿后仍有上一快照日当天发布的稿件，取上一快照日前一天（见 SEARCH_RUNBOOK.md Step 6）。
 
+历史漏检按真实日期补录进当期轮次文件，并给事件打上 `"backfilled_round": "<当期快照日>"`：这类事件计入分数，但不进"本周净新增"列表，也不进"较上期升降"的基线（否则补录多的公司会虚显下降）。补录范围是 2026-11-01 及以后、有官方日期的漏检。
+
 ## 本地启动
 
 ```bash

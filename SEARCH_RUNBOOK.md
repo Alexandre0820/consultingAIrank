@@ -2,7 +2,7 @@
 
 > 本文档固化 AI咨询行动榜 周更信息采集的完整逻辑：渠道矩阵、查询设计、去重规则、核实标准、打分校准、写入纪律与防错清单。
 > 所有规则都来自实战教训（每条标注出处案例）。配套文件：`data/sources.json`（渠道与查询矩阵的机器可读版）、`SCORING_MODEL.md`（打分方法）、`DATA_SCHEMA.md`（数据结构）。
-> 版本：v1.3 · 2026-12-20 · 维护人：榜单运营（AI 辅助）。v1.1 变更：新增 Step 1b/1c/1d（官方 RSS 直连、官网域内检索、文章页日期批跑）、合作方横向公告处理规则、5 条新漏检记录与 4 条新防错项。v1.2 变更（当日复核）：新增 Step 1e（贸易媒体 AI 专题页回溯）、3 条新漏检记录、2 条新防错项（媒体转载日期回溯、回填后重建立整段历史）。v1.3 变更（2026-12-20）：已发布期次不重述与对比基线取法、公司追踪页每周重新生成、官网被拦截公司的处理口径、官网 insights 列表页可用路径、5 条新漏检记录与 5 条新防错项。
+> 版本：v1.4 · 2026-12-27 · 维护人：榜单运营（AI 辅助）。v1.1 变更：新增 Step 1b/1c/1d（官方 RSS 直连、官网域内检索、文章页日期批跑）、合作方横向公告处理规则、5 条新漏检记录与 4 条新防错项。v1.2 变更（当日复核）：新增 Step 1e（贸易媒体 AI 专题页回溯）、3 条新漏检记录、2 条新防错项（媒体转载日期回溯、回填后重建立整段历史）。v1.3 变更（2026-12-20）：已发布期次不重述与对比基线取法、公司追踪页每周重新生成、官网被拦截公司的处理口径、官网 insights 列表页可用路径、5 条新漏检记录与 5 条新防错项。v1.4 变更（2026-12-27）：年末重新索引潮的识别、可见日期优先于元数据日期、补录范围与 `backfilled_round` 标记（基线剔除本期补录）、官网新闻室/insights 列表页可用路径扩充（EY 四个新闻室、KPMG 美国/英国、PwC 全球、Oliver Wyman 新路径、凯捷新闻稿归档）、6 条新漏检记录与 4 条新防错项。
 
 ---
 
@@ -60,6 +60,7 @@ https://news.google.com/rss/search?q={QUERY}&hl=en-US&gl=US&ceid=US:en
 - 2026-11-08 首轮实战：6 条查询约 2 分钟，捕获 16 条事件（其中覆盖薄公司 14 条）；
 - 2026-12-05 实战：17 家逐家查询（公司名加引号，EY 附加 `consulting`，Kearney 附加 `consulting`）+ 并购/人才/主题专项共 22 条，窗口内命中 568 条、AI 相关 337 条——主题类查询（`theme_*`）噪音大，仅作兜底，可用 `site:prnewswire.com`、`site:consultancy.uk` 等定向替代。
 - 2026-12-20 实战：窗口放宽到 `when:8d`、共 60 条（17 家逐家 × 公司名/site: 双路 + 9 条合作方官网/新闻稿线 + 7 条贸易媒体/财经媒体 + 4 条专项），得 2404 条；先按日期窗口与岗位/股市噪音过滤到约 1000 条，再按来源分层看标题，约 230 条进入 Step 1c 核实，入池 76 条。年末发布量大，`site:` 结果里被重新索引的旧文也多（EY 20 条候选里 9 条是旧文），核实不能省。
+- 2026-12-27 实战：`when:8d`、共 55 条（17 家逐家 × 公司名/site: 双路 + 9 家合作方官网 + 8 条贸易媒体/新闻稿线 + 4 条专项），得 1876 条、去重 1684 条、窗口内 1159 条；约 150 条进入核验，入池 40 条（18 条净新增、9/17 家——年末发布明显放缓；22 条为 11-05 至 12-18 的复核补录）。本周被重新索引的旧稿比例极高：贝恩"新加坡 AI 创新中心"（EDB 页面 2025-11-18）、EY-Parthenon OneEdge（库内 12-02）、施耐德×BCG（库内 11-19）、EY×NVIDIA（库内 12-01）、BCG"AI 烧脑"（3 月）都被当作本周新闻推出来——核验不能省。
 
 ### Step 1b 官方 RSS 直连 + 官网域内检索（2026-12-05 新增）
 **官方 RSS 直连**：
@@ -80,9 +81,11 @@ https://news.google.com/rss/search?q={QUERY}&hl=en-US&gl=US&ceid=US:en
 - A&M 的替代核实路径：官网全站 403（含 robots.txt、sitemap），Wayback 无存档；视频/播客类内容改查**官方 YouTube 频道**（watch 页内嵌 `uploadDate`，curl 即可取到）——2026-12-05 用此核实《The A&M Edge》首集为 12-01；只有文章页的条目仍进观察池；
 - 零收录公司逐家补跑「公司名 RSS（when:Nd）+ site: 官网域」两路并**打印返回条数**：某一路报错（如 SSL EOF）必须重试，报错不等于无结果（2026-12-05 复核：罗兰贝格、L.E.K.、A&M 三家因此差点被判为"本期安静"）。
 - **官网 insights 列表页可用路径（2026-12-20）**：L.E.K. `/insights`（翻页后约 26 条）、FTI `/insights`、BCG `/publications`、Roland Berger `/en/insights/publications.html`（日期写在正文里、月份大写，取可见日期）；页面取回后按"URL 不在库内"筛，再逐篇取 `datePublished` 或可见日期。Oliver Wyman 的 `/our-perspective.html`、`/insights.html` 为 404（文章在 `/en/insights/…` 下），Kearney `/insights` 与文章页对无头浏览器超时，Strategy&、Monitor Deloitte 列表页无可核实新稿——这三家只能靠 RSS 双路，下"本期无信号"结论时注明。
+- **官网新闻室 / 列表页路径补充（2026-12-27）**：EY 四个新闻室 `ey.com/en_gl|en_us|en_in|en_uk/newsroom`（Playwright 可开，按 `newsroom/2026/12/` 链接筛）、KPMG 美国 `kpmg.com/us/en/media/news.html`、KPMG 英国 `kpmg.com/uk/en/media/press-releases.html`、PwC 全球新闻稿 `pwc.com/gx/en/news-room/press-releases.html`（curl 403、Playwright 可读）、凯捷新闻稿归档 `capgemini.com/news/press-releases/`（回溯到 10 月底，比 10 条的官方 feed 长得多）、埃森哲新闻室根路径 `newsroom.accenture.com/`（`/news/2026/` 为 404）、**Oliver Wyman `oliverwyman.com/en/insights/`（可用，取代上期 404 的两条路径）**；德勤三个 press room、BCG `/publications` 本周返回"库内无新增"，但不等于无发布（德勤的 insights 多为无日期页）。
 - **官网全站拦截的公司**：McKinsey 只信官方 RSS——不在 RSS 里的博客/专栏稿（如 New at McKinsey、Tech Forward）进观察池，等下周 RSS 给出权威日期再入池；A&M 文章页对无头浏览器与抓取工具都返回 Access Denied，沿用"Google News 索引日 + partially_verified"入池；Kearney 文章页超时的进观察池。
 - **介绍页 ≠ 新事件**：产品/联盟介绍页的 `datePublished` 可能是新日期（KPMG《Digital Gateway Powered by Claude》页 12-17），必须点进页内"Read more"回溯官方新闻稿的日期（实为 5-19）；地区通讯社的二次分发同理（EY《Trust in Agentic AI》安塔拉稿 12-17，官方稿 12-03）。
-- **元数据日期与可见日期矛盾**：以页面显示的发布日期为准，并在摘要里注明（EY India《Rogue AI agents》：元数据 12-11、页面 18 Dec 2026）；两处都落在往期窗口且无法判断的，进观察池。
+- **元数据日期与可见日期矛盾**：以页面显示的发布日期为准，并在摘要里注明（EY India《Rogue AI agents》：元数据 12-11、页面 18 Dec 2026）；两处都落在往期窗口且无法判断的，进观察池。CMS 的 `datePublished` / `article:published_time` 常常是建稿或修改时间：2026-12-27 实战里凯捷《What agentic AI could change…》元数据 12-21、可见 Dec 17；BCG X 博客 `published_time` 12-16、可见 Dec 21；EY 印度《AI in accounts receivable》元数据 12-23、可见 22 Dec——**两处都有时取可见日期**。
+- **"今天宣布"型页面要找页面日期**：KPMG《Low Code Agentic Apps Partner of the Year》正文写"KPMG today announced"却没有任何日期，只有 Google News 索引日——不进池。
 
 ### Step 1e 贸易媒体 AI 专题页回溯（2026-12-05 复核新增）
 - 入口用 Consultancy.org 的 **AI 专题页** `https://www.consultancy.org/news/expertise/ai-genai`——它聚合 uk / us / eu / me / asia 各区的 AI 标签稿（一页约 60 条，覆盖近 6–8 周）；不要只扫各区分站首页（只列最新 20–40 条，区域性稿件很快被挤出）；
@@ -109,6 +112,7 @@ RSS 负责"发现"，WebSearch 负责：
   3. **合作方渠道命中 ≠ 公司已覆盖**：TalentNeuron 公告在合作方渠道首发，新闻室扫不到；
   4. **合作方公告一次点名多家名单公司**（Anthropic Claude Frontier Academy：Accenture、Bain、Capgemini、Deloitte、McKinsey）→ 作为横向可比证据分别计入各公司（同一 URL，公司名写进标题），按事件日期回填到对应期（SCORING_MODEL 3.5 第 4 条）；
   5. **媒体二次报道识别**：同一事件在库（如 KPMG Clara intelligence 11-17）而媒体本周再报（"KPMG plans AI rollout across all US private-company audits in 2027"）→ 不重复入榜。
+  6. **标题查重不可靠，补录前必须做 URL 断言**：库内标题可能与页面标题不同（2026-12-27：EY 2026 Work Reimagined 新闻稿在库内的标题是《EY study finds AI is everywhere…》，按"Work Reimagined"查标题为 0 命中，写入脚本的 URL 断言才拦下）；写入前对每条补录做 URL 精确比对 + 特征数字/人名检索（"21,500"、"Vultron"）。
 
 ### Step 4 核实与日期交叉验证
 - **来源分级**（入榜要求）：官方 newsroom/press release = `official`；合作方官方公告 = `vendor_official`；媒体报道 = `media`（需 confidence 高且至少两家独立报道）；
@@ -137,6 +141,7 @@ RSS 负责"发现"，WebSearch 负责：
 - 字段完整性：`company_id/date/type/title/title_en/summary/summary_en/url/source_level/confidence/discovery_channel/verification_status/event_score/dimension_tags` 一个都不能少（builder 会对缺 company_id 报错，其他字段缺了不报错——自己核对）；
 - `discovery_channel` 必须留痕（渠道产出率审计的依据）；
 - 回填规则（2026-12-20 起）：**已对外发布的期次不重述**——上期截稿后才发布的稿件（含上一快照日当天、海外时区发布的）与历史漏检，一律按真实日期记入**下一期**轮次文件，并在 `method_note` 里分列"净新增"与"复核补录"；需要整体回填历史时另行复核并经确认；
+- 补录范围（2026-12-27 起）：只补 **2026-11-01 及以后、有官方日期（官方 RSS pubDate / 页面可见日期 / 官方新闻稿日期）** 的漏检；更早的与只有媒体来源的进观察池。补录条目在轮次文件里打 `"backfilled_round": "<本期快照日>"`（`date <= 上期快照日` 的事件才打），写入脚本用 URL 断言防重复（见 Step 3 第 6 条）。
 - 对比基线：若上期截稿后仍有"上一快照日当天"发布的稿件，`previous_updated_at` 取**上一快照日前一天**（2026-12-20 期取 12-13），让这些稿件进入"本周净新增"、且不被算进上期基线；否则取上一快照日；
 - 构建顺序：`build-data.js` → `rank.js`（检查榜单）→ **先 commit 数据** → `build-rank-history.js`（读的是 git 已提交快照！）→ **`build-company-pages.js`**（重新生成 17 个公司追踪页 + 目录页 + `static/llms.txt`，否则 /companies/ 与 AI 爬虫读到的是旧快照）→ commit 历史与公司页。
 
@@ -152,6 +157,7 @@ RSS 负责"发现"，WebSearch 负责：
 7. **首页升降标记与 `rank.js` 一致**：首页的"较上期升降"是"剔除本周净新增后按相对行动力指数重排"得到的基线；若出现"麦肯锡 ↑2"这类与历史明显矛盾的标记，先查 `buildEventDrivenRankMap` 的排序口径（2026-12-20 修复过一次：基线用饱和曲线分取整，头部公司并列 99.9）；
 8. **公司追踪页与 `llms.txt` 的快照日期 = 本期**（`/static/companies/index.html` 的"数据截至"、`static/llms.txt` 首段"截至 … 快照"）；
 9. `previous_updated_at` 不是历史期日期时（如 12-13），海报/周报脚本不要用 `periods.indexOf(previous_updated_at)` 取上期名次，直接取上一个历史期。
+10. **有补录时，升降标记要与"已发布的上一期榜单"核对**：`rank.js` 与首页 `buildEventDrivenRankMap` 的基线都剔除 `backfilled_round > previous_updated_at` 的事件（2026-12-27 修复前，安永补录 6 条后被算进上期基线，虚显 ↓2）；补录不打标记或标记写错，标记就会与历史页矛盾。
 
 ### Step 8 提交与推送
 - 四个 commit：数据（round 文件 + intake + config + built JSON）→ 历史（rank-history.json）→ 公司追踪页与 llms.txt（build-company-pages.js 的产物）→ 文档（runbook、sources.json）；
@@ -215,6 +221,13 @@ RSS 负责"发现"，WebSearch 负责：
 | 11-12 | L.E.K.《Five Ways AI Is Already Speeding Up Post-Merger Integration》 | 11-15 期只跑了 RSS 矩阵 | L.E.K. insights 页直取（12-20 补录） |
 | 12-08 / 12-11 | 凯捷《Operational excellence in the era of AI》、KPMG 法国 Groupe Hueber 客户案例 | 前者 RSS 日期与文内日期不一致被当作旧稿跳过；后者标题不含 AI 关键词被过滤 | 官方 RSS 全量条目与库内 URL 比对；site: 结果逐条取 datePublished（12-20 补录） |
 | 11-28 → 12-14 | 公司追踪页（/companies/）与 static/llms.txt 三期未重新生成，停留在 11-28 快照 | 周更流程缺 `build-company-pages.js` 一步；生成器模板缺 site-nav.js，重新生成会丢双语 logo，于是被跳过 | 生成器模板补回 site-nav.js；Step 6 加入重新生成并提交（12-20 修复） |
+| 12-08 → 12-11 | 麦肯锡 5 篇 AI 稿（《The future of marketing》《The next phase of AI infrastructure》、OpenAI 首席经济学家访谈、Trimble CEO 访谈、《The more AI can do, the more purpose matters》） | 12-14 期只从官方 RSS 里挑了一部分，没有把 50 条 feed 与库内 URL 逐条比对 | 官方 feed 全量条目与库内 URL 比对；摘要取自 feed 的 description（12-27 补录） |
+| 11-05 / 11-09 / 12-01 | 凯捷：欧委会 AI 办公室联合体（11-05）、Telia Sweden 转型（11-09）、银行 AI 成熟度基准（12-01） | 官方 feed 只有 10 条，没查新闻稿归档页；国别站（nl-nl）的英文稿未被 RSS 矩阵覆盖 | `capgemini.com/news/press-releases/` 归档页直取 + 文章页 datePublished（12-27 补录） |
+| 11-11 → 12-09 | 安永 6 条：《How can insurers scale AI when regulations diverge》（11-11）、零售智能体电商（12-01）、数据与模型护城河（12-04）、美国 AI Pulse 第六期（12-08）、电信业 2027 十大风险（12-09）、印度 Techathon 7.0（12-09） | 只靠 site: RSS（国别站重新索引的日期不可用），没有直取 EY 全球/美国/印度新闻室 | Playwright 打开四个新闻室 + 文章页可见日期（12-27 补录） |
+| 11-19 → 12-18 | 毕马威美国 3 条：91% 专有数据调查（11-19）、《Realizing AI Value: Governance and Assurance》（12-14）、董事会网络风险文章（12-18） | KPMG 美国新闻列表页未直取；12-14 的调查在 12-20 期截稿后才发现 | `kpmg.com/us/en/media/news.html` 列表页直取（12-27 补录） |
+| 11-06 / 12-14 | PwC 两篇：《2026 全球工程与建筑业展望》（11-06）、《Building the Middle East's AI infrastructure advantage》（页面标注 14/12/26，上期进了观察池） | PwC 全球新闻稿页对 curl 返回 403，未用浏览器；中东报告页面没有 datePublished，只有页面上的 Publication 日期 | 新闻稿页改用 Playwright；页面可见的 Publication 日期同样算官方日期（12-27 补录） |
+| 12-14 → 12-17 | FTI《The Critical Path to Capacity》（12-16，与 Jones Day 合著）、奥纬《Turning AI experiments…》（播客，不计）与《The next automotive tech opportunity》（12-17） | 奥纬官网列表路径上期才找到（`/en/insights/`）；FTI insights 页当周只看了 AI 关键词标题 | 奥纬新路径 + FTI insights 页每周直取（12-27 补录） |
+| 10 月 → 11 月（存量） | 库内约 70 条 10–11 月事件的 URL 只是栏目页（如 `bcg.com/publications`、`bain.com/insights`）；贝恩"东南亚 CEO 指南 + 新加坡 AI 创新中心"重复记录两次（11-04、11-16）；凯捷多模型调查库内记为 11-18、官方新闻稿为 11-12 | 早期轮次写轮次文件时把来源链接写成了栏目页；查重当时只按标题 | 待办：按标题回补正式文章 URL 并去重（需确认后执行，涉及已发布期次） |
 
 每条新漏检：先补数（按窗口归属回填），再追根因（渠道缺口 or 流程缺口），最后更新本文件与 sources.json。
 
@@ -242,6 +255,10 @@ RSS 负责"发现"，WebSearch 负责：
 18. **无日期页面不入池**：案例页、服务页、国别子站转载页没有任何日期的，进观察池（12-20 期约 25 条德勤页面），不要拿首次索引日当发布日期；
 19. **公司追踪页与 llms.txt 每周重新生成**：它们是静态 HTML，不随数据自动更新（11-28 → 12-14 三期停在旧快照）；
 20. **首页升降标记要单独核对**：与 `rank.js` 或历史页矛盾时先查前端基线排序口径，不要当作数据问题去改数据。
+21. **年末/节假日的"重新索引潮"**：12 月第三、四周被重新索引的旧稿比例极高，RSS 日期一律只当线索；贝恩"新加坡 AI 创新中心"的 EDB 页面是 2025-11-18 的，险些当成新事件。
+22. **可见日期优先于元数据日期**：两处都有时取页面显示的发布日期（CMS 的 datePublished 常是建稿或修改时间）；"today announced"而没有日期的页面不入池。
+23. **补录条目必须打 `backfilled_round`**：否则基线把它们算进上期，补录多的公司虚显下降（安永 ↓2 的假象）；`rank.js` 与首页同口径。
+24. **补录范围有下限**：只补 2026-11-01 及以后、有官方日期的漏检；更早的（如 PwC 美国 8 月的 HR 文章、7 月的审计文）进观察池，不在年末一次性追平。
 
 ---
 

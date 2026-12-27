@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-27",
     "purpose": "数据源矩阵与周更 runbook。原则：榜单公信力来自『使用统一、可审计、可复现的方法尽量逼近全面』，任何单一渠道都有系统性盲区——本矩阵把过去数周漏检的教训固化为分层渠道。",
     "review_cadence": "每季度复核一次渠道产出率；连续 4 周零产出的渠道降级为月度。"
   },
@@ -275,7 +275,12 @@
       "对比基线：若上期截稿后仍有“上一快照日当天”发布的稿件，previous_updated_at 取上一快照日前一天（2026-12-20 期取 12-13），使这些稿件进入“本周净新增”、且不被算进上期基线；否则取上一快照日",
       "同一联盟/报告的介绍页、产品页、地区通讯社二次分发不算新事件：先回溯官方新闻稿的 datePublished（KPMG Digital Gateway 介绍页 12-17 → 新闻稿 5-19；EY Trust in Agentic AI 安塔拉稿 12-17 → 官方稿 12-03）",
       "周更必须重新生成公司追踪页与 llms.txt（node scripts/build-company-pages.js）并随数据提交，否则 /companies/ 与 AI 爬虫读到的榜单停留在旧快照",
-      "首页“较上期升降”= 剔除本周净新增后按相对行动力指数重排；2026-12-20 修复了基线用饱和曲线分取整导致头部公司并列 99.9 的问题"
+      "首页“较上期升降”= 剔除本周净新增后按相对行动力指数重排；2026-12-20 修复了基线用饱和曲线分取整导致头部公司并列 99.9 的问题",
+      "年末/节假日周（12 月第三、四周）被重新索引的旧稿比例极高：RSS 与 site: 的日期只当线索，入榜日期必须来自页面可见日期、官方 RSS pubDate 或新闻稿日期（12-27 实战：贝恩新加坡 AI 创新中心的 EDB 页面是 2025-11-18）",
+      "可见日期优先于元数据日期：页面显示的发布日期与 datePublished / article:published_time 并存时取可见日期（凯捷、BCG X、EY 印度三例的元数据都晚于或早于可见日期数天）；正文写 today announced 却没有日期的页面不入池",
+      "补录范围：只补 2026-11-01 及以后、有官方日期的漏检，更早的进观察池；补录条目在轮次文件里打 backfilled_round=<本期快照日>，rank.js 与首页基线剔除 backfilled_round 晚于 previous_updated_at 的事件",
+      "补录前必须做 URL 精确断言 + 特征数字/人名检索：库内标题可能与页面标题不同（EY 2026 Work Reimagined 新闻稿在库内的标题是另一句，按 Work Reimagined 查标题为 0 命中）",
+      "官方新闻室/列表页直取清单（12-27 验证可用）：EY en_gl/en_us/en_in/en_uk 新闻室、KPMG 美国新闻与英国新闻稿页、PwC 全球新闻稿页（curl 403、Playwright 可读）、凯捷新闻稿归档（回溯到 10 月底）、Oliver Wyman /en/insights/、埃森哲新闻室根路径"
     ]
   },
   "miss_log": {
@@ -418,6 +423,48 @@
         "missed": "待统一回填的历史漏检候选（已进观察池 data/daily-intake/2026-12-20.json，本期未补录）：PwC×Esri 扩大联盟（10-05）、KPMG Global Healthcare CEO Outlook（疑为 10 月发布）、CRN：埃森哲 22 个 AI 智能体（12-01）、EY 韩国安永多智能体审计（4 月上线）、L.E.K. 11 月三篇 AI 为次要主题的文章",
         "root_cause": "单一渠道未覆盖或当期分拣遗漏",
         "fixed_by": "已登记；待整体历史复核时按窗口回填并重述"
+      },
+      {
+        "date": "2026-12-27",
+        "missed": "麦肯锡 5 篇官方 RSS 稿（12-08 至 12-11）：The future of marketing、The next phase of AI infrastructure、OpenAI 首席经济学家访谈、Trimble CEO 访谈、The more AI can do, the more purpose matters",
+        "root_cause": "12-14 期只从官方 RSS 挑了一部分，未把 50 条 feed 与库内 URL 逐条比对",
+        "fixed_by": "官方 feed 全量条目与库内 URL 比对，摘要取自 feed description（12-27 补录）"
+      },
+      {
+        "date": "2026-12-27",
+        "missed": "凯捷：欧委会 AI 办公室联合体（11-05）、Telia Sweden 转型（11-09）、银行 AI 成熟度基准（12-01）",
+        "root_cause": "官方 feed 只有 10 条，未查新闻稿归档页；国别站的英文稿未被 RSS 矩阵覆盖",
+        "fixed_by": "capgemini.com/news/press-releases/ 归档页直取 + 文章页 datePublished（12-27 补录）"
+      },
+      {
+        "date": "2026-12-27",
+        "missed": "安永 6 条：保险监管分歧（11-11）、零售智能体电商（12-01）、数据与模型护城河（12-04）、美国 AI Pulse 第六期（12-08）、电信业 2027 十大风险（12-09）、印度 Techathon 7.0（12-09）",
+        "root_cause": "只靠 site: RSS（国别站重新索引日期不可用），未直取 EY 全球/美国/印度新闻室",
+        "fixed_by": "Playwright 打开四个新闻室 + 文章页可见日期（12-27 补录）"
+      },
+      {
+        "date": "2026-12-27",
+        "missed": "毕马威美国 3 条：91% 专有数据调查（11-19）、Realizing AI Value: Governance and Assurance（12-14）、董事会网络风险文章（12-18）",
+        "root_cause": "KPMG 美国新闻列表页未直取",
+        "fixed_by": "kpmg.com/us/en/media/news.html 列表页直取（12-27 补录）"
+      },
+      {
+        "date": "2026-12-27",
+        "missed": "PwC 两篇：2026 全球工程与建筑业展望（11-06）、Building the Middle East's AI infrastructure advantage（页面标注 14/12/26）",
+        "root_cause": "PwC 全球新闻稿页对 curl 403 未改用浏览器；中东报告页只有页面上的 Publication 日期",
+        "fixed_by": "新闻稿页改用 Playwright；页面可见的 Publication 日期算官方日期（12-27 补录）"
+      },
+      {
+        "date": "2026-12-27",
+        "missed": "FTI《The Critical Path to Capacity》（12-16）与奥纬《The next automotive tech opportunity》（12-17）",
+        "root_cause": "奥纬官网列表路径上期才找到；FTI insights 页当周只看了带 AI 关键词的标题",
+        "fixed_by": "奥纬 /en/insights/ + FTI insights 页每周直取（12-27 补录）"
+      },
+      {
+        "date": "2026-12-27",
+        "missed": "存量数据质量：约 70 条 10–11 月事件的 URL 只是栏目页；贝恩东南亚 CEO 指南 + 新加坡 AI 创新中心重复记录（11-04、11-16）；凯捷多模型调查库内记为 11-18（官方新闻稿 11-12）",
+        "root_cause": "早期轮次把来源链接写成栏目页；查重只按标题",
+        "fixed_by": "待办：回补正式文章 URL 并去重（涉及已发布期次，需确认后执行）"
       }
     ]
   },
@@ -493,6 +540,13 @@
       "无日期页面（Deloitte 约 25 条案例页/服务页、PwC 中东报告、EY 芬兰 Xylem 案例）宁可进观察池：很可能是站点改版后的重新索引",
       "官网全站拦截的公司：McKinsey 非 RSS 稿件（博客/专栏）与 Kearney、A&M 的文章页对所有通道拒绝；非官方 RSS 收录的进观察池等下周 RSS 定日期，A&M 沿用“索引日 + partially_verified”入池",
       "官网 insights 列表页可用路径：L.E.K. /insights（分页）、FTI /insights、BCG /publications、Roland Berger publications（日期在正文中、大写月份）；Oliver Wyman /our-perspective.html 与 /insights.html 为 404，Kearney /insights 超时，Strategy&、Monitor 列表页无可核实新稿"
+    ],
+    "lessons_2026_12_27": [
+      "年末周 55 条查询得 1876 条（when:8d），去重 1684、窗口内 1159；约 150 条核验后入池 40 条（18 净新增、9/17 家 + 22 补录）——年末各公司发布明显放缓",
+      "被重新索引的旧稿占本周候选的大头：EY en_it/en_pt/en_id 等国别站的 datePublished 是本地化日期（12-01、12-03、12-04），要改取 en_gl 页面的可见日期",
+      "贸易媒体/新闻稿线的 site: 查询（consultancy.*、prnewswire、businesswire、reuters）噪音大且本周零产出，下期可降为月度或改为定向查询",
+      "合作方官网线（openai、anthropic、nvidia、microsoft、google cloud、servicenow、salesforce、databricks、aws）本周只有 NVIDIA 新闻室一条命中，且是库内已有事件（EY×NVIDIA 12-01）；可缩到 nvidianews、anthropic、openai 三家",
+      "写轮次文件的脚本应内置：字段完整性、枚举值、与库内 URL 的精确断言、轮次内 URL 去重、backfilled_round 标记数量核对"
     ]
   }
 }

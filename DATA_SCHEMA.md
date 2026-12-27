@@ -118,6 +118,7 @@ node scripts/rank.js
 - `confidence`：事件置信度：`high` / `medium` / `low`。
 - `discovery_channel`：发现渠道，例如 `company_official` / `partner_official` / `media_search` / `research_page`。
 - `verification_status`：核验状态，例如 `verified` / `partially_verified` / `pending`。
+- `backfilled_round`：可选。复核补录的事件（日期早于上一快照日、却在本期才入库）填**补录所在轮次的快照日**（如 `2026-12-27`）。首页“较上期升降”与 `scripts/rank.js` 的对比基线会剔除 `backfilled_round` 晚于 `previous_updated_at` 的事件，避免补录多的公司虚显下降。净新增事件不要填。
 - `discovery_channel` 与 `verification_status` 在周更时尤其重要，用来区分“新发现的净增量”与“旧事件的重复传播”。
 
 ## Meta 字段补充
