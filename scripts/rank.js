@@ -36,10 +36,10 @@ function rankDecay(index) {
   return 1 / (1 + 0.45 * index);
 }
 
-function recentActionScore(company, asOfDate) {
+function recentActionScore(company, asOfDate, filterFn = () => true) {
   const now = Date.parse(`${asOfDate}T00:00:00Z`) || Date.now();
   const rows = (company.events || [])
-    .filter((event) => eventTimestamp(event.date) <= now)
+    .filter((event) => eventTimestamp(event.date) <= now && filterFn(event))
     .map((event) => actionEventWeight(event, now))
     .filter((weight) => weight > 0)
     .sort((a, b) => b - a);
@@ -57,13 +57,13 @@ function displayActionScore(totalWeight, maxWeight) {
   return Math.round((totalWeight / maxWeight) * 1000) / 10;
 }
 
-function rankedRows(data, asOfDate) {
+function rankedRows(data, asOfDate, filterFn = () => true) {
   const rawRows = data.companies.map((company) => ({
     id: company.id,
     name: company.name,
     cn: company.cn,
     latestTimestamp: Math.max(...(company.events || []).map((event) => eventTimestamp(event.date)), 0),
-    raw: recentActionScore(company, asOfDate),
+    raw: recentActionScore(company, asOfDate, filterFn),
   }));
   const maxWeight = Math.max(...rawRows.map((row) => row.raw.totalWeight), 0);
   return rawRows
@@ -79,7 +79,8 @@ function rankedRows(data, asOfDate) {
 
 function main() {
   const data = readJson(DATA_PATH);
-  const previousRows = rankedRows(data, data.meta.previous_updated_at);
+  // 基线剔除"补录轮次晚于上一快照日"的事件（backfilled_round），与首页 buildEventDrivenRankMap 同口径
+  const previousRows = rankedRows(data, data.meta.previous_updated_at, (event) => !(event.backfilled_round && event.backfilled_round > data.meta.previous_updated_at));
   const previousRank = new Map(previousRows.map((row, index) => [row.id, index + 1]));
 
   const rows = rankedRows(data, data.meta.updated_at)

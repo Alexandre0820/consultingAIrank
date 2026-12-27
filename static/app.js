@@ -786,11 +786,17 @@ function collectWeeklyNetNewEvents() {
     .sort((a, b) => eventTimestamp(b.event.date) - eventTimestamp(a.event.date) || (b.event.event_score ?? 0) - (a.event.event_score ?? 0));
 }
 
+function isLateBackfill(event) {
+  // 复核补录的事件带 backfilled_round（补录所在轮次的快照日）。它的日期虽在上一期之前，但上一期对外发布时并不包含它，
+  // 所以"补录轮次晚于对比基线"的事件同样不进基线——否则补录多的公司会虚显下降。
+  return Boolean(event.backfilled_round) && event.backfilled_round > comparisonStartDate();
+}
+
 function buildEventDrivenRankMap(rows) {
   const rawRows = rows
     .map(({ company }) => ({
       company,
-      totalWeight: historicalActionTotal(company, data.meta.updated_at, (event) => !isNetNewEvent(event)),
+      totalWeight: historicalActionTotal(company, data.meta.updated_at, (event) => !isNetNewEvent(event) && !isLateBackfill(event)),
       latestTimestamp: latestCompanySignal(company).latestTimestamp,
     }));
   const maxWeight = Math.max(...rawRows.map((row) => row.totalWeight), 0);
